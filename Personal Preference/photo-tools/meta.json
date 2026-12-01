@@ -1,0 +1,4009 @@
+{
+ "PE-001-A": {
+  "id": "PE-001-A",
+  "name": "Marilyn Monroe",
+  "query": "Marilyn Monroe",
+  "title": "Marilyn Monroe",
+  "description": "American actress and model (1926–1962)",
+  "pageimage": "Monroecirca1953.jpg",
+  "orig_w": 2008,
+  "orig_h": 2951,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Monroecirca1953.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Monroecirca1953.jpg/1920px-Monroecirca1953.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-001-A.jpg"
+ },
+ "PE-001-B": {
+  "id": "PE-001-B",
+  "name": "LeBron James",
+  "query": "LeBron James",
+  "title": "LeBron James",
+  "description": "American basketball player (born 1984)",
+  "pageimage": "LeBron_James_(51959977144)_(cropped2).jpg",
+  "orig_w": 1197,
+  "orig_h": 1387,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/LeBron_James_%2851959977144%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-001-B.jpg"
+ },
+ "PE-002-A": {
+  "id": "PE-002-A",
+  "name": "Audrey Hepburn",
+  "query": "Audrey Hepburn",
+  "title": "Audrey Hepburn",
+  "description": "British actress (1929–1993)",
+  "pageimage": "AudreyKHepburn.jpg",
+  "orig_w": 1216,
+  "orig_h": 1681,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/AudreyKHepburn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/AudreyKHepburn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-002-A.jpg"
+ },
+ "PE-002-B": {
+  "id": "PE-002-B",
+  "name": "Drake",
+  "query": "Drake (musician)",
+  "title": "Drake (musician)",
+  "description": "Canadian rapper and singer (born 1986)",
+  "pageimage": "Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg",
+  "orig_w": 690,
+  "orig_h": 956,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-002-B.jpg"
+ },
+ "PE-003-A": {
+  "id": "PE-003-A",
+  "name": "John Wayne",
+  "query": "John Wayne",
+  "title": "John Wayne",
+  "description": "American actor (1907–1979)",
+  "pageimage": "John_Wayne_-_still_portrait.jpg",
+  "orig_w": 700,
+  "orig_h": 970,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/John_Wayne_-_still_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/John_Wayne_-_still_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-003-A.jpg"
+ },
+ "PE-003-B": {
+  "id": "PE-003-B",
+  "name": "Sabrina Carpenter",
+  "query": "Sabrina Carpenter",
+  "title": "Sabrina Carpenter",
+  "description": "American singer, songwriter and actress (born 1999)",
+  "pageimage": "Sabrina_Carpenter_-_O2_Arena_2025_-_086_(cropped_2).jpg",
+  "orig_w": 683,
+  "orig_h": 981,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Sabrina_Carpenter_-_O2_Arena_2025_-_086_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Sabrina_Carpenter_-_O2_Arena_2025_-_086.jpg/3840px-Sabrina_Carpenter_-_O2_Arena_2025_-_086.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "raw": "PE-003-B.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-003-B-c0.jpg",
+    "file": "Guests at the 2026 Met Gala 224.jpg",
+    "w": 2020,
+    "h": 2020
+   },
+   {
+    "i": 1,
+    "thumb": "PE-003-B-c1.jpg",
+    "file": "Sabrina Carpenter 12-02-2016 -18 (31466423570).jpg",
+    "w": 2000,
+    "h": 2700
+   },
+   {
+    "i": 2,
+    "thumb": "PE-003-B-c2.jpg",
+    "file": "Primavera2025 (139 of 182) (54574520207) (cropped).jpg",
+    "w": 1038,
+    "h": 1345
+   },
+   {
+    "i": 3,
+    "thumb": "PE-003-B-c3.jpg",
+    "file": "Guests at the 2026 Met Gala 226.jpg",
+    "w": 1037,
+    "h": 1528
+   }
+  ],
+  "source_note": ""
+ },
+ "PE-004-A": {
+  "id": "PE-004-A",
+  "name": "Clint Eastwood",
+  "query": "Clint Eastwood",
+  "title": "Clint Eastwood",
+  "description": "American actor and filmmaker (born 1930)",
+  "pageimage": "Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg",
+  "orig_w": 748,
+  "orig_h": 1122,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-004-A.jpg"
+ },
+ "PE-004-B": {
+  "id": "PE-004-B",
+  "name": "Post Malone",
+  "query": "Post Malone",
+  "title": "Post Malone",
+  "description": "American singer and rapper (born 1995)",
+  "pageimage": "Post_Malone_July_2021_(cropped).jpg",
+  "orig_w": 1985,
+  "orig_h": 2601,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Post_Malone_July_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Post_Malone_July_2021_%28cropped%29.jpg/1920px-Post_Malone_July_2021_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-004-B.jpg"
+ },
+ "PE-005-A": {
+  "id": "PE-005-A",
+  "name": "Paul Newman",
+  "query": "Paul Newman",
+  "title": "Paul Newman",
+  "description": "American actor and filmmaker (1925–2008)",
+  "pageimage": "Paul_Newman_-_1958.jpg",
+  "orig_w": 980,
+  "orig_h": 1226,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Paul_Newman_-_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Paul_Newman_-_1958.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-005-A.jpg"
+ },
+ "PE-005-B": {
+  "id": "PE-005-B",
+  "name": "Mariah Carey",
+  "query": "Mariah Carey",
+  "title": "Mariah Carey",
+  "description": "American singer-songwriter (born 1969)",
+  "pageimage": "Mariah_Carey_1999.jpg",
+  "orig_w": 1500,
+  "orig_h": 1769,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Mariah_Carey_Library_of_Congress_2023_1_Cropped_3.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mariah_Carey_1999.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-005-B-pick.jpg",
+  "source_note": "chosen from Commons search",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-005-B-c0.jpg",
+    "file": "Mariah Carey 1999.jpg",
+    "w": 1500,
+    "h": 1769
+   },
+   {
+    "i": 1,
+    "thumb": "PE-005-B-c1.jpg",
+    "file": "MariahRAH270519-51 (49620845103) (cropped).jpg",
+    "w": 1439,
+    "h": 1830
+   },
+   {
+    "i": 2,
+    "thumb": "PE-005-B-c2.jpg",
+    "file": "MariahRAH270519-13 (49620853143) (cropped 2).jpg",
+    "w": 1344,
+    "h": 1939
+   },
+   {
+    "i": 3,
+    "thumb": "PE-005-B-c3.jpg",
+    "file": "Mariah Carey Neighborhood Ball in downtown Washington 2009 3-2.JPG",
+    "w": 1201,
+    "h": 1596
+   }
+  ]
+ },
+ "PE-006-A": {
+  "id": "PE-006-A",
+  "name": "Robert Redford",
+  "query": "Robert Redford",
+  "title": "Robert Redford",
+  "description": "American actor and director (1936–2025)",
+  "pageimage": "Tell_Them_Willie_Boy_Is_Here_–_Katharine_Ross_and_Robert_Redford_stills.jpg",
+  "orig_w": 1240,
+  "orig_h": 945,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Tell_Them_Willie_Boy_Is_Here_%E2%80%93_Robert_Redford_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Tell_Them_Willie_Boy_Is_Here_%E2%80%93_Katharine_Ross_and_Robert_Redford_stills.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-006-A-parent.jpg",
+  "source_note": "uncropped parent file"
+ },
+ "PE-006-B": {
+  "id": "PE-006-B",
+  "name": "Rihanna",
+  "query": "Rihanna",
+  "title": "Rihanna",
+  "description": "Barbadian singer (born 1988)",
+  "pageimage": "Rihanna_Fenty_2018.png",
+  "orig_w": 651,
+  "orig_h": 867,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Rihanna_Fenty_2018.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Rihanna_Fenty_2018.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-006-B.png",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-006-B-c0.png",
+    "file": "Rihanna Fenty 2018.png",
+    "w": 651,
+    "h": 867
+   },
+   {
+    "i": 1,
+    "thumb": "PE-006-B-c1.jpg",
+    "file": "Mari på konsert.jpg",
+    "w": 612,
+    "h": 612
+   },
+   {
+    "i": 2,
+    "thumb": "PE-006-B-c2.jpg",
+    "file": "RihannaLastGirlOnEarthSnapMar2011.jpg",
+    "w": 1629,
+    "h": 2073
+   },
+   {
+    "i": 3,
+    "thumb": "PE-006-B-c3.jpg",
+    "file": "Rihanna Umbrella Last Girl On Earth Tour Zurich.JPG",
+    "w": 2448,
+    "h": 3264
+   },
+   {
+    "i": 4,
+    "thumb": "PE-006-B-c4.jpg",
+    "file": "Rihanna - Live in Paris (4).jpg",
+    "w": 3189,
+    "h": 3239
+   },
+   {
+    "i": 5,
+    "thumb": "PE-006-B-c5.jpg",
+    "file": "2021 Rihanna meeting U.S. Ambassador 01.jpg",
+    "w": 1536,
+    "h": 2048
+   },
+   {
+    "i": 6,
+    "thumb": "PE-006-B-c6.jpg",
+    "file": "Rihanna at Fort Belvoir.jpg",
+    "w": 960,
+    "h": 1443
+   }
+  ]
+ },
+ "PE-007-A": {
+  "id": "PE-007-A",
+  "name": "Harrison Ford",
+  "query": "Harrison Ford",
+  "title": "Harrison Ford",
+  "description": "American actor (born 1942)",
+  "pageimage": "Harrison_Ford_-_Televerse_2025-03.jpg",
+  "orig_w": 1600,
+  "orig_h": 1999,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Harrison_Ford_-_Televerse_2025-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Harrison_Ford_-_Televerse_2025-03.jpg/1280px-Harrison_Ford_-_Televerse_2025-03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-007-A.jpg"
+ },
+ "PE-007-B": {
+  "id": "PE-007-B",
+  "name": "Charli D'Amelio",
+  "query": "Charli D'Amelio",
+  "title": "Charli D'Amelio",
+  "description": "American social media personality (born 2004)",
+  "pageimage": "Charli_D'Amelio_3.jpg",
+  "orig_w": 3112,
+  "orig_h": 4096,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Charli_D%27Amelio_at_KCA_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Charli_D%27Amelio_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "raw": "PE-007-B-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-007-B-c0.jpg",
+    "file": "Charli D'Amelio in Nov 2020 5.jpg",
+    "w": 784,
+    "h": 885
+   },
+   {
+    "i": 1,
+    "thumb": "PE-007-B-c1.jpg",
+    "file": "Charli D'Amelio 3.jpg",
+    "w": 3112,
+    "h": 4096
+   },
+   {
+    "i": 2,
+    "thumb": "PE-007-B-c2.jpg",
+    "file": "Charli D'Amelio at KCA 2022.jpg",
+    "w": 646,
+    "h": 869
+   },
+   {
+    "i": 3,
+    "thumb": "PE-007-B-c3.jpg",
+    "file": "Charli D'Amelio in 2020.jpg",
+    "w": 880,
+    "h": 900
+   },
+   {
+    "i": 4,
+    "thumb": "PE-007-B-c4.jpg",
+    "file": "Charli D'Amelio 2.jpg",
+    "w": 1324,
+    "h": 1664
+   },
+   {
+    "i": 5,
+    "thumb": "PE-007-B-c5.jpg",
+    "file": "Charli D'Amelio in Nov 2020 3.jpg",
+    "w": 707,
+    "h": 872
+   },
+   {
+    "i": 6,
+    "thumb": "PE-007-B-c6.jpg",
+    "file": "Charli D'Amelio in Nov 2020.jpg",
+    "w": 801,
+    "h": 851
+   },
+   {
+    "i": 7,
+    "thumb": "PE-007-B-c7.jpg",
+    "file": "Charli D'Amelio in Nov 2020 4.jpg",
+    "w": 826,
+    "h": 801
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-008-A": {
+  "id": "PE-008-A",
+  "name": "Meryl Streep",
+  "query": "Meryl Streep",
+  "title": "Meryl Streep",
+  "description": "American actress (born 1949)",
+  "pageimage": "Meryl_Streep-_Press_conference_for_the_film_\"The_Devil_Wears_Prada_2\"_-_55194765350_(cropped1).jpg",
+  "orig_w": 1806,
+  "orig_h": 2408,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg/1280px-Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-008-A.jpg"
+ },
+ "PE-008-B": {
+  "id": "PE-008-B",
+  "name": "Scarlett Johansson",
+  "query": "Scarlett Johansson",
+  "title": "Scarlett Johansson",
+  "description": "American actress (born 1984)",
+  "pageimage": "Scarlett_Johansson-8588.jpg",
+  "orig_w": 3026,
+  "orig_h": 4035,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Scarlett_Johansson-8588.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scarlett_Johansson-8588.jpg/1280px-Scarlett_Johansson-8588.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-008-B.jpg"
+ },
+ "PE-009-A": {
+  "id": "PE-009-A",
+  "name": "Tom Hanks",
+  "query": "Tom Hanks",
+  "title": "Tom Hanks",
+  "description": "American actor and filmmaker (born 1956)",
+  "pageimage": "TomHanksPrincEdw031223_(11_of_41)_(cropped).jpg",
+  "orig_w": 1126,
+  "orig_h": 1562,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/TomHanksPrincEdw031223_%2811_of_41%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/TomHanksPrincEdw031223_%2811_of_41%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-009-A.jpg"
+ },
+ "PE-009-B": {
+  "id": "PE-009-B",
+  "name": "Keanu Reeves",
+  "query": "Keanu Reeves",
+  "title": "Keanu Reeves",
+  "description": "Canadian actor (born 1964)",
+  "pageimage": "Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg",
+  "orig_w": 2259,
+  "orig_h": 3010,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg/1280px-Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-009-B.jpg"
+ },
+ "PE-010-A": {
+  "id": "PE-010-A",
+  "name": "Julia Roberts",
+  "query": "Julia Roberts",
+  "title": "Julia Roberts",
+  "description": "American actress (born 1967)",
+  "pageimage": "Julia_Roberts_2025.jpg",
+  "orig_w": 1817,
+  "orig_h": 2726,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Julia_Roberts_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Julia_Roberts_2025.jpg/1280px-Julia_Roberts_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-010-A.jpg"
+ },
+ "PE-010-B": {
+  "id": "PE-010-B",
+  "name": "Michael Phelps",
+  "query": "Michael Phelps",
+  "title": "Michael Phelps",
+  "description": "American swimmer (born 1985)",
+  "pageimage": "Michael_Phelps_Rio_Olympics_2016.jpg",
+  "orig_w": 1094,
+  "orig_h": 1446,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Michael_Phelps_Rio_Olympics_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Michael_Phelps_Rio_Olympics_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-010-B.jpg"
+ },
+ "PE-011-A": {
+  "id": "PE-011-A",
+  "name": "Denzel Washington",
+  "query": "Denzel Washington",
+  "title": "Denzel Washington",
+  "description": "American actor (born 1954)",
+  "pageimage": "Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg",
+  "orig_w": 5060,
+  "orig_h": 7083,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg/1280px-Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-011-A.jpg"
+ },
+ "PE-011-B": {
+  "id": "PE-011-B",
+  "name": "Harry Styles",
+  "query": "Harry Styles",
+  "title": "Harry Styles",
+  "description": "English singer, songwriter, and actor (born 1994)",
+  "pageimage": "HarryStylesWembley170623_(65_of_93)_(52982678051)_(cropped_2).jpg",
+  "orig_w": 1490,
+  "orig_h": 1987,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg/1280px-HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-011-B.jpg"
+ },
+ "PE-012-A": {
+  "id": "PE-012-A",
+  "name": "Robin Williams",
+  "query": "Robin Williams",
+  "title": "Robin Williams",
+  "description": "American actor and comedian (1951–2014)",
+  "pageimage": "Robin_Williams_1996_(cropped)_2.jpg",
+  "orig_w": 1554,
+  "orig_h": 2074,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Robin_Williams_1996_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Robin_Williams_1996_%28cropped%29_2.jpg/1280px-Robin_Williams_1996_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-012-A.jpg"
+ },
+ "PE-012-B": {
+  "id": "PE-012-B",
+  "name": "Steve Jobs",
+  "query": "Steve Jobs",
+  "title": "Steve Jobs",
+  "description": "American inventor and businessman (1955–2011)",
+  "pageimage": "Steve_Jobs_Headshot_2010_(cropped_6).jpg",
+  "orig_w": 2097,
+  "orig_h": 2792,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Steve_Jobs_Headshot_2010_%28cropped_6%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Steve_Jobs_Headshot_2010_%28cropped_6%29.jpg/1280px-Steve_Jobs_Headshot_2010_%28cropped_6%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-012-B.jpg"
+ },
+ "PE-013-A": {
+  "id": "PE-013-A",
+  "name": "Morgan Freeman",
+  "query": "Morgan Freeman",
+  "title": "Morgan Freeman",
+  "description": "American actor and producer (born 1937)",
+  "pageimage": "Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_(cropped).jpg",
+  "orig_w": 2253,
+  "orig_h": 3006,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg/1280px-Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-013-A.jpg"
+ },
+ "PE-013-B": {
+  "id": "PE-013-B",
+  "name": "Katie Ledecky",
+  "query": "Katie Ledecky",
+  "title": "Katie Ledecky",
+  "description": "American swimmer (born 1997)",
+  "pageimage": "Katie_Ledecky_at_the_2023_Golden_Goggle_Awards_(cropped).jpg",
+  "orig_w": 2102,
+  "orig_h": 2659,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Katie_Ledecky_at_the_2023_Golden_Goggle_Awards_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Katie_Ledecky_at_the_2023_Golden_Goggle_Awards_%28cropped%29.jpg/1280px-Katie_Ledecky_at_the_2023_Golden_Goggle_Awards_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-013-B.jpg"
+ },
+ "PE-014-A": {
+  "id": "PE-014-A",
+  "name": "Charlie Chaplin",
+  "query": "Charlie Chaplin",
+  "title": "Charlie Chaplin",
+  "description": "English actor and filmmaker (1889–1977)",
+  "pageimage": "Charlie_Chaplin_portrait_Getty_1739411952.jpg",
+  "orig_w": 2878,
+  "orig_h": 4101,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Charlie_Chaplin_portrait_Getty_1739411952.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Charlie_Chaplin_portrait_Getty_1739411952.jpg/1280px-Charlie_Chaplin_portrait_Getty_1739411952.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-014-A.jpg"
+ },
+ "PE-014-B": {
+  "id": "PE-014-B",
+  "name": "Bruno Mars",
+  "query": "Bruno Mars",
+  "title": "Bruno Mars",
+  "description": "American singer-songwriter (born 1985)",
+  "pageimage": "BrunoMars24KMagicWorldTourLive_(cropped).jpg",
+  "orig_w": 1100,
+  "orig_h": 1505,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/BrunoMars24KMagicWorldTourLive_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/BrunoMars24KMagicWorldTourLive_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-014-B.jpg"
+ },
+ "PE-015-A": {
+  "id": "PE-015-A",
+  "name": "Judy Garland",
+  "query": "Judy Garland",
+  "title": "Judy Garland",
+  "description": "American actress and singer (1922–1969)",
+  "pageimage": "Judy_Garland_publicity_photo.png",
+  "orig_w": 2000,
+  "orig_h": 2400,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Judy_Garland_publicity_photo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Judy_Garland_publicity_photo.png/1280px-Judy_Garland_publicity_photo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-015-A.png"
+ },
+ "PE-015-B": {
+  "id": "PE-015-B",
+  "name": "King Charles III",
+  "query": "Charles III",
+  "title": "Charles III",
+  "description": "King of the United Kingdom since 2022",
+  "pageimage": "King_Charles_III_(July_2023).jpg",
+  "orig_w": 727,
+  "orig_h": 1025,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/King_Charles_III_%28July_2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/King_Charles_III_%28July_2023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-015-B.jpg"
+ },
+ "PE-016-A": {
+  "id": "PE-016-A",
+  "name": "Bruce Lee",
+  "query": "Bruce Lee",
+  "title": "Bruce Lee",
+  "description": "Martial artist and actor (1940–1973)",
+  "pageimage": "Bruce_Lee_as_Chen_Zhen_(4x5_cropped).jpg",
+  "orig_w": 2017,
+  "orig_h": 2516,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg/1280px-Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-016-A.jpg"
+ },
+ "PE-016-B": {
+  "id": "PE-016-B",
+  "name": "Shohei Ohtani",
+  "query": "Shohei Ohtani",
+  "title": "Shohei Ohtani",
+  "description": "Japanese baseball player (born 1994)",
+  "pageimage": "Dodgers_at_Nationals_(53677192000)_(cropped).jpg",
+  "orig_w": 1667,
+  "orig_h": 2145,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg/1280px-Dodgers_at_Nationals_%2853677192000%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-016-B.jpg"
+ },
+ "PE-017-A": {
+  "id": "PE-017-A",
+  "name": "Arnold Schwarzenegger",
+  "query": "Arnold Schwarzenegger",
+  "title": "Arnold Schwarzenegger",
+  "description": "Austrian and American bodybuilder, actor and politician (born 1947)",
+  "pageimage": "Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg",
+  "orig_w": 1577,
+  "orig_h": 2103,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg/1280px-Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-017-A.jpg"
+ },
+ "PE-017-B": {
+  "id": "PE-017-B",
+  "name": "Ms. Rachel",
+  "query": "Ms. Rachel",
+  "title": "Ms. Rachel",
+  "description": "American YouTuber and educator (born 1982)",
+  "pageimage": "Ms._Rachel_2026_(3x4_cropped).jpg",
+  "orig_w": 219,
+  "orig_h": 292,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Ms._Rachel_2026_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Ms._Rachel_2026_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-017-B.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-017-B-c0.jpg",
+    "file": "Rachel Ward (2012).jpg",
+    "w": 682,
+    "h": 721
+   },
+   {
+    "i": 1,
+    "thumb": "PE-017-B-c1.jpg",
+    "file": "Rachel Ward Tropfest 2012 (2).jpg",
+    "w": 1000,
+    "h": 1500
+   },
+   {
+    "i": 2,
+    "thumb": "PE-017-B-c2.jpg",
+    "file": "Rachel Ward y Richard Chamberlain.jpg",
+    "w": 3072,
+    "h": 4080
+   },
+   {
+    "i": 3,
+    "thumb": "PE-017-B-c3.jpg",
+    "file": "Rachel Griffiths 2012 (cropped).jpg",
+    "w": 1502,
+    "h": 2016
+   }
+  ]
+ },
+ "PE-018-A": {
+  "id": "PE-018-A",
+  "name": "Elvis Presley",
+  "query": "Elvis Presley",
+  "title": "Elvis Presley",
+  "description": "American singer and actor (1935–1977)",
+  "pageimage": "Elvis_Presley_promoting_Jailhouse_Rock.jpg",
+  "orig_w": 2673,
+  "orig_h": 3448,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/1280px-Elvis_Presley_promoting_Jailhouse_Rock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-018-A-orig.jpg",
+  "source_note": "full-size original"
+ },
+ "PE-018-B": {
+  "id": "PE-018-B",
+  "name": "Simone Biles",
+  "query": "Simone Biles",
+  "title": "Simone Biles",
+  "description": "American artistic gymnast (born 1997)",
+  "pageimage": "Simone_Biles_National_Team_2024.jpg",
+  "orig_w": 2838,
+  "orig_h": 4096,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Simone_Biles_National_Team_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Simone_Biles_National_Team_2024.jpg/1280px-Simone_Biles_National_Team_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-018-B.jpg"
+ },
+ "PE-019-A": {
+  "id": "PE-019-A",
+  "name": "Frank Sinatra",
+  "query": "Frank Sinatra",
+  "title": "Frank Sinatra",
+  "description": "American singer and actor (1915–1998)",
+  "pageimage": "Frank_Sinatra_(1957_studio_portrait_close-up).jpg",
+  "orig_w": 1212,
+  "orig_h": 1595,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-019-A.jpg"
+ },
+ "PE-019-B": {
+  "id": "PE-019-B",
+  "name": "Kate Middleton",
+  "query": "Catherine, Princess of Wales",
+  "title": "Catherine, Princess of Wales",
+  "description": "Member of the British royal family (born 1982)",
+  "pageimage": "Princess_of_Wales_in_2023_(cropped)02.JPG",
+  "orig_w": 1800,
+  "orig_h": 2400,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Princess_of_Wales_at_State_Banquet_2025-09-17_%280.75_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Princess_of_Wales_in_2023_%28cropped%2902.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-019-B-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-019-B-c0.jpg",
+    "file": "Princess of Wales in 2023 (cropped)03.JPG",
+    "w": 1140,
+    "h": 1520
+   },
+   {
+    "i": 1,
+    "thumb": "PE-019-B-c1.jpg",
+    "file": "Kate-freediving.jpg",
+    "w": 704,
+    "h": 960
+   },
+   {
+    "i": 2,
+    "thumb": "PE-019-B-c2.jpg",
+    "file": "Princess of Wales in 2023 (cropped)02.JPG",
+    "w": 1800,
+    "h": 2400
+   },
+   {
+    "i": 3,
+    "thumb": "PE-019-B-c3.jpg",
+    "file": "Catherine, Princess of Wales in 2022.JPG",
+    "w": 660,
+    "h": 880
+   },
+   {
+    "i": 4,
+    "thumb": "PE-019-B-c4.jpg",
+    "file": "Princess of Wales in 2023 (cropped)04.JPG",
+    "w": 1050,
+    "h": 1400
+   },
+   {
+    "i": 5,
+    "thumb": "PE-019-B-c5.jpg",
+    "file": "Catherine duchesse de Cambridge 2012.jpg",
+    "w": 1439,
+    "h": 1821
+   },
+   {
+    "i": 6,
+    "thumb": "PE-019-B-c6.jpg",
+    "file": "Carlos Alcaraz - Wimbledon Final 2023.jpg",
+    "w": 3024,
+    "h": 4032
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-020-A": {
+  "id": "PE-020-A",
+  "name": "Paul McCartney",
+  "query": "Paul McCartney",
+  "title": "Paul McCartney",
+  "description": "English musician and songwriter (born 1942)",
+  "pageimage": "MaccaLyricsRFH051121_(15_of_18)_(updated)_(cropped).jpg",
+  "orig_w": 1209,
+  "orig_h": 1613,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-020-A.jpg"
+ },
+ "PE-020-B": {
+  "id": "PE-020-B",
+  "name": "Beyoncé",
+  "query": "Beyoncé",
+  "title": "Beyoncé",
+  "description": "American singer and songwriter (born 1981)",
+  "pageimage": "Beyoncé_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg",
+  "orig_w": 900,
+  "orig_h": 1200,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-020-B.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-020-B-c0.jpg",
+    "file": "Grammy Museum - Mississippi in Cleveland, Mississippi display1.jpg",
+    "w": 3200,
+    "h": 4800
+   },
+   {
+    "i": 1,
+    "thumb": "PE-020-B-c1.jpg",
+    "file": "Angele Anang Beyonce.jpg",
+    "w": 1080,
+    "h": 1345
+   },
+   {
+    "i": 2,
+    "thumb": "PE-020-B-c2.jpg",
+    "file": "Beyoncé - Tottenham Hotspur Stadium - 1st June 2023 (10 of 118) (52946364598) (best crop).jpg",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "i": 3,
+    "thumb": "PE-020-B-c3.png",
+    "file": "Beyoncé at The Lion King European Premiere 2019.png",
+    "w": 734,
+    "h": 900
+   },
+   {
+    "i": 4,
+    "thumb": "PE-020-B-c4.jpg",
+    "file": "Beyonce Edmonton.jpg",
+    "w": 1920,
+    "h": 2426
+   },
+   {
+    "i": 5,
+    "thumb": "PE-020-B-c5.jpg",
+    "file": "Beyonce Knowles and Evangeline Lilly.jpg",
+    "w": 2480,
+    "h": 3296
+   }
+  ]
+ },
+ "PE-021-A": {
+  "id": "PE-021-A",
+  "name": "John Lennon",
+  "query": "John Lennon",
+  "title": "John Lennon",
+  "description": "English musician and activist (1940–1980)",
+  "pageimage": "John_Lennon_\"Walls_and_Bridges\"_1974_press_photo_2_(color)_(cropped).jpg",
+  "orig_w": 1381,
+  "orig_h": 1841,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg/1280px-John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_%28color%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-021-A.jpg"
+ },
+ "PE-021-B": {
+  "id": "PE-021-B",
+  "name": "Sandra Bullock",
+  "query": "Sandra Bullock",
+  "title": "Sandra Bullock",
+  "description": "American actress (born 1964)",
+  "pageimage": "Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg",
+  "orig_w": 1600,
+  "orig_h": 2000,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg/1280px-Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-021-B.jpg"
+ },
+ "PE-022-A": {
+  "id": "PE-022-A",
+  "name": "Bob Dylan",
+  "query": "Bob Dylan",
+  "title": "Bob Dylan",
+  "description": "American singer-songwriter (born 1941)",
+  "pageimage": "DylanYoungKilkenny140719v2_(50_of_52)_(52246124397)_(cropped).jpg",
+  "orig_w": 1620,
+  "orig_h": 2165,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29.jpg/1280px-DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-022-A.jpg"
+ },
+ "PE-022-B": {
+  "id": "PE-022-B",
+  "name": "Leonardo DiCaprio",
+  "query": "Leonardo DiCaprio",
+  "title": "Leonardo DiCaprio",
+  "description": "American actor (born 1974)",
+  "pageimage": "LeoPTABFI191125-28_(cropped).jpg",
+  "orig_w": 663,
+  "orig_h": 921,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/LeoPTABFI191125-28_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/LeoPTABFI191125-28_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-022-B.jpg"
+ },
+ "PE-023-A": {
+  "id": "PE-023-A",
+  "name": "Johnny Cash",
+  "query": "Johnny Cash",
+  "title": "Johnny Cash",
+  "description": "American country singer (1932–2003)",
+  "pageimage": "Johnny_Cash_1977.jpg",
+  "orig_w": 680,
+  "orig_h": 904,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Johnny_Cash_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Johnny_Cash_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-023-A.jpg"
+ },
+ "PE-023-B": {
+  "id": "PE-023-B",
+  "name": "Stephen King",
+  "query": "Stephen King",
+  "title": "Stephen King",
+  "description": "American author (born 1947)",
+  "pageimage": "Stephen_King_at_the_2024_Toronto_International_Film_Festival_2_(cropped).jpg",
+  "orig_w": 1359,
+  "orig_h": 1684,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Stephen_King_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Stephen_King_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg/1280px-Stephen_King_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-023-B.jpg"
+ },
+ "PE-024-A": {
+  "id": "PE-024-A",
+  "name": "Dolly Parton",
+  "query": "Dolly Parton",
+  "title": "Dolly Parton",
+  "description": "American singer-songwriter (1946–2026)",
+  "pageimage": "Young-Dolly-Parton_(higher_quality_scan)_(cropped).jpg",
+  "orig_w": 2049,
+  "orig_h": 2633,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Young-Dolly-Parton_%28higher_quality_scan%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Young-Dolly-Parton_%28higher_quality_scan%29_%28cropped%29.jpg/1280px-Young-Dolly-Parton_%28higher_quality_scan%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-024-A.jpg"
+ },
+ "PE-024-B": {
+  "id": "PE-024-B",
+  "name": "Adam Sandler",
+  "query": "Adam Sandler",
+  "title": "Adam Sandler",
+  "description": "American comedian and actor (born 1966)",
+  "pageimage": "Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_(3x4).jpg",
+  "orig_w": 1249,
+  "orig_h": 1831,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-024-B.jpg"
+ },
+ "PE-025-A": {
+  "id": "PE-025-A",
+  "name": "Willie Nelson",
+  "query": "Willie Nelson",
+  "title": "Willie Nelson",
+  "description": "American country musician (born 1933)",
+  "pageimage": "Willie_Nelson,_Fort_Wayne,_Indiana_(June_27,_2018)_-_Pamela_Smith_19.jpg",
+  "orig_w": 4608,
+  "orig_h": 3456,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Willie_Nelson%2C_Fort_Wayne%2C_Indiana_%28June_27%2C_2018%29_-_Pamela_Smith_19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Willie_Nelson%2C_Fort_Wayne%2C_Indiana_%28June_27%2C_2018%29_-_Pamela_Smith_19.jpg/1280px-Willie_Nelson%2C_Fort_Wayne%2C_Indiana_%28June_27%2C_2018%29_-_Pamela_Smith_19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-025-A-orig.jpg",
+  "source_note": "full-size original"
+ },
+ "PE-025-B": {
+  "id": "PE-025-B",
+  "name": "Eddie Murphy",
+  "query": "Eddie Murphy",
+  "title": "Eddie Murphy",
+  "description": "American comedian, actor, and singer (born 1961)",
+  "pageimage": "Eddie_Murphy_by_David_Shankbone.jpg",
+  "orig_w": 866,
+  "orig_h": 1256,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Eddie_Murphy_by_David_Shankbone.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Eddie_Murphy_by_David_Shankbone.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-025-B.jpg"
+ },
+ "PE-026-A": {
+  "id": "PE-026-A",
+  "name": "Aretha Franklin",
+  "query": "Aretha Franklin",
+  "title": "Aretha Franklin",
+  "description": "American soul singer (1942–2018)",
+  "pageimage": "Aretha_Franklin_1968.jpg",
+  "orig_w": 1019,
+  "orig_h": 1200,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Aretha_Franklin_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Aretha_Franklin_1968.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-026-A.jpg"
+ },
+ "PE-026-B": {
+  "id": "PE-026-B",
+  "name": "Dwayne Johnson",
+  "query": "Dwayne Johnson",
+  "title": "Dwayne Johnson",
+  "description": "American actor and professional wrestler (born 1972)",
+  "pageimage": "Dwayne_Johnson-1764_(4x5_cropped_with_moderate_headroom).jpg",
+  "orig_w": 3368,
+  "orig_h": 4210,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg/1280px-Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-026-B.jpg"
+ },
+ "PE-027-A": {
+  "id": "PE-027-A",
+  "name": "Stevie Wonder",
+  "query": "Stevie Wonder",
+  "title": "Stevie Wonder",
+  "description": "American musician (born 1950)",
+  "pageimage": "SWonderBSTHyde060719-72_(cropped).jpg",
+  "orig_w": 1479,
+  "orig_h": 1971,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/SWonderBSTHyde060719-72_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/SWonderBSTHyde060719-72_%28cropped%29.jpg/1280px-SWonderBSTHyde060719-72_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-027-A.jpg"
+ },
+ "PE-027-B": {
+  "id": "PE-027-B",
+  "name": "Adele",
+  "query": "Adele",
+  "title": "Adele",
+  "description": "English singer-songwriter (born 1988)",
+  "pageimage": "Adele_2016.jpg",
+  "orig_w": 1607,
+  "orig_h": 2134,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Adele_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Adele_2016.jpg/1280px-Adele_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-027-B.jpg"
+ },
+ "PE-028-A": {
+  "id": "PE-028-A",
+  "name": "Prince",
+  "query": "Prince (musician)",
+  "title": "Prince (musician)",
+  "description": "American musician and songwriter (1958–2016)",
+  "pageimage": "Prince_promo_picture_(1988;_cropped_and_retouched).png",
+  "orig_w": 2665,
+  "orig_h": 3400,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Prince_promo_picture_%281988%3B_cropped_and_retouched%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Prince_promo_picture_%281988%3B_cropped_and_retouched%29.png/1280px-Prince_promo_picture_%281988%3B_cropped_and_retouched%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-028-A.png"
+ },
+ "PE-028-B": {
+  "id": "PE-028-B",
+  "name": "Jim Carrey",
+  "query": "Jim Carrey",
+  "title": "Jim Carrey",
+  "description": "Canadian and American actor (born 1962)",
+  "pageimage": "Jim_Carrey_2020_cropped.jpg",
+  "orig_w": 3236,
+  "orig_h": 4312,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Jim_Carrey_2020_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Jim_Carrey_2020_cropped.jpg/1280px-Jim_Carrey_2020_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-028-B.jpg"
+ },
+ "PE-029-A": {
+  "id": "PE-029-A",
+  "name": "Madonna",
+  "query": "Madonna",
+  "title": "Madonna",
+  "description": "American singer and songwriter (born 1958)",
+  "pageimage": "MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg",
+  "orig_w": 1500,
+  "orig_h": 2400,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/MadonnaO2171023_%2897_of_133%29_%2853269593787%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/MadonnaO2171023_%2897_of_133%29_%2853269593787%29_%28cropped%29.jpg/1280px-MadonnaO2171023_%2897_of_133%29_%2853269593787%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-029-A.jpg"
+ },
+ "PE-029-B": {
+  "id": "PE-029-B",
+  "name": "Chris Hemsworth",
+  "query": "Chris Hemsworth",
+  "title": "Chris Hemsworth",
+  "description": "Australian actor (born 1983)",
+  "pageimage": "Chris_Hemsworth_-_Crime_101.jpg",
+  "orig_w": 1600,
+  "orig_h": 2000,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Chris_Hemsworth_-_Crime_101.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Chris_Hemsworth_-_Crime_101.jpg/1280px-Chris_Hemsworth_-_Crime_101.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-029-B.jpg"
+ },
+ "PE-030-A": {
+  "id": "PE-030-A",
+  "name": "Whitney Houston",
+  "query": "Whitney Houston",
+  "title": "Whitney Houston",
+  "description": "American singer and actress (1963–2012)",
+  "pageimage": "Whitney_Houston_Welcome_Heroes_1.JPEG",
+  "orig_w": 1840,
+  "orig_h": 2790,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Whitney_Houston_%28cropped3%29.JPEG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Whitney_Houston_Welcome_Heroes_1.JPEG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-030-A-parent.jpeg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-030-A-c0.jpg",
+    "file": "Whitney Houston - The Star-Ledger (1987).jpg",
+    "w": 1961,
+    "h": 2384
+   },
+   {
+    "i": 1,
+    "thumb": "PE-030-A-c1.jpg",
+    "file": "Flickr Whitney Houston performing on GMA 2009 4.jpg",
+    "w": 1283,
+    "h": 1844
+   },
+   {
+    "i": 2,
+    "thumb": "PE-030-A-c2.jpg",
+    "file": "Whitney Houston Welcome Home Heroes 1 cropped.jpg",
+    "w": 689,
+    "h": 683
+   },
+   {
+    "i": 3,
+    "thumb": "PE-030-A-c3.jpg",
+    "file": "WhitneyHoustonApril2010.jpg",
+    "w": 1217,
+    "h": 1421
+   },
+   {
+    "i": 4,
+    "thumb": "PE-030-A-c4.jpg",
+    "file": "NovyVzglyadKutikov.jpg",
+    "w": 1162,
+    "h": 1587
+   }
+  ],
+  "source_note": "uncropped parent file"
+ },
+ "PE-030-B": {
+  "id": "PE-030-B",
+  "name": "Greta Thunberg",
+  "query": "Greta Thunberg",
+  "title": "Greta Thunberg",
+  "description": "Swedish activist (born 2003)",
+  "pageimage": "Greta_Thunberg_in_May_2026_(cropped_3x4).jpg",
+  "orig_w": 743,
+  "orig_h": 990,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Greta_Thunberg_in_May_2026_%28cropped_3x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Greta_Thunberg_in_May_2026_%28cropped_3x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-030-B.jpg"
+ },
+ "PE-031-A": {
+  "id": "PE-031-A",
+  "name": "Elton John",
+  "query": "Elton John",
+  "title": "Elton John",
+  "description": "British musician and songwriter (born 1947)",
+  "pageimage": "EltonDocBFILFF101024_(4_of_17)_(cropped).jpg",
+  "orig_w": 878,
+  "orig_h": 1170,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-031-A.jpg"
+ },
+ "PE-031-B": {
+  "id": "PE-031-B",
+  "name": "Sidney Crosby",
+  "query": "Sidney Crosby",
+  "title": "Sidney Crosby",
+  "description": "Canadian ice hockey player (born 1987)",
+  "pageimage": "Sidney_Crosby_2019-01-06_1.jpg",
+  "orig_w": 3682,
+  "orig_h": 3312,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Sidney_Crosby_2019-01-06_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Sidney_Crosby_2019-01-06_1.jpg/1280px-Sidney_Crosby_2019-01-06_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-031-B.jpg"
+ },
+ "PE-032-A": {
+  "id": "PE-032-A",
+  "name": "Freddie Mercury",
+  "query": "Freddie Mercury",
+  "title": "Freddie Mercury",
+  "description": "British rock singer and songwriter (1946–1991)",
+  "pageimage": "Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg",
+  "orig_w": 3534,
+  "orig_h": 5244,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg/1280px-Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-032-A.jpg"
+ },
+ "PE-032-B": {
+  "id": "PE-032-B",
+  "name": "Ryan Gosling",
+  "query": "Ryan Gosling",
+  "title": "Ryan Gosling",
+  "description": "Canadian actor (born 1980)",
+  "pageimage": "GoslingBFI081223_(10_of_30)_(53389077811)_(cropped).jpg",
+  "orig_w": 1536,
+  "orig_h": 1572,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/08/GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg/1280px-GoslingBFI081223_%2810_of_30%29_%2853389077811%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-032-B.jpg"
+ },
+ "PE-033-A": {
+  "id": "PE-033-A",
+  "name": "David Bowie",
+  "query": "David Bowie",
+  "title": "David Bowie",
+  "description": "English musician and actor (1947–2016)",
+  "pageimage": "David_Bowie_1975.jpg",
+  "orig_w": 717,
+  "orig_h": 871,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/David_Bowie_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-033-A-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-033-A-c0.jpg",
+    "file": "David Bowie ticket - Caird Hall, Dundee, May 17, 1973.jpg",
+    "w": 1164,
+    "h": 1200
+   },
+   {
+    "i": 1,
+    "thumb": "PE-033-A-c1.jpg",
+    "file": "“Heroes” by David Bowie (Album-CD) (UK-1999).jpg",
+    "w": 3510,
+    "h": 3000
+   },
+   {
+    "i": 2,
+    "thumb": "PE-033-A-c2.jpg",
+    "file": "David Bowie (1987).jpg",
+    "w": 761,
+    "h": 945
+   },
+   {
+    "i": 3,
+    "thumb": "PE-033-A-c3.jpg",
+    "file": "David Bowie - 1983 Let's Dance Promo 009.jpg",
+    "w": 986,
+    "h": 1322
+   },
+   {
+    "i": 4,
+    "thumb": "PE-033-A-c4.jpg",
+    "file": "David Bowie 1975.jpg",
+    "w": 717,
+    "h": 871
+   },
+   {
+    "i": 5,
+    "thumb": "PE-033-A-c5.jpg",
+    "file": "David Bowie at the 2009 Tribeca Film Festival.jpg",
+    "w": 1117,
+    "h": 1653
+   },
+   {
+    "i": 6,
+    "thumb": "PE-033-A-c6.jpeg",
+    "file": "David Bowie (135687113) (cropped).jpeg",
+    "w": 615,
+    "h": 880
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-033-B": {
+  "id": "PE-033-B",
+  "name": "Jennifer Lawrence",
+  "query": "Jennifer Lawrence",
+  "title": "Jennifer Lawrence",
+  "description": "American actress and film producer (born 1990)",
+  "pageimage": "Jennifer_Lawrence,_Cannes_Film_Festival_2025.jpg",
+  "orig_w": 1051,
+  "orig_h": 1300,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jennifer_Lawrence%2C_Cannes_Film_Festival_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jennifer_Lawrence%2C_Cannes_Film_Festival_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-033-B.jpg"
+ },
+ "PE-034-A": {
+  "id": "PE-034-A",
+  "name": "Bruce Springsteen",
+  "query": "Bruce Springsteen",
+  "title": "Bruce Springsteen",
+  "description": "American musician and songwriter (born 1949)",
+  "pageimage": "Bruce_Springsteen_Springsteen-79_(cropped).jpg",
+  "orig_w": 3068,
+  "orig_h": 4089,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Bruce_Springsteen_Springsteen-79_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bruce_Springsteen_Springsteen-79_%28cropped%29.jpg/1280px-Bruce_Springsteen_Springsteen-79_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-034-A.jpg"
+ },
+ "PE-034-B": {
+  "id": "PE-034-B",
+  "name": "Usain Bolt",
+  "query": "Usain Bolt",
+  "title": "Usain Bolt",
+  "description": "Jamaican sprinter (born 1986)",
+  "pageimage": "Usain_Bolt_by_Augustas_Didzgalvis_(cropped).jpg",
+  "orig_w": 1352,
+  "orig_h": 1825,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Usain_Bolt_smiling_Berlin_2009.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Usain_Bolt_by_Augustas_Didzgalvis_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-034-B-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-034-B-c0.jpg",
+    "file": "Usain Bolt Olympics Celebration.jpg",
+    "w": 1534,
+    "h": 1944
+   },
+   {
+    "i": 1,
+    "thumb": "PE-034-B-c1.jpg",
+    "file": "Usain Bolt Rio 100m final 2016k.jpg",
+    "w": 1208,
+    "h": 2077
+   },
+   {
+    "i": 2,
+    "thumb": "PE-034-B-c2.jpg",
+    "file": "25th Laureus World Sports Awards - Red Carpet - Usain Bolt - 240422 190118 (cropped).jpg",
+    "w": 1727,
+    "h": 2304
+   },
+   {
+    "i": 3,
+    "thumb": "PE-034-B-c3.jpg",
+    "file": "Usain bolt 2007.jpg",
+    "w": 1066,
+    "h": 1600
+   },
+   {
+    "i": 4,
+    "thumb": "PE-034-B-c4.jpg",
+    "file": "Usain Bolt by Augustas Didzgalvis (cropped).jpg",
+    "w": 1352,
+    "h": 1825
+   },
+   {
+    "i": 5,
+    "thumb": "PE-034-B-c5.jpg",
+    "file": "Usain Bolt Olympics cropped.jpg",
+    "w": 768,
+    "h": 1024
+   },
+   {
+    "i": 6,
+    "thumb": "PE-034-B-c6.jpg",
+    "file": "Usain bolt 2007-2.jpg",
+    "w": 710,
+    "h": 1138
+   },
+   {
+    "i": 7,
+    "thumb": "PE-034-B-c7.jpg",
+    "file": "Usain Bolt Lightning pose.jpg",
+    "w": 2832,
+    "h": 3614
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-035-A": {
+  "id": "PE-035-A",
+  "name": "Louis Armstrong",
+  "query": "Louis Armstrong",
+  "title": "Louis Armstrong",
+  "description": "American jazz trumpeter and singer (1901–1971)",
+  "pageimage": "Louis_Armstrong_in_Color_(restored).jpg",
+  "orig_w": 6067,
+  "orig_h": 4484,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Louis_Armstrong_in_Color_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Louis_Armstrong_in_Color_%28restored%29.jpg/1280px-Louis_Armstrong_in_Color_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-035-A.jpg"
+ },
+ "PE-035-B": {
+  "id": "PE-035-B",
+  "name": "Elon Musk",
+  "query": "Elon Musk",
+  "title": "Elon Musk",
+  "description": "Industrialist (born 1971)",
+  "pageimage": "Elon_Musk_-_54820081119_(3x4_cropped,_Rule_of_thirds).jpg",
+  "orig_w": 2617,
+  "orig_h": 3489,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg/1280px-Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-035-B.jpg"
+ },
+ "PE-036-A": {
+  "id": "PE-036-A",
+  "name": "Céline Dion",
+  "query": "Celine Dion",
+  "title": "Celine Dion",
+  "description": "Canadian singer (born 1968)",
+  "pageimage": "Céline_Dion_en_2013_(cropped).JPG",
+  "orig_w": 1900,
+  "orig_h": 1897,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/C%C3%A9line_Dion_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/C%C3%A9line_Dion_en_2013_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-036-A-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-036-A-c0.jpg",
+    "file": "Celine Dion by Linda Bisset.jpg",
+    "w": 616,
+    "h": 981
+   },
+   {
+    "i": 1,
+    "thumb": "PE-036-A-c1.jpg",
+    "file": "Celine Dion Concert Singing Taking Chances 2008.jpg",
+    "w": 1171,
+    "h": 1541
+   },
+   {
+    "i": 2,
+    "thumb": "PE-036-A-c2.jpg",
+    "file": "Celine Dion Concert - Singing I'm Alive.jpg",
+    "w": 1152,
+    "h": 1773
+   },
+   {
+    "i": 3,
+    "thumb": "PE-036-A-c3.jpg",
+    "file": "Celine Dion Live 2017.jpg",
+    "w": 1098,
+    "h": 1394
+   },
+   {
+    "i": 4,
+    "thumb": "PE-036-A-c4.jpg",
+    "file": "Illustrations de Della Architettura - (Non identifié) ; Giovanni Antonio Rusconi, aut. du texte - btv1b2100061s (061 of 135).jpg",
+    "w": 1016,
+    "h": 1536
+   },
+   {
+    "i": 5,
+    "thumb": "PE-036-A-c5.jpg",
+    "file": "Céline Dion en 2013 (cropped).JPG",
+    "w": 1900,
+    "h": 1897
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-036-B": {
+  "id": "PE-036-B",
+  "name": "Caitlin Clark",
+  "query": "Caitlin Clark",
+  "title": "Caitlin Clark",
+  "description": "American basketball player (born 2002)",
+  "pageimage": "Caitlin_Clark_12_United_States_20260913_(6)_(cropped).JPG",
+  "orig_w": 1571,
+  "orig_h": 2259,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Caitlin_Clark_12_United_States_20260913_%286%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Caitlin_Clark_12_United_States_20260913_%286%29_%28cropped%29.JPG/1280px-Caitlin_Clark_12_United_States_20260913_%286%29_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-036-B.jpg"
+ },
+ "PE-037-A": {
+  "id": "PE-037-A",
+  "name": "Shania Twain",
+  "query": "Shania Twain",
+  "title": "Shania Twain",
+  "description": "Canadian singer and songwriter (born 1965)",
+  "pageimage": "Shania_Twain_Glaston2024_2806_300624_(22_of_173)_(53838020769)_(cropped).jpg",
+  "orig_w": 1595,
+  "orig_h": 2394,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Shania_Twain_Glaston2024_2806_300624_%2822_of_173%29_%2853838020769%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Shania_Twain_Glaston2024_2806_300624_%2822_of_173%29_%2853838020769%29_%28cropped%29.jpg/1280px-Shania_Twain_Glaston2024_2806_300624_%2822_of_173%29_%2853838020769%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-037-A.jpg"
+ },
+ "PE-037-B": {
+  "id": "PE-037-B",
+  "name": "Miley Cyrus",
+  "query": "Miley Cyrus",
+  "title": "Miley Cyrus",
+  "description": "American singer and actress (born 1992)",
+  "pageimage": "Miley_Cyrus_Primavera19_-226_(48986293772)_(cropped).jpg",
+  "orig_w": 1083,
+  "orig_h": 1562,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Miley_Cyrus_Primavera19_-226_%2848986293772%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Miley_Cyrus_Primavera19_-226_%2848986293772%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-037-B.jpg"
+ },
+ "PE-038-A": {
+  "id": "PE-038-A",
+  "name": "Mozart",
+  "query": "Wolfgang Amadeus Mozart",
+  "title": "Wolfgang Amadeus Mozart",
+  "description": "Composer and musician (1756–1791)",
+  "pageimage": "The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg",
+  "orig_w": 1617,
+  "orig_h": 2155,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg/1280px-The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-038-A.jpg"
+ },
+ "PE-038-B": {
+  "id": "PE-038-B",
+  "name": "Stephen Curry",
+  "query": "Stephen Curry",
+  "title": "Stephen Curry",
+  "description": "American basketball player (born 1988)",
+  "pageimage": "TechCrunch_Disrupt_2019_(48834853256)_(1).jpg",
+  "orig_w": 1821,
+  "orig_h": 2427,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Stephen_Curry%2C_Olympic_Games_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/TechCrunch_Disrupt_2019_%2848834853256%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-038-B-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-038-B-c0.jpg",
+    "file": "Stephen Curry Shooting (cropped) (cropped).jpg",
+    "w": 1581,
+    "h": 2114
+   },
+   {
+    "i": 1,
+    "thumb": "PE-038-B-c1.jpg",
+    "file": "Stephen Curry 2016 TV Week Logie Awards (cropped).jpg",
+    "w": 1033,
+    "h": 1513
+   },
+   {
+    "i": 2,
+    "thumb": "PE-038-B-c2.jpg",
+    "file": "TechCrunch Disrupt 2019 (48834853256) (1).jpg",
+    "w": 1821,
+    "h": 2427
+   },
+   {
+    "i": 3,
+    "thumb": "PE-038-B-c3.jpg",
+    "file": "Steph Curry (51913995407).jpg",
+    "w": 5503,
+    "h": 8256
+   },
+   {
+    "i": 4,
+    "thumb": "PE-038-B-c4.jpg",
+    "file": "Steph Curry (51914135232).jpg",
+    "w": 5504,
+    "h": 8256
+   },
+   {
+    "i": 5,
+    "thumb": "PE-038-B-c5.jpg",
+    "file": "Stephen Curry Shooting (cropped).jpg",
+    "w": 1830,
+    "h": 2643
+   },
+   {
+    "i": 6,
+    "thumb": "PE-038-B-c6.jpg",
+    "file": "Stephen Curry 2.jpg",
+    "w": 1811,
+    "h": 2025
+   },
+   {
+    "i": 7,
+    "thumb": "PE-038-B-c7.jpg",
+    "file": "LeBron James and Steph Curry (51914993506).jpg",
+    "w": 5502,
+    "h": 8256
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-039-A": {
+  "id": "PE-039-A",
+  "name": "Beethoven",
+  "query": "Ludwig van Beethoven",
+  "title": "Ludwig van Beethoven",
+  "description": "German composer (1770–1827)",
+  "pageimage": "Joseph_Karl_Stieler's_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg",
+  "orig_w": 4330,
+  "orig_h": 5389,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg/1280px-Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-039-A.jpg"
+ },
+ "PE-039-B": {
+  "id": "PE-039-B",
+  "name": "Emma Watson",
+  "query": "Emma Watson",
+  "title": "Emma Watson",
+  "description": "English actress (born 1990)",
+  "pageimage": "Emma_Watson_2012_Shankbone_2.JPG",
+  "orig_w": 2070,
+  "orig_h": 2587,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Emma_Watson_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Emma_Watson_2012_Shankbone_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-039-B-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-039-B-c0.jpg",
+    "file": "Emma Watson Cannes 2013.jpg",
+    "w": 679,
+    "h": 960
+   },
+   {
+    "i": 1,
+    "thumb": "PE-039-B-c1.jpg",
+    "file": "Emma Watson cooling off backstage at Glastonbury 2010 (5755870896).jpg",
+    "w": 2448,
+    "h": 3264
+   },
+   {
+    "i": 2,
+    "thumb": "PE-039-B-c2.png",
+    "file": "Emma Watson Digital Painting.png",
+    "w": 4096,
+    "h": 3350
+   },
+   {
+    "i": 3,
+    "thumb": "PE-039-B-c3.jpg",
+    "file": "Emma Watson (5930414886).jpg",
+    "w": 3456,
+    "h": 5184
+   },
+   {
+    "i": 4,
+    "thumb": "PE-039-B-c4.jpg",
+    "file": "Emma Watson, 2011.jpg",
+    "w": 2118,
+    "h": 2770
+   },
+   {
+    "i": 5,
+    "thumb": "PE-039-B-c5.jpg",
+    "file": "Emma Watson 2012 Shankbone 2.JPG",
+    "w": 2070,
+    "h": 2587
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-040-A": {
+  "id": "PE-040-A",
+  "name": "Lucille Ball",
+  "query": "Lucille Ball",
+  "title": "Lucille Ball",
+  "description": "American actress (1911–1989)",
+  "pageimage": "LDBALL1950s.jpg",
+  "orig_w": 2604,
+  "orig_h": 4168,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/LDBALL1950s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/LDBALL1950s.jpg/1280px-LDBALL1950s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-040-A.jpg"
+ },
+ "PE-040-B": {
+  "id": "PE-040-B",
+  "name": "Mark Zuckerberg",
+  "query": "Mark Zuckerberg",
+  "title": "Mark Zuckerberg",
+  "description": "American businessman and programmer (born 1984)",
+  "pageimage": "Mark_Zuckerberg_F8_2019_Keynote_(32830578717)_(cropped).jpg",
+  "orig_w": 2125,
+  "orig_h": 2832,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/P20260929DT-1655_%2855561811540%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Mark_Zuckerberg_F8_2019_Keynote_%2832830578717%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-040-B-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-040-B-c0.jpg",
+    "file": "Mark Zuckerberg F8 2019 Keynote (32830578717) (cropped).jpg",
+    "w": 2125,
+    "h": 2832
+   },
+   {
+    "i": 1,
+    "thumb": "PE-040-B-c1.jpg",
+    "file": "Mark Zuckerberg at the 37th G8 Summit in Deauville 018 v1.jpg",
+    "w": 1610,
+    "h": 2415
+   },
+   {
+    "i": 2,
+    "thumb": "PE-040-B-c2.jpg",
+    "file": "Mark Zuckerberg 2019 (cropped).jpg",
+    "w": 2142,
+    "h": 2773
+   },
+   {
+    "i": 3,
+    "thumb": "PE-040-B-c3.jpg",
+    "file": "Mark Zuckerberg F8 2018 Keynote (cropped).jpg",
+    "w": 2024,
+    "h": 2025
+   },
+   {
+    "i": 4,
+    "thumb": "PE-040-B-c4.jpg",
+    "file": "Mark Zuckerberg F8 2018 Keynote (cropped 2).jpg",
+    "w": 1300,
+    "h": 1766
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-041-A": {
+  "id": "PE-041-A",
+  "name": "Johnny Carson",
+  "query": "Johnny Carson",
+  "title": "Johnny Carson",
+  "description": "American comedian and television host (1925–2005)",
+  "pageimage": "Johnny_Carson_Tonight_Show_1965.JPG",
+  "orig_w": 710,
+  "orig_h": 945,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Johnny_Carson_Tonight_Show_1965.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Johnny_Carson_Tonight_Show_1965.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-041-A.jpg"
+ },
+ "PE-041-B": {
+  "id": "PE-041-B",
+  "name": "Taylor Swift",
+  "query": "Taylor Swift",
+  "title": "Taylor Swift",
+  "description": "American singer-songwriter (born 1989)",
+  "pageimage": "Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png",
+  "orig_w": 1801,
+  "orig_h": 2560,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png/1280px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-041-B.png"
+ },
+ "PE-042-A": {
+  "id": "PE-042-A",
+  "name": "Betty White",
+  "query": "Betty White",
+  "title": "Betty White",
+  "description": "American actress and comedian (1922–2021)",
+  "pageimage": "Betty_White_1988_Emmy_Awards.jpg",
+  "orig_w": 1565,
+  "orig_h": 1037,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Betty_White_1988_Emmy_Awards_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Betty_White_1988_Emmy_Awards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-042-A-parent.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-042-A-c0.jpg",
+    "file": "BettyWhiteJune09.jpg",
+    "w": 1303,
+    "h": 1698
+   },
+   {
+    "i": 1,
+    "thumb": "PE-042-A-c1.jpg",
+    "file": "Betty White 2010.jpg",
+    "w": 1857,
+    "h": 2364
+   },
+   {
+    "i": 2,
+    "thumb": "PE-042-A-c2.jpg",
+    "file": "Betty White (1).jpg",
+    "w": 1037,
+    "h": 1566
+   },
+   {
+    "i": 3,
+    "thumb": "PE-042-A-c3.jpg",
+    "file": "Betty White 2010 Time 100 Shankbone.jpg",
+    "w": 1892,
+    "h": 2408
+   },
+   {
+    "i": 4,
+    "thumb": "PE-042-A-c4.jpg",
+    "file": "Betty White 1989 Emmy Awards.jpg",
+    "w": 696,
+    "h": 1323
+   },
+   {
+    "i": 5,
+    "thumb": "PE-042-A-c5.jpg",
+    "file": "Betty White and Barack Obama in the Oval Office (cropped).jpg",
+    "w": 2544,
+    "h": 2726
+   },
+   {
+    "i": 6,
+    "thumb": "PE-042-A-c6.jpg",
+    "file": "Betty White (1989).jpg",
+    "w": 1002,
+    "h": 1371
+   },
+   {
+    "i": 7,
+    "thumb": "PE-042-A-c7.jpg",
+    "file": "Betty White 3 2010 Time 100 Shankbone.jpg",
+    "w": 1836,
+    "h": 2337
+   }
+  ],
+  "source_note": "uncropped parent file"
+ },
+ "PE-042-B": {
+  "id": "PE-042-B",
+  "name": "Tiger Woods",
+  "query": "Tiger Woods",
+  "title": "Tiger Woods",
+  "description": "American professional golfer (born 1975)",
+  "pageimage": "President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_(54341713089)_(cropped).jpg",
+  "orig_w": 806,
+  "orig_h": 1126,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-042-B.jpg"
+ },
+ "PE-043-A": {
+  "id": "PE-043-A",
+  "name": "Mister Rogers",
+  "query": "Fred Rogers",
+  "title": "Fred Rogers",
+  "description": "American TV personality (1928–2003)",
+  "pageimage": "Fred-Rogers_1988_(full)_(cropped).jpg",
+  "orig_w": 1010,
+  "orig_h": 1346,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Fred-Rogers_1988_%28full%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Fred-Rogers_1988_%28full%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-043-A.jpg"
+ },
+ "PE-043-B": {
+  "id": "PE-043-B",
+  "name": "Chappell Roan",
+  "query": "Chappell Roan",
+  "title": "Chappell Roan",
+  "description": "American singer and songwriter (born 1998)",
+  "pageimage": "ChappellRoanRockES200825-198_(cropped).jpg",
+  "orig_w": 1590,
+  "orig_h": 2122,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/ChappellRoanRockES200825-198_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/ChappellRoanRockES200825-198_%28cropped%29.jpg/1280px-ChappellRoanRockES200825-198_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-043-B.jpg"
+ },
+ "PE-044-A": {
+  "id": "PE-044-A",
+  "name": "Bob Ross",
+  "query": "Bob Ross",
+  "title": "Bob Ross",
+  "description": "American painter and TV host (1942–1995)",
+  "pageimage": "Bob_Ross_and_Bill_Alexander_publicity_photo_(c._1982).jpg",
+  "orig_w": 1932,
+  "orig_h": 2692,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Bob_Ross_publicity_photo_%28c._1982%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Bob_Ross_and_Bill_Alexander_publicity_photo_%28c._1982%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-044-A-parent.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-044-A-c0.jpg",
+    "file": "Village Arts & Crafts ad for Steve Ross.jpg",
+    "w": 2878,
+    "h": 2654
+   },
+   {
+    "i": 1,
+    "thumb": "PE-044-A-c1.jpg",
+    "file": "Bob Ross and Bill Alexander publicity photo (c. 1982).jpg",
+    "w": 1932,
+    "h": 2692
+   },
+   {
+    "i": 2,
+    "thumb": "PE-044-A-c2.webp",
+    "file": "Bob Ross painting class ad (1982).webp",
+    "w": 1046,
+    "h": 1078
+   },
+   {
+    "i": 3,
+    "thumb": "PE-044-A-c3.jpg",
+    "file": "New Orleans October 2023 visit 14.jpg",
+    "w": 3024,
+    "h": 4032
+   },
+   {
+    "i": 4,
+    "thumb": "PE-044-A-c4.jpg",
+    "file": "Davis Graveyard, 2024 - 18.jpg",
+    "w": 3024,
+    "h": 4032
+   }
+  ],
+  "source_note": "uncropped parent file"
+ },
+ "PE-044-B": {
+  "id": "PE-044-B",
+  "name": "Will Smith",
+  "query": "Will Smith",
+  "title": "Will Smith",
+  "description": "American actor and rapper (born 1968)",
+  "pageimage": "TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_(48834070763)_(cropped).jpg",
+  "orig_w": 1296,
+  "orig_h": 1753,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg/1280px-TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-044-B.jpg"
+ },
+ "PE-045-A": {
+  "id": "PE-045-A",
+  "name": "Julia Child",
+  "query": "Julia Child",
+  "title": "Julia Child",
+  "description": "American cooking personality (1912–2004)",
+  "pageimage": "Julia_Child_1994.jpg",
+  "orig_w": 1560,
+  "orig_h": 2322,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Julia_Child_portrait_by_%C2%A9Lynn_Gilbert%2C_1978.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Julia_Child_1994.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-045-A-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-045-A-c0.jpg",
+    "file": "Julia Child 1994.jpg",
+    "w": 1560,
+    "h": 2322
+   },
+   {
+    "i": 1,
+    "thumb": "PE-045-A-c1.jpg",
+    "file": "Dorie Greenspan & Julia Child's signatures in cookbook.jpg",
+    "w": 1901,
+    "h": 2631
+   },
+   {
+    "i": 2,
+    "thumb": "PE-045-A-c2.jpg",
+    "file": "Cleopatra Birrenbach with Julia Child wearing Cleopatra's scarf in 2000.jpg",
+    "w": 1416,
+    "h": 1539
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-045-B": {
+  "id": "PE-045-B",
+  "name": "Travis Kelce",
+  "query": "Travis Kelce",
+  "title": "Travis Kelce",
+  "description": "American football player (born 1989)",
+  "pageimage": "Travis_Kelce_2021.jpg",
+  "orig_w": 1177,
+  "orig_h": 1394,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Travis_Kelce_in_the_Oval_Office_of_the_White_House_on_June_5%2C_2023_-_P20230605AS-0902_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Travis_Kelce_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-045-B-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-045-B-c0.jpg",
+    "file": "Travis Kelce 2021.jpg",
+    "w": 1177,
+    "h": 1394
+   },
+   {
+    "i": 1,
+    "thumb": "PE-045-B-c1.jpg",
+    "file": "Chiefs 361 (51615694173).jpg",
+    "w": 4000,
+    "h": 6000
+   },
+   {
+    "i": 2,
+    "thumb": "PE-045-B-c2.jpg",
+    "file": "Travis Kelce, Chase Young (51615695178).jpg",
+    "w": 4000,
+    "h": 6000
+   },
+   {
+    "i": 3,
+    "thumb": "PE-045-B-c3.jpg",
+    "file": "Travis Kelce, Chase Young (51616128484).jpg",
+    "w": 4000,
+    "h": 6000
+   },
+   {
+    "i": 4,
+    "thumb": "PE-045-B-c4.jpg",
+    "file": "Travis Kelce, Chase Young (51615469201).jpg",
+    "w": 4000,
+    "h": 6000
+   },
+   {
+    "i": 5,
+    "thumb": "PE-045-B-c5.jpg",
+    "file": "Travis Kelce (51616342210).jpg",
+    "w": 4000,
+    "h": 6000
+   },
+   {
+    "i": 6,
+    "thumb": "PE-045-B-c6.jpg",
+    "file": "Travis Kelce, Chase Young (51615475371).jpg",
+    "w": 4000,
+    "h": 6000
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-046-A": {
+  "id": "PE-046-A",
+  "name": "Oprah Winfrey",
+  "query": "Oprah Winfrey",
+  "title": "Oprah Winfrey",
+  "description": "American actress and media mogul (born 1954)",
+  "pageimage": "Oprah_Winfrey_2016.jpg",
+  "orig_w": 1108,
+  "orig_h": 1604,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Oprah_Winfrey_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Oprah_Winfrey_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-046-A.jpg"
+ },
+ "PE-046-B": {
+  "id": "PE-046-B",
+  "name": "Jeff Bezos",
+  "query": "Jeff Bezos",
+  "title": "Jeff Bezos",
+  "description": "American businessman (born 1964)",
+  "pageimage": "260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg",
+  "orig_w": 1046,
+  "orig_h": 1395,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-046-B.jpg"
+ },
+ "PE-047-A": {
+  "id": "PE-047-A",
+  "name": "Alex Trebek",
+  "query": "Alex Trebek",
+  "title": "Alex Trebek",
+  "description": "Canadian-American TV personality (1940–2020)",
+  "pageimage": "Alex_Trebek_at_the_71st_Annual_Peabody_Awards_(cropped).jpg",
+  "orig_w": 1416,
+  "orig_h": 2002,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Alex_Trebek_at_the_71st_Annual_Peabody_Awards_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Alex_Trebek_at_the_71st_Annual_Peabody_Awards_%28cropped%29.jpg/1280px-Alex_Trebek_at_the_71st_Annual_Peabody_Awards_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-047-A.jpg"
+ },
+ "PE-047-B": {
+  "id": "PE-047-B",
+  "name": "Jerry Seinfeld",
+  "query": "Jerry Seinfeld",
+  "title": "Jerry Seinfeld",
+  "description": "American comedian and actor (born 1954)",
+  "pageimage": "Jerry_Seinfeld_2023.jpg",
+  "orig_w": 910,
+  "orig_h": 1146,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Jerry_Seinfeld_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Jerry_Seinfeld_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-047-B.jpg"
+ },
+ "PE-048-A": {
+  "id": "PE-048-A",
+  "name": "Bill Murray",
+  "query": "Bill Murray",
+  "title": "Bill Murray",
+  "description": "American actor and comedian (born 1950)",
+  "pageimage": "Bill_Murray_at_the_2025_Sundance_Film_Festival_2_(cropped).jpg",
+  "orig_w": 2327,
+  "orig_h": 3101,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg/1280px-Bill_Murray_at_the_2025_Sundance_Film_Festival_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-048-A.jpg"
+ },
+ "PE-048-B": {
+  "id": "PE-048-B",
+  "name": "George W. Bush",
+  "query": "George W. Bush",
+  "title": "George W. Bush",
+  "description": "President of the United States from 2001 to 2009",
+  "pageimage": "George-W-Bush.jpeg",
+  "orig_w": 2267,
+  "orig_h": 3000,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/George-W-Bush.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/George-W-Bush.jpeg/1280px-George-W-Bush.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-048-B.jpeg"
+ },
+ "PE-049-A": {
+  "id": "PE-049-A",
+  "name": "Steve Martin",
+  "query": "Steve Martin",
+  "title": "Steve Martin",
+  "description": "American comedian, actor, musician and writer (born 1945)",
+  "pageimage": "Steve_Martin,_2017-08-11_(cropped).jpg",
+  "orig_w": 1098,
+  "orig_h": 1395,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Steve_Martin%2C_2017-08-11_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Steve_Martin%2C_2017-08-11_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-049-A.jpg"
+ },
+ "PE-049-B": {
+  "id": "PE-049-B",
+  "name": "Margot Robbie",
+  "query": "Margot Robbie",
+  "title": "Margot Robbie",
+  "description": "Australian actress and film producer (born 1990)",
+  "pageimage": "Margot_Robbie_Wuthering_Heights_premiere_(cropped).jpg",
+  "orig_w": 1640,
+  "orig_h": 2460,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg/1280px-Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-049-B.jpg"
+ },
+ "PE-050-A": {
+  "id": "PE-050-A",
+  "name": "David Attenborough",
+  "query": "David Attenborough",
+  "title": "David Attenborough",
+  "description": "English broadcaster and natural historian (born 1926)",
+  "pageimage": "David_Attenborough_in_2025.jpg",
+  "orig_w": 3000,
+  "orig_h": 4000,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/David_Attenborough_in_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/David_Attenborough_in_2025.jpg/1280px-David_Attenborough_in_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-050-A.jpg"
+ },
+ "PE-050-B": {
+  "id": "PE-050-B",
+  "name": "Joe Biden",
+  "query": "Joe Biden",
+  "title": "Joe Biden",
+  "description": "President of the United States from 2021 to 2025",
+  "pageimage": "Joe_Biden_presidential_portrait_(3x4_cropped2).jpg",
+  "orig_w": 2179,
+  "orig_h": 2905,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Joe_Biden_presidential_portrait_%283x4_cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Joe_Biden_presidential_portrait_%283x4_cropped2%29.jpg/1280px-Joe_Biden_presidential_portrait_%283x4_cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-050-B.jpg"
+ },
+ "PE-051-A": {
+  "id": "PE-051-A",
+  "name": "Muhammad Ali",
+  "query": "Muhammad Ali",
+  "title": "Muhammad Ali",
+  "description": "American boxer and activist (1942–2016)",
+  "pageimage": "Muhammad_Ali_NYWTS.jpg",
+  "orig_w": 2932,
+  "orig_h": 3669,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Muhammad_Ali_NYWTS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Muhammad_Ali_NYWTS.jpg/1280px-Muhammad_Ali_NYWTS.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-051-A.jpg"
+ },
+ "PE-051-B": {
+  "id": "PE-051-B",
+  "name": "Kendrick Lamar",
+  "query": "Kendrick Lamar",
+  "title": "Kendrick Lamar",
+  "description": "American rapper and songwriter (born 1987)",
+  "pageimage": "KendrickSZASPurs230725-144_(cropped)_desaturated.jpg",
+  "orig_w": 1116,
+  "orig_h": 1558,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-051-B.jpg"
+ },
+ "PE-052-A": {
+  "id": "PE-052-A",
+  "name": "Michael Jordan",
+  "query": "Michael Jordan",
+  "title": "Michael Jordan",
+  "description": "American basketball player and businessman (born 1963)",
+  "pageimage": "Michael_Jordan.jpg",
+  "orig_w": 1633,
+  "orig_h": 2162,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Michael_Jordan_in_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Michael_Jordan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-052-A-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-052-A-c0.jpg",
+    "file": "Michael Jordan.jpg",
+    "w": 1633,
+    "h": 2162
+   },
+   {
+    "i": 1,
+    "thumb": "PE-052-A-c1.jpg",
+    "file": "Museo ferragamo, modello per calzature su misura di michael jordan.JPG",
+    "w": 2144,
+    "h": 4296
+   },
+   {
+    "i": 2,
+    "thumb": "PE-052-A-c2.jpg",
+    "file": "Michael Jordan holds up his Chicago Bulls jersey on September 12, 1984 (closeup).jpg",
+    "w": 2476,
+    "h": 3310
+   },
+   {
+    "i": 3,
+    "thumb": "PE-052-A-c3.jpg",
+    "file": "Michael Jordan - 1984 (1).jpg",
+    "w": 6000,
+    "h": 7000
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-052-B": {
+  "id": "PE-052-B",
+  "name": "Pedro Pascal",
+  "query": "Pedro Pascal",
+  "title": "Pedro Pascal",
+  "description": "Chilean and American actor (born 1975)",
+  "pageimage": "Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg",
+  "orig_w": 3333,
+  "orig_h": 5000,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg/1280px-Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-052-B.jpg"
+ },
+ "PE-053-A": {
+  "id": "PE-053-A",
+  "name": "Wayne Gretzky",
+  "query": "Wayne Gretzky",
+  "title": "Wayne Gretzky",
+  "description": "Canadian ice hockey player and coach (born 1961)",
+  "pageimage": "Andrew_Scheer_with_Wayne_Gretzky_(48055697168)_(cropped).jpg",
+  "orig_w": 978,
+  "orig_h": 1303,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Andrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Andrew_Scheer_with_Wayne_Gretzky_%2848055697168%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-053-A.jpg"
+ },
+ "PE-053-B": {
+  "id": "PE-053-B",
+  "name": "Tom Cruise",
+  "query": "Tom Cruise",
+  "title": "Tom Cruise",
+  "description": "American actor and film producer (born 1962)",
+  "pageimage": "Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg",
+  "orig_w": 1600,
+  "orig_h": 2000,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg/1280px-Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-053-B.jpg"
+ },
+ "PE-054-A": {
+  "id": "PE-054-A",
+  "name": "Babe Ruth",
+  "query": "Babe Ruth",
+  "title": "Babe Ruth",
+  "description": "American baseball player (1895–1948)",
+  "pageimage": "Babe_Ruth2.jpg",
+  "orig_w": 2623,
+  "orig_h": 3456,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Babe_Ruth2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Babe_Ruth2.jpg/1280px-Babe_Ruth2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-054-A-orig.jpg",
+  "source_note": "full-size original"
+ },
+ "PE-054-B": {
+  "id": "PE-054-B",
+  "name": "Martha Stewart",
+  "query": "Martha Stewart",
+  "title": "Martha Stewart",
+  "description": "American businesswoman, writer, TV personality (born 1941)",
+  "pageimage": "Martha_Stewart_(48926315347)_(cropped).jpg",
+  "orig_w": 1318,
+  "orig_h": 1816,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Martha_Stewart_%2848926315347%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Martha_Stewart_%2848926315347%29_%28cropped%29.jpg/1280px-Martha_Stewart_%2848926315347%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-054-B.jpg"
+ },
+ "PE-055-A": {
+  "id": "PE-055-A",
+  "name": "Jackie Robinson",
+  "query": "Jackie Robinson",
+  "title": "Jackie Robinson",
+  "description": "American baseball player (1919–1972)",
+  "pageimage": "Jackie_Robinson,_NPG_97_135.jpg",
+  "orig_w": 3386,
+  "orig_h": 4361,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Jackie_Robinson%2C_NPG_97_135.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Jackie_Robinson%2C_NPG_97_135.jpg/1280px-Jackie_Robinson%2C_NPG_97_135.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-055-A.jpg"
+ },
+ "PE-055-B": {
+  "id": "PE-055-B",
+  "name": "Malala Yousafzai",
+  "query": "Malala Yousafzai",
+  "title": "Malala Yousafzai",
+  "description": "Pakistani education activist (born 1997)",
+  "pageimage": "Malala_Yousafzai_2023_portrait_2x3.jpg",
+  "orig_w": 3073,
+  "orig_h": 4607,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Malala_Yousafzai_2023_portrait_2x3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Malala_Yousafzai_2023_portrait_2x3.jpg/1280px-Malala_Yousafzai_2023_portrait_2x3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-055-B.jpg"
+ },
+ "PE-056-A": {
+  "id": "PE-056-A",
+  "name": "Pelé",
+  "query": "Pelé",
+  "title": "Pelé",
+  "description": "Brazilian footballer (1940–2022)",
+  "pageimage": "Pelé_Mar_del_Plata_1965.PNG",
+  "orig_w": 796,
+  "orig_h": 1191,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Pel%C3%A9_Mar_del_Plata_1965.PNG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-056-A-pick.png",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-056-A-x0.jpg",
+    "file": "Pelé madurga.JPG",
+    "w": 1457,
+    "h": 1524
+   },
+   {
+    "i": 1,
+    "thumb": "PE-056-A-x1.png",
+    "file": "Pelé Mar del Plata 1965.PNG",
+    "w": 796,
+    "h": 1191
+   },
+   {
+    "i": 2,
+    "thumb": "PE-056-A-x2.jpg",
+    "file": "Pele celebrating 1970.jpg",
+    "w": 3000,
+    "h": 1926
+   },
+   {
+    "i": 3,
+    "thumb": "PE-056-A-x3.jpg",
+    "file": "Pelé México 70.jpg",
+    "w": 938,
+    "h": 1346
+   },
+   {
+    "i": 4,
+    "thumb": "PE-056-A-x4.jpg",
+    "file": "General Hernán Terrazas y su familia con Pelé en el Hotel Copacabana (1970).jpg",
+    "w": 878,
+    "h": 591
+   },
+   {
+    "i": 5,
+    "thumb": "PE-056-A-x5.jpg",
+    "file": "Pele celebrating 1970 (cropped).jpg",
+    "w": 1045,
+    "h": 976
+   },
+   {
+    "i": 6,
+    "thumb": "PE-056-A-x6.jpg",
+    "file": "Museu do Futebol, Camisa seleção brasileira Pelé (1970).jpg",
+    "w": 1049,
+    "h": 2174
+   },
+   {
+    "i": 7,
+    "thumb": "PE-056-A-x7.jpg",
+    "file": "Alckmin prestigia inauguração do Museu Pelé em Santos. (14434411301).jpg",
+    "w": 3000,
+    "h": 2000
+   },
+   {
+    "i": 8,
+    "thumb": "PE-056-A-x8.jpg",
+    "file": "Alckmin prestigia inauguração do Museu Pelé em Santos. (14457943833).jpg",
+    "w": 3000,
+    "h": 2000
+   },
+   {
+    "i": 9,
+    "thumb": "PE-056-A-x9.jpg",
+    "file": "Alckmin prestigia inauguração do Museu Pelé em Santos. (14251157108).jpg",
+    "w": 3000,
+    "h": 2000
+   },
+   {
+    "i": 10,
+    "thumb": "PE-056-A-x10.jpg",
+    "file": "Alckmin prestigia inauguração do Museu Pelé em Santos. (14251151820).jpg",
+    "w": 3000,
+    "h": 2000
+   },
+   {
+    "i": 11,
+    "thumb": "PE-056-A-x11.jpg",
+    "file": "Alckmin prestigia inauguração do Museu Pelé em Santos. (14251107989).jpg",
+    "w": 3000,
+    "h": 2000
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-056-B": {
+  "id": "PE-056-B",
+  "name": "Olivia Rodrigo",
+  "query": "Olivia Rodrigo",
+  "title": "Olivia Rodrigo",
+  "description": "American singer-songwriter and actress (born 2003)",
+  "pageimage": "Glasto2025-546_(cropped)_2.jpg",
+  "orig_w": 1433,
+  "orig_h": 2111,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Glasto2025-546_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Glasto2025-546_%28cropped%29_2.jpg/1280px-Glasto2025-546_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-056-B.jpg"
+ },
+ "PE-057-A": {
+  "id": "PE-057-A",
+  "name": "Arnold Palmer",
+  "query": "Arnold Palmer",
+  "title": "Arnold Palmer",
+  "description": "American professional golfer (1929–2016)",
+  "pageimage": "President_George_W._Bush_and_Arnold_Palmer.jpg",
+  "orig_w": 3054,
+  "orig_h": 3150,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/YN3ArnoldPalmer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/President_George_W._Bush_and_Arnold_Palmer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "raw": "PE-057-A-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-057-A-c0.jpg",
+    "file": "President George W. Bush and Arnold Palmer.jpg",
+    "w": 3054,
+    "h": 3150
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-057-B": {
+  "id": "PE-057-B",
+  "name": "Lionel Messi",
+  "query": "Lionel Messi",
+  "title": "Lionel Messi",
+  "description": "Argentine footballer (born 1987)",
+  "pageimage": "Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+  "orig_w": 3333,
+  "orig_h": 5000,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/1280px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-057-B.jpg"
+ },
+ "PE-058-A": {
+  "id": "PE-058-A",
+  "name": "Jack Nicklaus",
+  "query": "Jack Nicklaus",
+  "title": "Jack Nicklaus",
+  "description": "American professional golfer (born 1940)",
+  "pageimage": "Panther_National_Jack_and_Justin-8452_(3x4_cropped).jpg",
+  "orig_w": 1325,
+  "orig_h": 1766,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Panther_National_Jack_and_Justin-8452_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Panther_National_Jack_and_Justin-8452_%283x4_cropped%29.jpg/1280px-Panther_National_Jack_and_Justin-8452_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-058-A.jpg"
+ },
+ "PE-058-B": {
+  "id": "PE-058-B",
+  "name": "Jennifer Aniston",
+  "query": "Jennifer Aniston",
+  "title": "Jennifer Aniston",
+  "description": "American actress (born 1969)",
+  "pageimage": "JenniferAnistonHWoFFeb2012.jpg",
+  "orig_w": 716,
+  "orig_h": 754,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/JenniferAnistonHWoFFeb2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/JenniferAnistonHWoFFeb2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-058-B.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-058-B-c0.jpg",
+    "file": "JenniferAnistonHWoFFeb2012.jpg",
+    "w": 716,
+    "h": 754
+   },
+   {
+    "i": 1,
+    "thumb": "PE-058-B-c1.jpg",
+    "file": "Jennifer Aniston Handprints (7960324128).jpg",
+    "w": 1063,
+    "h": 1600
+   },
+   {
+    "i": 2,
+    "thumb": "PE-058-B-c2.jpg",
+    "file": "Market Street, San Francisco (5753583769).jpg",
+    "w": 900,
+    "h": 1200
+   },
+   {
+    "i": 3,
+    "thumb": "PE-058-B-c3.jpg",
+    "file": "Jennifer Aniston image 2 (cropped).jpg",
+    "w": 750,
+    "h": 1000
+   }
+  ]
+ },
+ "PE-059-A": {
+  "id": "PE-059-A",
+  "name": "Billie Jean King",
+  "query": "Billie Jean King",
+  "title": "Billie Jean King",
+  "description": "American tennis player (born 1943)",
+  "pageimage": "Billie_Jean_King_at_the_2026_Sundance_Film_Festival_02_(crop_2).jpg",
+  "orig_w": 2250,
+  "orig_h": 2998,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Billie_Jean_King_at_the_2026_Sundance_Film_Festival_02_%28crop_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Billie_Jean_King_at_the_2026_Sundance_Film_Festival_02_%28crop_2%29.jpg/1280px-Billie_Jean_King_at_the_2026_Sundance_Film_Festival_02_%28crop_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-059-A.jpg"
+ },
+ "PE-059-B": {
+  "id": "PE-059-B",
+  "name": "Pope Leo XIV",
+  "query": "Pope Leo XIV",
+  "title": "Pope Leo XIV",
+  "description": "Head of the Catholic Church since 2025",
+  "pageimage": "Pope_Leo_XIV_3_(3x4_cropped).png",
+  "orig_w": 2064,
+  "orig_h": 2755,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Pope_Leo_XIV_3_%283x4_cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Pope_Leo_XIV_3_%283x4_cropped%29.png/1920px-Pope_Leo_XIV_3_%283x4_cropped%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-059-B.png"
+ },
+ "PE-060-A": {
+  "id": "PE-060-A",
+  "name": "Larry Bird",
+  "query": "Larry Bird",
+  "title": "Larry Bird",
+  "description": "American basketball player (born 1956)",
+  "pageimage": "Larry_Bird_Lipofsky_(high_quality).jpg",
+  "orig_w": 1932,
+  "orig_h": 2600,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Larrybird.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Larry_Bird_Lipofsky_%28high_quality%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-060-A-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-060-A-x0.jpg",
+    "file": "Houston Rockets at Boston Celtics 1979-10-12 (Official Scorer's Report) (Larry Bird crop).jpg",
+    "w": 1506,
+    "h": 362
+   },
+   {
+    "i": 1,
+    "thumb": "PE-060-A-x1.jpg",
+    "file": "Mayor Raymond L. Flynn cutting cake with Larry Bird at victory celebration for Boston Celtics (9614721531).jpg",
+    "w": 5270,
+    "h": 3574
+   },
+   {
+    "i": 2,
+    "thumb": "PE-060-A-x2.jpg",
+    "file": "Larry Bird Lipofsky (high quality).jpg",
+    "w": 1932,
+    "h": 2600
+   },
+   {
+    "i": 3,
+    "thumb": "PE-060-A-x3.jpg",
+    "file": "Larry Bird Lipofsky (high quality) (cropped).jpg",
+    "w": 1041,
+    "h": 1550
+   },
+   {
+    "i": 4,
+    "thumb": "PE-060-A-x4.jpeg",
+    "file": "Official Scorer's Report - Boston Celtics at Cleveland Cavaliers, October 13, 1979 (Larry Bird's second NBA game).jpeg",
+    "w": 757,
+    "h": 1024
+   },
+   {
+    "i": 5,
+    "thumb": "PE-060-A-x5.jpg",
+    "file": "Abdul jabbar v larry bird 1987.jpg",
+    "w": 1040,
+    "h": 1456
+   },
+   {
+    "i": 6,
+    "thumb": "PE-060-A-x6.jpg",
+    "file": "Larry Bird vs Adrian Dantley celtics vs pistons May 26, 1987.jpg",
+    "w": 1184,
+    "h": 2172
+   },
+   {
+    "i": 7,
+    "thumb": "PE-060-A-x7.jpg",
+    "file": "Bernard Cardinal Law, Larry Bird and Mayor Raymond L. Flynn (9519694234).jpg",
+    "w": 5793,
+    "h": 4633
+   },
+   {
+    "i": 8,
+    "thumb": "PE-060-A-x8.jpg",
+    "file": "Bernard Francis Law.jpg",
+    "w": 1907,
+    "h": 2384
+   },
+   {
+    "i": 9,
+    "thumb": "PE-060-A-x9.jpg",
+    "file": "Bernard Law (9519694234).jpg",
+    "w": 2271,
+    "h": 3027
+   },
+   {
+    "i": 10,
+    "thumb": "PE-060-A-x10.jpg",
+    "file": "Mayor Raymond L. Flynn (9519694234).jpg",
+    "w": 1972,
+    "h": 2629
+   },
+   {
+    "i": 11,
+    "thumb": "PE-060-A-x11.jpg",
+    "file": "Mashpee Accounts, 1769 - DPLA - 2069fbd955c7bbd427b4328f1569e668 (page 2).jpg",
+    "w": 4771,
+    "h": 5521
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-060-B": {
+  "id": "PE-060-B",
+  "name": "MrBeast",
+  "query": "MrBeast",
+  "title": "MrBeast",
+  "description": "American YouTuber and philanthropist (born 1998)",
+  "pageimage": "MrBeast_in_2026_(cropped_4).png",
+  "orig_w": 1862,
+  "orig_h": 2484,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/MrBeast_in_2026_%28cropped_4%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/MrBeast_in_2026_%28cropped_4%29.png/1280px-MrBeast_in_2026_%28cropped_4%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-060-B.png"
+ },
+ "PE-061-A": {
+  "id": "PE-061-A",
+  "name": "Magic Johnson",
+  "query": "Magic Johnson",
+  "title": "Magic Johnson",
+  "description": "American basketball player and entrepreneur (born 1959)",
+  "pageimage": "Magic_Johnson_at_SXSW_2022_(51958828669)_(cropped).jpg",
+  "orig_w": 1295,
+  "orig_h": 1725,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg/1280px-Magic_Johnson_at_SXSW_2022_%2851958828669%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-061-A.jpg"
+ },
+ "PE-061-B": {
+  "id": "PE-061-B",
+  "name": "Justin Bieber",
+  "query": "Justin Bieber",
+  "title": "Justin Bieber",
+  "description": "Canadian singer (born 1994)",
+  "pageimage": "Justin_Bieber_in_Rosemont,_Illinois_(2015)_(cropped).jpg",
+  "orig_w": 1192,
+  "orig_h": 1405,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Justin_Bieber_in_Rosemont%2C_Illinois_%282015%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-061-B-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-061-B-c0.jpg",
+    "file": "Justin Bieber in 2015.jpg",
+    "w": 980,
+    "h": 1401
+   },
+   {
+    "i": 1,
+    "thumb": "PE-061-B-c1.jpg",
+    "file": "6Justin Bieber.jpg",
+    "w": 2784,
+    "h": 4320
+   },
+   {
+    "i": 2,
+    "thumb": "PE-061-B-c2.jpg",
+    "file": "Justin Bieber Madame Tussauds London.jpg",
+    "w": 3995,
+    "h": 6718
+   },
+   {
+    "i": 3,
+    "thumb": "PE-061-B-c3.png",
+    "file": "Justin Bieber.png",
+    "w": 719,
+    "h": 959
+   },
+   {
+    "i": 4,
+    "thumb": "PE-061-B-c4.jpg",
+    "file": "Justin Bieber in Rosemont, Illinois (2015) (cropped).jpg",
+    "w": 1192,
+    "h": 1405
+   },
+   {
+    "i": 5,
+    "thumb": "PE-061-B-c5.jpg",
+    "file": "Believe Tour 16, 2012.jpg",
+    "w": 1774,
+    "h": 2381
+   },
+   {
+    "i": 6,
+    "thumb": "PE-061-B-c6.jpg",
+    "file": "Believe Tour 8, 2012.jpg",
+    "w": 2079,
+    "h": 2391
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-062-A": {
+  "id": "PE-062-A",
+  "name": "Joe Montana",
+  "query": "Joe Montana",
+  "title": "Joe Montana",
+  "description": "American football player (born 1956)",
+  "pageimage": "Joe_Montana_ESPN.jpg",
+  "orig_w": 1600,
+  "orig_h": 1200,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Joe_Montana_ESPN_cropped2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Joe_Montana_ESPN.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-062-A-parent.jpg",
+  "source_note": "uncropped parent file"
+ },
+ "PE-062-B": {
+  "id": "PE-062-B",
+  "name": "Ariana Grande",
+  "query": "Ariana Grande",
+  "title": "Ariana Grande",
+  "description": "American musician and actress (b. 1993)",
+  "pageimage": "ArianaGrande-byPhilipRomano6_(crop_1).jpg",
+  "orig_w": 3334,
+  "orig_h": 4999,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg/1920px-ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-062-B.jpg"
+ },
+ "PE-063-A": {
+  "id": "PE-063-A",
+  "name": "Jesse Owens",
+  "query": "Jesse Owens",
+  "title": "Jesse Owens",
+  "description": "American track and field athlete (1913–1980)",
+  "pageimage": "Jesse_Owens_1936.jpg",
+  "orig_w": 659,
+  "orig_h": 905,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Jesse_Owens_1936.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Jesse_Owens_1936.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-063-A.jpg"
+ },
+ "PE-063-B": {
+  "id": "PE-063-B",
+  "name": "Snoop Dogg",
+  "query": "Snoop Dogg",
+  "title": "Snoop Dogg",
+  "description": "American rapper (born 1971)",
+  "pageimage": "Snoop_Dogg,_WrestleMania_XL_(cropped)_(cropped).jpg",
+  "orig_w": 817,
+  "orig_h": 1049,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Snoop_Dogg%2C_WrestleMania_XL_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Snoop_Dogg%2C_WrestleMania_XL_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-063-B.jpg"
+ },
+ "PE-064-A": {
+  "id": "PE-064-A",
+  "name": "Dorothy Hamill",
+  "query": "Dorothy Hamill",
+  "title": "Dorothy Hamill",
+  "description": "American figure skater",
+  "pageimage": "Dorothy_Hamil_2001.jpg",
+  "orig_w": 633,
+  "orig_h": 823,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dorothy_Hamil_2001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Dorothy_Hamil_2001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-064-A.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-064-A-c0.jpg",
+    "file": "Dorothy Hamil 2001.jpg",
+    "w": 633,
+    "h": 823
+   },
+   {
+    "i": 1,
+    "thumb": "PE-064-A-c1.jpg",
+    "file": "Dorothy Hamil 2001 (cropped).jpg",
+    "w": 633,
+    "h": 658
+   },
+   {
+    "i": 2,
+    "thumb": "PE-064-A-c2.jpg",
+    "file": "Dennis Grimaldi and Olympic Skater Dorthy Hammil.jpg",
+    "w": 960,
+    "h": 827
+   },
+   {
+    "i": 3,
+    "thumb": "PE-064-A-c3.jpg",
+    "file": "Dennis Grimaldi and Olympic Figure Skater Dorothy Hamill 2013-08-15 18-01.jpg",
+    "w": 1656,
+    "h": 1426
+   },
+   {
+    "i": 4,
+    "thumb": "PE-064-A-c4.jpg",
+    "file": "Dorothy Hamill - 2026 United States Figure Skating Championships.jpg",
+    "w": 1476,
+    "h": 2048
+   },
+   {
+    "i": 5,
+    "thumb": "PE-064-A-c5.jpg",
+    "file": "Reagan Contact Sheet C35182.jpg",
+    "w": 2253,
+    "h": 3136
+   },
+   {
+    "i": 6,
+    "thumb": "PE-064-A-c6.jpg",
+    "file": "Ford B0562 NLGRF photo contact sheet (1976-07-07)(Gerald Ford Library).jpg",
+    "w": 1641,
+    "h": 2246
+   }
+  ]
+ },
+ "PE-064-B": {
+  "id": "PE-064-B",
+  "name": "Tom Brady",
+  "query": "Tom Brady",
+  "title": "Tom Brady",
+  "description": "American football player and commentator (born 1977)",
+  "pageimage": "25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Tom_Brady_-_240422_191334_(cropped)_(cropped).jpg",
+  "orig_w": 1067,
+  "orig_h": 1425,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Tom_Brady_-_240422_191334_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Tom_Brady_-_240422_191334_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-064-B.jpg"
+ },
+ "PE-065-A": {
+  "id": "PE-065-A",
+  "name": "Abraham Lincoln",
+  "query": "Abraham Lincoln",
+  "title": "Abraham Lincoln",
+  "description": "President of the United States from 1861 to 1865",
+  "pageimage": "Abraham_Lincoln_O-77_matte_collodion_print.jpg",
+  "orig_w": 2200,
+  "orig_h": 2835,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Abraham_Lincoln_O-77_matte_collodion_print.jpg/1920px-Abraham_Lincoln_O-77_matte_collodion_print.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-065-A.jpg"
+ },
+ "PE-065-B": {
+  "id": "PE-065-B",
+  "name": "Ryan Reynolds",
+  "query": "Ryan Reynolds",
+  "title": "Ryan Reynolds",
+  "description": "Canadian-American actor and entrepreneur (born 1976)",
+  "pageimage": "Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_(cropped).jpg",
+  "orig_w": 1761,
+  "orig_h": 2641,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_%28cropped%29.jpg/1280px-Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-065-B.jpg"
+ },
+ "PE-066-A": {
+  "id": "PE-066-A",
+  "name": "George Washington",
+  "query": "George Washington",
+  "title": "George Washington",
+  "description": "Founding Father, U.S. president from 1789 to 1797",
+  "pageimage": "Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
+  "orig_w": 4628,
+  "orig_h": 5619,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg/1280px-Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-066-A.jpg"
+ },
+ "PE-066-B": {
+  "id": "PE-066-B",
+  "name": "Tony Hawk",
+  "query": "Tony Hawk",
+  "title": "Tony Hawk",
+  "description": "American professional skateboarder (born 1968)",
+  "pageimage": "Tony_Hawk_2026.jpg",
+  "orig_w": 4212,
+  "orig_h": 6319,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Tony_Hawk_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Tony_Hawk_2026.jpg/1920px-Tony_Hawk_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-066-B.jpg"
+ },
+ "PE-067-A": {
+  "id": "PE-067-A",
+  "name": "John F. Kennedy",
+  "query": "John F. Kennedy",
+  "title": "John F. Kennedy",
+  "description": "President of the United States from 1961 to 1963",
+  "pageimage": "John_F._Kennedy,_White_House_color_photo_portrait.jpg",
+  "orig_w": 1419,
+  "orig_h": 1840,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg/1280px-John_F._Kennedy%2C_White_House_color_photo_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-067-A.jpg"
+ },
+ "PE-067-B": {
+  "id": "PE-067-B",
+  "name": "Roger Federer",
+  "query": "Roger Federer",
+  "title": "Roger Federer",
+  "description": "Swiss tennis player (born 1981)",
+  "pageimage": "Roger_Federer_2015_(cropped).jpg",
+  "orig_w": 2062,
+  "orig_h": 2854,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Roger_Federer_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Roger_Federer_2015_%28cropped%29.jpg/1280px-Roger_Federer_2015_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-067-B.jpg"
+ },
+ "PE-068-A": {
+  "id": "PE-068-A",
+  "name": "Ronald Reagan",
+  "query": "Ronald Reagan",
+  "title": "Ronald Reagan",
+  "description": "President of the United States from 1981 to 1989",
+  "pageimage": "Official_Portrait_of_President_Reagan_1981.jpg",
+  "orig_w": 2399,
+  "orig_h": 3000,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Portrait_of_President_Reagan_1981.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Portrait_of_President_Reagan_1981.jpg/1280px-Official_Portrait_of_President_Reagan_1981.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-068-A.jpg"
+ },
+ "PE-068-B": {
+  "id": "PE-068-B",
+  "name": "Billie Eilish",
+  "query": "Billie Eilish",
+  "title": "Billie Eilish",
+  "description": "American singer-songwriter (born 2001)",
+  "pageimage": "BillieEilishO2140725-39_-_54665577407_(cropped).jpg",
+  "orig_w": 779,
+  "orig_h": 1039,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-068-B.jpg"
+ },
+ "PE-069-A": {
+  "id": "PE-069-A",
+  "name": "Franklin D. Roosevelt",
+  "query": "Franklin D. Roosevelt",
+  "title": "Franklin D. Roosevelt",
+  "description": "President of the United States from 1933 to 1945",
+  "pageimage": "FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg",
+  "orig_w": 2747,
+  "orig_h": 3660,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg/1280px-FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-069-A.jpg"
+ },
+ "PE-069-B": {
+  "id": "PE-069-B",
+  "name": "Ed Sheeran",
+  "query": "Ed Sheeran",
+  "title": "Ed Sheeran",
+  "description": "English singer-songwriter (born 1991)",
+  "pageimage": "Ed_Sheeran_2022_(3x4_crop).jpg",
+  "orig_w": 880,
+  "orig_h": 1174,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ed_Sheeran_2022_%283x4_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ed_Sheeran_2022_%283x4_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-069-B.jpg"
+ },
+ "PE-070-A": {
+  "id": "PE-070-A",
+  "name": "Winston Churchill",
+  "query": "Winston Churchill",
+  "title": "Winston Churchill",
+  "description": "British statesman and writer (1874–1965)",
+  "pageimage": "Sir_Winston_Churchill_-_19086236948_(restored).jpg",
+  "orig_w": 6036,
+  "orig_h": 7504,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg/1280px-Sir_Winston_Churchill_-_19086236948_%28restored%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-070-A.jpg"
+ },
+ "PE-070-B": {
+  "id": "PE-070-B",
+  "name": "Alex Morgan",
+  "query": "Alex Morgan",
+  "title": "Alex Morgan",
+  "description": "American soccer player (born 1989)",
+  "pageimage": "Alex_Morgan_May19.jpg",
+  "orig_w": 1259,
+  "orig_h": 1791,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Alex_Morgan_May19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Alex_Morgan_May19.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-070-B.jpg"
+ },
+ "PE-071-A": {
+  "id": "PE-071-A",
+  "name": "Queen Elizabeth II",
+  "query": "Elizabeth II",
+  "title": "Elizabeth II",
+  "description": "Queen of the United Kingdom from 1952 to 2022",
+  "pageimage": "Queen_Elizabeth_II_in_March_2015.jpg",
+  "orig_w": 1698,
+  "orig_h": 2242,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Queen_Elizabeth_II_official_portrait_for_1959_tour_%28retouched%29_%28cropped%29_%283-to-4_aspect_ratio%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Queen_Elizabeth_II_in_March_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-071-A-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-071-A-c0.jpg",
+    "file": "Queen Elizabeth II official portrait for 1959 tour (retouched) (cropped) (3-to-4 aspect ratio).jpg",
+    "w": 739,
+    "h": 985
+   },
+   {
+    "i": 1,
+    "thumb": "PE-071-A-c1.jpg",
+    "file": "Queen Elizabeth II in March 2015.jpg",
+    "w": 1698,
+    "h": 2242
+   },
+   {
+    "i": 2,
+    "thumb": "PE-071-A-c2.jpg",
+    "file": "Philip de László - Princess Elizabeth of York - 1933.jpg",
+    "w": 8860,
+    "h": 11522
+   },
+   {
+    "i": 3,
+    "thumb": "PE-071-A-c3.jpg",
+    "file": "Elizabeth II greets NASA GSFC employees, May 8, 2007 edit.jpg",
+    "w": 1488,
+    "h": 2060
+   },
+   {
+    "i": 4,
+    "thumb": "PE-071-A-c4.jpg",
+    "file": "Elizabeth, Philip, Charles and Anne.jpg",
+    "w": 1000,
+    "h": 1266
+   },
+   {
+    "i": 5,
+    "thumb": "PE-071-A-c5.jpg",
+    "file": "Elizabeth II of UK 1943.jpg",
+    "w": 1579,
+    "h": 2128
+   },
+   {
+    "i": 6,
+    "thumb": "PE-071-A-c6.jpg",
+    "file": "Queen visits Wrexham and Llwyn Isaf (1501323).jpg",
+    "w": 1250,
+    "h": 1706
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-071-B": {
+  "id": "PE-071-B",
+  "name": "Patrick Mahomes",
+  "query": "Patrick Mahomes",
+  "title": "Patrick Mahomes",
+  "description": "American football player (born 1995)",
+  "pageimage": "Patrick_Mahomes_(51615475056).jpg",
+  "orig_w": 4000,
+  "orig_h": 6000,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Patrick_Mahomes_%2851615475056%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Patrick_Mahomes_%2851615475056%29.jpg/1280px-Patrick_Mahomes_%2851615475056%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-071-B.jpg"
+ },
+ "PE-072-A": {
+  "id": "PE-072-A",
+  "name": "Princess Diana",
+  "query": "Diana, Princess of Wales",
+  "title": "Diana, Princess of Wales",
+  "description": "Member of the British royal family (1961–1997)",
+  "pageimage": "Diana,_Princess_of_Wales_1997_(2).jpg",
+  "orig_w": 694,
+  "orig_h": 928,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Diana%2C_Princess_of_Wales_1997_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Diana%2C_Princess_of_Wales_1997_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-072-A.jpg"
+ },
+ "PE-072-B": {
+  "id": "PE-072-B",
+  "name": "Bill Nye",
+  "query": "Bill Nye",
+  "title": "Bill Nye",
+  "description": "American science communicator (born 1955)",
+  "pageimage": "Bill_Nye_2017.jpg",
+  "orig_w": 2816,
+  "orig_h": 4216,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Bill_Nye_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bill_Nye_2017.jpg/1280px-Bill_Nye_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-072-B.jpg"
+ },
+ "PE-073-A": {
+  "id": "PE-073-A",
+  "name": "Nelson Mandela",
+  "query": "Nelson Mandela",
+  "title": "Nelson Mandela",
+  "description": "President of South Africa from 1994 to 1999",
+  "pageimage": "Nelson_Mandela_1994.jpg",
+  "orig_w": 1500,
+  "orig_h": 1940,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Nelson_Mandela_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/1280px-Nelson_Mandela_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-073-A.jpg"
+ },
+ "PE-073-B": {
+  "id": "PE-073-B",
+  "name": "Gordon Ramsay",
+  "query": "Gordon Ramsay",
+  "title": "Gordon Ramsay",
+  "description": "British celebrity chef (born 1966)",
+  "pageimage": "Gordon_Ramsay_(cropped).jpg",
+  "orig_w": 676,
+  "orig_h": 1039,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Gordon_Ramsay_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Gordon_Ramsay_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-073-B.jpg"
+ },
+ "PE-074-A": {
+  "id": "PE-074-A",
+  "name": "Martin Luther King Jr.",
+  "query": "Martin Luther King Jr.",
+  "title": "Martin Luther King Jr.",
+  "description": "American minister and civil rights activist (1929–1968)",
+  "pageimage": "Martin_Luther_King,_Jr._and_Lyndon_Johnson_(cropped).jpg",
+  "orig_w": 1141,
+  "orig_h": 1521,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-074-A.jpg"
+ },
+ "PE-074-B": {
+  "id": "PE-074-B",
+  "name": "Bad Bunny",
+  "query": "Bad Bunny",
+  "title": "Bad Bunny",
+  "description": "Puerto Rican rapper (born 1994)",
+  "pageimage": "Bad_Bunny_2019_by_Glenn_Francis_(cropped).jpg",
+  "orig_w": 2650,
+  "orig_h": 4010,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg/1280px-Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-074-B.jpg"
+ },
+ "PE-075-A": {
+  "id": "PE-075-A",
+  "name": "Mahatma Gandhi",
+  "query": "Mahatma Gandhi",
+  "title": "Mahatma Gandhi",
+  "description": "Indian independence activist (1869–1948)",
+  "pageimage": "Mahatma-Gandhi,_studio,_1931.jpg",
+  "orig_w": 2620,
+  "orig_h": 3270,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mahatma-Gandhi%2C_studio%2C_1931.jpg/1280px-Mahatma-Gandhi%2C_studio%2C_1931.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-075-A.jpg"
+ },
+ "PE-075-B": {
+  "id": "PE-075-B",
+  "name": "Robert Downey Jr.",
+  "query": "Robert Downey Jr.",
+  "title": "Robert Downey Jr.",
+  "description": "American actor (born 1965)",
+  "pageimage": "RobertDowneyJr-byPhilipRomano7_(cropped).jpg",
+  "orig_w": 3200,
+  "orig_h": 4800,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg/1280px-RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-075-B.jpg"
+ },
+ "PE-076-A": {
+  "id": "PE-076-A",
+  "name": "Mother Teresa",
+  "query": "Mother Teresa",
+  "title": "Mother Teresa",
+  "description": "Albanian-Indian Catholic saint (1910–1997)",
+  "pageimage": "Mother_Teresa_1.jpg",
+  "orig_w": 2190,
+  "orig_h": 3018,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Mother_Teresa_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Mother_Teresa_1.jpg/1280px-Mother_Teresa_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-076-A.jpg"
+ },
+ "PE-076-B": {
+  "id": "PE-076-B",
+  "name": "Kim Kardashian",
+  "query": "Kim Kardashian",
+  "title": "Kim Kardashian",
+  "description": "American media personality (born 1980)",
+  "pageimage": "Kim_Kardashian_West_2014.jpg",
+  "orig_w": 2336,
+  "orig_h": 3504,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Kim_Kardashian_West_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Kim_Kardashian_West_2014.jpg/1280px-Kim_Kardashian_West_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-076-B.jpg"
+ },
+ "PE-077-A": {
+  "id": "PE-077-A",
+  "name": "Rosa Parks",
+  "query": "Rosa Parks",
+  "title": "Rosa Parks",
+  "description": "American civil rights activist (1913–2005)",
+  "pageimage": "Rosa_Parks,_November_1956_(cropped).jpg",
+  "orig_w": 2349,
+  "orig_h": 3560,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Rosa_Parks%2C_November_1956_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rosa_Parks%2C_November_1956_%28cropped%29.jpg/1280px-Rosa_Parks%2C_November_1956_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-077-A.jpg"
+ },
+ "PE-077-B": {
+  "id": "PE-077-B",
+  "name": "Michelle Yeoh",
+  "query": "Michelle Yeoh",
+  "title": "Michelle Yeoh",
+  "description": "Malaysian actress (born 1962)",
+  "pageimage": "Michelle_Yeoh-2268.jpg",
+  "orig_w": 4098,
+  "orig_h": 5464,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Michelle_Yeoh-2268.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Michelle_Yeoh-2268.jpg/1280px-Michelle_Yeoh-2268.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-077-B.jpg"
+ },
+ "PE-078-A": {
+  "id": "PE-078-A",
+  "name": "Cleopatra",
+  "query": "Cleopatra",
+  "title": "Cleopatra",
+  "description": "Pharaoh of Egypt from 51 to 30 BC",
+  "pageimage": "Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
+  "orig_w": 1149,
+  "orig_h": 1523,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kleopatra-VII.-Altes-Museum-Berlin1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Kleopatra-VII.-Altes-Museum-Berlin1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-078-A.jpg"
+ },
+ "PE-078-B": {
+  "id": "PE-078-B",
+  "name": "Jimmy Fallon",
+  "query": "Jimmy Fallon",
+  "title": "Jimmy Fallon",
+  "description": "American comedian and television host (born 1974)",
+  "pageimage": "Jimmy_Fallon_November_2013.jpg",
+  "orig_w": 648,
+  "orig_h": 831,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Jimmy_Fallon-TTL_4575_%2811046141004%29_%285x7_cropped_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Jimmy_Fallon_November_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-078-B-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-078-B-c0.jpg",
+    "file": "Jimmy Fallon November 2013.jpg",
+    "w": 648,
+    "h": 831
+   },
+   {
+    "i": 1,
+    "thumb": "PE-078-B-c1.jpg",
+    "file": "Jimmy Fallon by David Shankbone.jpg",
+    "w": 2072,
+    "h": 1894
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-079-A": {
+  "id": "PE-079-A",
+  "name": "Joan of Arc",
+  "query": "Joan of Arc",
+  "title": "Joan of Arc",
+  "description": "French folk heroine and saint (1412–1431)",
+  "pageimage": "Joan_of_Arc_miniature_graded.jpg",
+  "orig_w": 1812,
+  "orig_h": 2700,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Joan_of_Arc_miniature_graded.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Joan_of_Arc_miniature_graded.jpg/1280px-Joan_of_Arc_miniature_graded.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-079-A.jpg"
+ },
+ "PE-079-B": {
+  "id": "PE-079-B",
+  "name": "Stephen Colbert",
+  "query": "Stephen Colbert",
+  "title": "Stephen Colbert",
+  "description": "American comedian, writer and television host (born 1964)",
+  "pageimage": "Stephen_Colbert_2025.jpg",
+  "orig_w": 1410,
+  "orig_h": 1947,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Stephen_Colbert_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Stephen_Colbert_2025.jpg/1280px-Stephen_Colbert_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-079-B.jpg"
+ },
+ "PE-080-A": {
+  "id": "PE-080-A",
+  "name": "Pope John Paul II",
+  "query": "Pope John Paul II",
+  "title": "Pope John Paul II",
+  "description": "Head of the Catholic Church from 1978 to 2005",
+  "pageimage": "Pope_John_Paul_II_smile.jpg",
+  "orig_w": 826,
+  "orig_h": 1004,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/ADAMELLO_-_PAPA_-_Giovanni_Paolo_II_-_panoramio_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Pope_John_Paul_II_smile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-080-A-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-080-A-c0.jpg",
+    "file": "Rose, Pope John Paul II, バラ, ヨハネ パウロ 2世, (15832498751).jpg",
+    "w": 3448,
+    "h": 3448
+   },
+   {
+    "i": 1,
+    "thumb": "PE-080-A-c1.jpg",
+    "file": "Rosa 'Pope John Paul II'.jpg",
+    "w": 1700,
+    "h": 1954
+   },
+   {
+    "i": 2,
+    "thumb": "PE-080-A-c2.jpg",
+    "file": "Pope John Paul II smile.jpg",
+    "w": 826,
+    "h": 1004
+   },
+   {
+    "i": 3,
+    "thumb": "PE-080-A-c3.jpg",
+    "file": "JP II Ostrava.jpg",
+    "w": 3096,
+    "h": 4128
+   },
+   {
+    "i": 4,
+    "thumb": "PE-080-A-c4.jpg",
+    "file": "Pomnik Jana Pawła II w Wieluniu.jpg",
+    "w": 3000,
+    "h": 4000
+   },
+   {
+    "i": 5,
+    "thumb": "PE-080-A-c5.jpg",
+    "file": "M. Tarnowski - Pomnik Jana Pawła II wskazujący na Krucyfiks wg projektu prof. Bronisława Chromego z krakowskiej ASP, odlany z brązu w 1981 r. w odlewni Tadeusz Kowalówki w Węgrzycach. Tarnów, opodal Bazyliki.jpg",
+    "w": 1152,
+    "h": 2560
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-080-B": {
+  "id": "PE-080-B",
+  "name": "Serena Williams",
+  "query": "Serena Williams",
+  "title": "Serena Williams",
+  "description": "American tennis player (born 1981)",
+  "pageimage": "Serena-Smiling-2020.png",
+  "orig_w": 3956,
+  "orig_h": 4733,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Serena-Smiling-2020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Serena-Smiling-2020.png/1280px-Serena-Smiling-2020.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-080-B.png"
+ },
+ "PE-081-A": {
+  "id": "PE-081-A",
+  "name": "Albert Einstein",
+  "query": "Albert Einstein",
+  "title": "Albert Einstein",
+  "description": "German-born theoretical physicist (1879–1955)",
+  "pageimage": "Albert_Einstein_Head_cleaned.jpg",
+  "orig_w": 4530,
+  "orig_h": 5607,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Albert_Einstein_Head_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Albert_Einstein_Head_cleaned.jpg/1280px-Albert_Einstein_Head_cleaned.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-081-A.jpg"
+ },
+ "PE-081-B": {
+  "id": "PE-081-B",
+  "name": "Millie Bobby Brown",
+  "query": "Millie Bobby Brown",
+  "title": "Millie Bobby Brown",
+  "description": "British actress and film producer (born 2004)",
+  "pageimage": "Millie_Bobby_Brown_2025_(1).png",
+  "orig_w": 900,
+  "orig_h": 1200,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Millie_Bobby_Brown_2025_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Millie_Bobby_Brown_2025_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-081-B.png"
+ },
+ "PE-082-A": {
+  "id": "PE-082-A",
+  "name": "Marie Curie",
+  "query": "Marie Curie",
+  "title": "Marie Curie",
+  "description": "Polish-French physicist and chemist (1867–1934)",
+  "pageimage": "Marie_Curie_c._1920s.jpg",
+  "orig_w": 1549,
+  "orig_h": 2105,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Marie_Curie_c._1920s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Marie_Curie_c._1920s.jpg/1280px-Marie_Curie_c._1920s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-082-A.jpg"
+ },
+ "PE-082-B": {
+  "id": "PE-082-B",
+  "name": "Michael Bublé",
+  "query": "Michael Bublé",
+  "title": "Michael Bublé",
+  "description": "Canadian singer (born 1975)",
+  "pageimage": "Michael_Bublé_(53695559289)_(cropped).jpg",
+  "orig_w": 1350,
+  "orig_h": 1903,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Michael_Bubl%C3%A9_%2853695559289%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Michael_Bubl%C3%A9_%2853695559289%29_%28cropped%29.jpg/1280px-Michael_Bubl%C3%A9_%2853695559289%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-082-B.jpg"
+ },
+ "PE-083-A": {
+  "id": "PE-083-A",
+  "name": "Isaac Newton",
+  "query": "Isaac Newton",
+  "title": "Isaac Newton",
+  "description": "English physicist and polymath (1642–1727)",
+  "pageimage": "Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg",
+  "orig_w": 2218,
+  "orig_h": 2671,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg/1280px-Portrait_of_Sir_Isaac_Newton%2C_1689_%28brightened%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-083-A.jpg"
+ },
+ "PE-083-B": {
+  "id": "PE-083-B",
+  "name": "Jenna Ortega",
+  "query": "Jenna Ortega",
+  "title": "Jenna Ortega",
+  "description": "American actress (born 2002)",
+  "pageimage": "Jenna_Ortega-63799_(cropped).jpg",
+  "orig_w": 1889,
+  "orig_h": 2518,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Jenna_Ortega-63799_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Jenna_Ortega-63799_%28cropped%29.jpg/1280px-Jenna_Ortega-63799_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-083-B.jpg"
+ },
+ "PE-084-A": {
+  "id": "PE-084-A",
+  "name": "Alexander Graham Bell",
+  "query": "Alexander Graham Bell",
+  "title": "Alexander Graham Bell",
+  "description": "Inventor of the telephone (1847–1922)",
+  "pageimage": "Alexander_Graham_Bell_1895_NPG_77_363.jpg",
+  "orig_w": 4726,
+  "orig_h": 7001,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Alexander_Graham_Bell_1895_NPG_77_363.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Alexander_Graham_Bell_1895_NPG_77_363.jpg/1280px-Alexander_Graham_Bell_1895_NPG_77_363.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-084-A.jpg"
+ },
+ "PE-084-B": {
+  "id": "PE-084-B",
+  "name": "Shakira",
+  "query": "Shakira",
+  "title": "Shakira",
+  "description": "Colombian singer-songwriter (born 1977)",
+  "pageimage": "2023-11-16_Gala_de_los_Latin_Grammy,_03_(cropped)02.jpg",
+  "orig_w": 1590,
+  "orig_h": 2120,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg/1280px-2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-084-B.jpg"
+ },
+ "PE-085-A": {
+  "id": "PE-085-A",
+  "name": "Neil Armstrong",
+  "query": "Neil Armstrong",
+  "title": "Neil Armstrong",
+  "description": "American astronaut and lunar explorer (1930–2012)",
+  "pageimage": "Neil_Armstrong_pose.jpg",
+  "orig_w": 3300,
+  "orig_h": 4125,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Neil_Armstrong_pose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Neil_Armstrong_pose.jpg/1280px-Neil_Armstrong_pose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-085-A-orig.jpg",
+  "source_note": "full-size original"
+ },
+ "PE-085-B": {
+  "id": "PE-085-B",
+  "name": "Brad Pitt",
+  "query": "Brad Pitt",
+  "title": "Brad Pitt",
+  "description": "American actor (born 1963)",
+  "pageimage": "Brad_Pitt-69858.jpg",
+  "orig_w": 1683,
+  "orig_h": 2244,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Brad_Pitt-69858.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Brad_Pitt-69858.jpg/1280px-Brad_Pitt-69858.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-085-B.jpg"
+ },
+ "PE-086-A": {
+  "id": "PE-086-A",
+  "name": "Amelia Earhart",
+  "query": "Amelia Earhart",
+  "title": "Amelia Earhart",
+  "description": "American aviation pioneer (1897–disappeared 1937)",
+  "pageimage": "Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra,_small_(cropped).jpg",
+  "orig_w": 689,
+  "orig_h": 926,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra%2C_small_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Amelia_Earhart_standing_under_nose_of_her_Lockheed_Model_10-E_Electra%2C_small_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-086-A.jpg"
+ },
+ "PE-086-B": {
+  "id": "PE-086-B",
+  "name": "Tom Holland",
+  "query": "Tom Holland",
+  "title": "Tom Holland",
+  "description": "British actor (born 1996)",
+  "pageimage": "TomHolland-byPhilipRomano.jpg",
+  "orig_w": 4024,
+  "orig_h": 6048,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/TomHolland-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/TomHolland-byPhilipRomano.jpg/1280px-TomHolland-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-086-B.jpg"
+ },
+ "PE-087-A": {
+  "id": "PE-087-A",
+  "name": "Jacques Cousteau",
+  "query": "Jacques Cousteau",
+  "title": "Jacques Cousteau",
+  "description": "French oceanographer and author (1910–1997)",
+  "pageimage": "Cousteau1972_(cropped).jpg",
+  "orig_w": 755,
+  "orig_h": 1060,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Cousteau1972_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Cousteau1972_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-087-A.jpg"
+ },
+ "PE-087-B": {
+  "id": "PE-087-B",
+  "name": "Barack Obama",
+  "query": "Barack Obama",
+  "title": "Barack Obama",
+  "description": "President of the United States from 2009 to 2017",
+  "pageimage": "President_Barack_Obama.jpg",
+  "orig_w": 2687,
+  "orig_h": 3356,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/President_Barack_Obama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/1280px-President_Barack_Obama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-087-B.jpg"
+ },
+ "PE-088-A": {
+  "id": "PE-088-A",
+  "name": "Jane Goodall",
+  "query": "Jane Goodall",
+  "title": "Jane Goodall",
+  "description": "English primatologist (1934–2025)",
+  "pageimage": "Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department's_Global_Health_Diplomacy_Director_Jordan_in_Washington_(22365513310)_(2)_(cropped_2).jpg",
+  "orig_w": 807,
+  "orig_h": 1081,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_%2822365513310%29_%282%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_%2822365513310%29_%282%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-088-A.jpg"
+ },
+ "PE-088-B": {
+  "id": "PE-088-B",
+  "name": "Timothée Chalamet",
+  "query": "Timothée Chalamet",
+  "title": "Timothée Chalamet",
+  "description": "American and French actor (born 1995)",
+  "pageimage": "Timothée_Chalamet-63482_(cropped).jpg",
+  "orig_w": 1933,
+  "orig_h": 2612,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg/1280px-Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-088-B.jpg"
+ },
+ "PE-089-A": {
+  "id": "PE-089-A",
+  "name": "William Shakespeare",
+  "query": "William Shakespeare",
+  "title": "William Shakespeare",
+  "description": "English playwright and poet (1564–1616)",
+  "pageimage": "William_Shakespeare_by_John_Taylor,_edited.jpg",
+  "orig_w": 2400,
+  "orig_h": 3059,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/1280px-William_Shakespeare_by_John_Taylor%2C_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-089-A.jpg"
+ },
+ "PE-089-B": {
+  "id": "PE-089-B",
+  "name": "Kevin Hart",
+  "query": "Kevin Hart",
+  "title": "Kevin Hart",
+  "description": "American comedian and actor (born 1979)",
+  "pageimage": "Kevin_Hart_2014_(cropped_2).jpg",
+  "orig_w": 737,
+  "orig_h": 996,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Kevin_Hart_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Kevin_Hart_2014_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-089-B.jpg"
+ },
+ "PE-090-A": {
+  "id": "PE-090-A",
+  "name": "Jane Austen",
+  "query": "Jane Austen",
+  "title": "Jane Austen",
+  "description": "English novelist (1775–1817)",
+  "pageimage": "CassandraAusten-JaneAusten(c.1810)_hires.jpg",
+  "orig_w": 2400,
+  "orig_h": 3096,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg/1280px-CassandraAusten-JaneAusten%28c.1810%29_hires.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-090-A.jpg"
+ },
+ "PE-090-B": {
+  "id": "PE-090-B",
+  "name": "Bill Gates",
+  "query": "Bill Gates",
+  "title": "Bill Gates",
+  "description": "American businessman and philanthropist (born 1955)",
+  "pageimage": "Bill_Gates_at_the_European_Commission_-_P067383-987995_(cropped)_5.jpg",
+  "orig_w": 1000,
+  "orig_h": 1335,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-090-B.jpg"
+ },
+ "PE-091-A": {
+  "id": "PE-091-A",
+  "name": "Mark Twain",
+  "query": "Mark Twain",
+  "title": "Mark Twain",
+  "description": "American author and humorist (1835–1910)",
+  "pageimage": "Mark_Twain_by_AF_Bradley_(cropped_2).jpg",
+  "orig_w": 683,
+  "orig_h": 910,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mark_Twain_by_AF_Bradley_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mark_Twain_by_AF_Bradley_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-091-A.jpg"
+ },
+ "PE-091-B": {
+  "id": "PE-091-B",
+  "name": "Luke Combs",
+  "query": "Luke Combs",
+  "title": "Luke Combs",
+  "description": "American country singer (born 1990)",
+  "pageimage": "Luke_Combs_interview.jpg",
+  "orig_w": 1800,
+  "orig_h": 1800,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Luke_Combs_interview.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Luke_Combs_interview.jpg/1280px-Luke_Combs_interview.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-091-B.jpg"
+ },
+ "PE-092-A": {
+  "id": "PE-092-A",
+  "name": "Agatha Christie",
+  "query": "Agatha Christie",
+  "title": "Agatha Christie",
+  "description": "English mystery and detective writer (1890–1976)",
+  "pageimage": "Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg",
+  "orig_w": 1410,
+  "orig_h": 2000,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg/1280px-Agatha_Christie_in_Nederland_%28detectiveschrijfster%29%2C_bij_aankomst_op_Schiphol_me%2C_Bestanddeelnr_916-8898_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-092-A.jpg"
+ },
+ "PE-092-B": {
+  "id": "PE-092-B",
+  "name": "Guy Fieri",
+  "query": "Guy Fieri",
+  "title": "Guy Fieri",
+  "description": "American television personality (born 1968)",
+  "pageimage": "Guy_Fieri_June_2023.png",
+  "orig_w": 744,
+  "orig_h": 1060,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Guy_Fieri_June_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Guy_Fieri_June_2023.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-092-B.png"
+ },
+ "PE-093-A": {
+  "id": "PE-093-A",
+  "name": "Dr. Seuss",
+  "query": "Dr. Seuss",
+  "title": "Dr. Seuss",
+  "description": "American author and cartoonist (1904–1991)",
+  "pageimage": "Theodor_Seuss_Geisel_(01037v).jpg",
+  "orig_w": 3784,
+  "orig_h": 4923,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Theodor_Seuss_Geisel_%2801037v%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Theodor_Seuss_Geisel_%2801037v%29.jpg/1280px-Theodor_Seuss_Geisel_%2801037v%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-093-A.jpg"
+ },
+ "PE-093-B": {
+  "id": "PE-093-B",
+  "name": "Alex Ovechkin",
+  "query": "Alexander Ovechkin",
+  "title": "Alexander Ovechkin",
+  "description": "Russian ice hockey player (born 1985)",
+  "pageimage": "Alexander_Ovechkin_(49479646361)_(1).jpg",
+  "orig_w": 1795,
+  "orig_h": 2394,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Alexander_Ovechkin_%2849479646361%29_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Alexander_Ovechkin_%2849479646361%29_%281%29.jpg/1280px-Alexander_Ovechkin_%2849479646361%29_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-093-B.jpg"
+ },
+ "PE-094-A": {
+  "id": "PE-094-A",
+  "name": "Maya Angelou",
+  "query": "Maya Angelou",
+  "title": "Maya Angelou",
+  "description": "American writer and activist (1928–2014)",
+  "pageimage": "Angelou_at_Clinton_inauguration_(cropped_2).jpg",
+  "orig_w": 1180,
+  "orig_h": 1600,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Angelou_at_Clinton_inauguration_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Angelou_at_Clinton_inauguration_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-094-A.jpg"
+ },
+ "PE-094-B": {
+  "id": "PE-094-B",
+  "name": "Cristiano Ronaldo",
+  "query": "Cristiano Ronaldo",
+  "title": "Cristiano Ronaldo",
+  "description": "Portuguese footballer (born 1985)",
+  "pageimage": "Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+  "orig_w": 2812,
+  "orig_h": 4215,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg/1280px-Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-094-B.jpg"
+ },
+ "PE-095-A": {
+  "id": "PE-095-A",
+  "name": "Ernest Hemingway",
+  "query": "Ernest Hemingway",
+  "title": "Ernest Hemingway",
+  "description": "American author and journalist (1899–1961)",
+  "pageimage": "ErnestHemingway.jpg",
+  "orig_w": 1500,
+  "orig_h": 1873,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/ErnestHemingway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/ErnestHemingway.jpg/1280px-ErnestHemingway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-095-A.jpg"
+ },
+ "PE-095-B": {
+  "id": "PE-095-B",
+  "name": "Lady Gaga",
+  "query": "Lady Gaga",
+  "title": "Lady Gaga",
+  "description": "American singer, songwriter and actress (born 1986)",
+  "pageimage": "Lady_Gaga_at_Joe_Biden's_inauguration_(cropped_5).jpg",
+  "orig_w": 2454,
+  "orig_h": 3600,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg/1280px-Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-095-B.jpg"
+ },
+ "PE-096-A": {
+  "id": "PE-096-A",
+  "name": "Leonardo da Vinci",
+  "query": "Leonardo da Vinci",
+  "title": "Leonardo da Vinci",
+  "description": "Italian polymath (1452–1519)",
+  "pageimage": "Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png",
+  "orig_w": 1286,
+  "orig_h": 1842,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Francesco_Melzi_-_Portrait_of_Leonardo_%28colour_correction%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Francesco_Melzi_-_Portrait_of_Leonardo_%28colour_correction%29.png/1280px-Francesco_Melzi_-_Portrait_of_Leonardo_%28colour_correction%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-096-A.png"
+ },
+ "PE-096-B": {
+  "id": "PE-096-B",
+  "name": "Marie Kondo",
+  "query": "Marie Kondo",
+  "title": "Marie Kondo",
+  "description": "Japanese organizing consultant, author, and television show host",
+  "pageimage": "Marie_Kondō,_2016_(cropped).jpg",
+  "orig_w": 710,
+  "orig_h": 1005,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Marie_Kond%C5%8D%2C_2016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Marie_Kond%C5%8D%2C_2016_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-096-B.jpg"
+ },
+ "PE-097-A": {
+  "id": "PE-097-A",
+  "name": "Vincent van Gogh",
+  "query": "Vincent van Gogh",
+  "title": "Vincent van Gogh",
+  "description": "Dutch painter (1853–1890)",
+  "pageimage": "Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg",
+  "orig_w": 4747,
+  "orig_h": 6000,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg/1280px-Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-097-A.jpg"
+ },
+ "PE-097-B": {
+  "id": "PE-097-B",
+  "name": "Dua Lipa",
+  "query": "Dua Lipa",
+  "title": "Dua Lipa",
+  "description": "English singer and songwriter (born 1995)",
+  "pageimage": "Dua_Lipa-69798_(cropped).jpg",
+  "orig_w": 1780,
+  "orig_h": 2737,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Dua_Lipa-69798_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Dua_Lipa-69798_%28cropped%29.jpg/1280px-Dua_Lipa-69798_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-097-B.jpg"
+ },
+ "PE-098-A": {
+  "id": "PE-098-A",
+  "name": "Pablo Picasso",
+  "query": "Pablo Picasso",
+  "title": "Pablo Picasso",
+  "description": "Spanish painter and sculptor (1881–1973)",
+  "pageimage": "Pablo_Picasso,_1904,_Paris,_photograph_by_Ricard_Canals_i_Llambí.jpg",
+  "orig_w": 876,
+  "orig_h": 1240,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Pablo_picasso_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Pablo_Picasso%2C_1904%2C_Paris%2C_photograph_by_Ricard_Canals_i_Llamb%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-098-A-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-098-A-x0.jpg",
+    "file": "Pablo Picasso, 1904, Paris, photograph by Ricard Canals i Llambí.jpg",
+    "w": 876,
+    "h": 1240
+   },
+   {
+    "i": 1,
+    "thumb": "PE-098-A-x1.jpg",
+    "file": "Photograph of Pablo Picasso, Olga Kokhlova and Paulo Picasso.jpg",
+    "w": 1542,
+    "h": 1074
+   },
+   {
+    "i": 2,
+    "thumb": "PE-098-A-x2.jpg",
+    "file": "(Castres) Masque de Picasso par Pablo Gargallo - Musée Goya.jpg",
+    "w": 5399,
+    "h": 5452
+   },
+   {
+    "i": 3,
+    "thumb": "PE-098-A-x3.jpg",
+    "file": "Photograph of Pablo Picasso, Olga Kokhlova and Paulo Picasso cut.jpg",
+    "w": 1200,
+    "h": 900
+   },
+   {
+    "i": 4,
+    "thumb": "PE-098-A-x4.jpg",
+    "file": "Pablo Picasso Frukost i det grona detalj.JPG",
+    "w": 3872,
+    "h": 2592
+   },
+   {
+    "i": 5,
+    "thumb": "PE-098-A-x5.jpg",
+    "file": "Pablo Picasso Frukost i det grona.JPG",
+    "w": 3872,
+    "h": 2592
+   },
+   {
+    "i": 6,
+    "thumb": "PE-098-A-x6.jpg",
+    "file": "Barcelona (Plaça Nova) College of Architects building. Friezes representing feasts and popular traditions of Barcelona. 1962. Designs by Pablo Picasso translated into sgrafitto by Carl Nesjar. (29582893695).jpg",
+    "w": 4288,
+    "h": 2848
+   },
+   {
+    "i": 7,
+    "thumb": "PE-098-A-x7.jpg",
+    "file": "Barcelona (Plaça Nova) College of Architects building. Friezes representing feasts and popular traditions of Barcelona. 1962. Designs by Pablo Picasso translated into sgrafitto by Carl Nesjar. (28957113264).jpg",
+    "w": 4288,
+    "h": 2848
+   },
+   {
+    "i": 8,
+    "thumb": "PE-098-A-x8.jpg",
+    "file": "Barcelona (Plaça Nova) College of Architects building. Friezes representing feasts and popular traditions of Barcelona. 1962. Designs by Pablo Picasso translated into sgrafitto by Carl Nesjar. (28957154314).jpg",
+    "w": 4288,
+    "h": 2848
+   },
+   {
+    "i": 9,
+    "thumb": "PE-098-A-x9.jpg",
+    "file": "Rembrandt, Self Portrait at the Age of 34.jpg",
+    "w": 3546,
+    "h": 4231
+   },
+   {
+    "i": 10,
+    "thumb": "PE-098-A-x10.jpg",
+    "file": "Satie La statue retrouvée Montage.jpg",
+    "w": 614,
+    "h": 737
+   },
+   {
+    "i": 11,
+    "thumb": "PE-098-A-x11.jpg",
+    "file": "Vincenzo Carrerese Paolo Monti - Servizio fotografico (Milano, 1953) - BEIC 6356204.jpg",
+    "w": 983,
+    "h": 1244
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-098-B": {
+  "id": "PE-098-B",
+  "name": "Donald Trump",
+  "query": "Donald Trump",
+  "title": "Donald Trump",
+  "description": "President of the United States (2017–2021; since 2025)",
+  "pageimage": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+  "orig_w": 1638,
+  "orig_h": 2048,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-098-B.jpg"
+ },
+ "PE-099-A": {
+  "id": "PE-099-A",
+  "name": "Frida Kahlo",
+  "query": "Frida Kahlo",
+  "title": "Frida Kahlo",
+  "description": "Mexican painter (1907–1954)",
+  "pageimage": "Frida_Kahlo,_by_Guillermo_Kahlo.jpg",
+  "orig_w": 1197,
+  "orig_h": 1795,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+  "raw": "PE-099-A.jpg"
+ },
+ "PE-099-B": {
+  "id": "PE-099-B",
+  "name": "Zendaya",
+  "query": "Zendaya",
+  "title": "Zendaya",
+  "description": "American actress and singer (born 1996)",
+  "pageimage": "Zendaya-byPhilipRomano.jpg",
+  "orig_w": 4024,
+  "orig_h": 6048,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Zendaya-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Zendaya-byPhilipRomano.jpg/1280px-Zendaya-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-099-B.jpg"
+ },
+ "PE-100-A": {
+  "id": "PE-100-A",
+  "name": "Walt Disney",
+  "query": "Walt Disney",
+  "title": "Walt Disney",
+  "description": "American animator, producer and entrepreneur (1901–1966)",
+  "pageimage": "Walt-Disney-1956-crop.jpg",
+  "orig_w": 1153,
+  "orig_h": 1516,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Walt_Disney_1946_%28cropped2%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Walt-Disney-1956-crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "raw": "PE-100-A-pick.jpg",
+  "candidates": [
+   {
+    "i": 0,
+    "thumb": "PE-100-A-c0.jpg",
+    "file": "Walt disney portrait.jpg",
+    "w": 726,
+    "h": 736
+   },
+   {
+    "i": 1,
+    "thumb": "PE-100-A-c1.jpg",
+    "file": "Walt Disney NYWTS.jpg",
+    "w": 1314,
+    "h": 1543
+   },
+   {
+    "i": 2,
+    "thumb": "PE-100-A-c2.jpg",
+    "file": "Walt-Disney-1956-crop.jpg",
+    "w": 1153,
+    "h": 1516
+   },
+   {
+    "i": 3,
+    "thumb": "PE-100-A-c3.jpg",
+    "file": "Aurora Miranda and Walt Disney.jpg",
+    "w": 842,
+    "h": 760
+   },
+   {
+    "i": 4,
+    "thumb": "PE-100-A-c4.jpg",
+    "file": "Walt Disney and Dr. Wernher von Braun - GPN-2000-000060 (cropped).jpg",
+    "w": 754,
+    "h": 1013
+   },
+   {
+    "i": 5,
+    "thumb": "PE-100-A-c5.jpg",
+    "file": "Walt Disney and Dr. Wernher von Braun - GPN-2000-000060.jpg",
+    "w": 2365,
+    "h": 3000
+   }
+  ],
+  "source_note": "chosen from Commons search"
+ },
+ "PE-100-B": {
+  "id": "PE-100-B",
+  "name": "Neil deGrasse Tyson",
+  "query": "Neil deGrasse Tyson",
+  "title": "Neil deGrasse Tyson",
+  "description": "American astrophysicist (born 1958)",
+  "pageimage": "Neil_DeGrasse_Tyson_(2023).jpg",
+  "orig_w": 1489,
+  "orig_h": 1986,
+  "orig_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Neil_DeGrasse_Tyson_%282023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Neil_DeGrasse_Tyson_%282023%29.jpg/1280px-Neil_DeGrasse_Tyson_%282023%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+  "raw": "PE-100-B.jpg"
+ }
+}

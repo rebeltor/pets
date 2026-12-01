@@ -1,0 +1,801 @@
+﻿id,category,english,french,art
+FD-001-A,FD,Pepperoni pizza,Pizza au pepperoni,pizza
+FD-001-B,FD,Pineapple,Ananas,pineapple
+FD-002-A,FD,Hawaiian pizza,Pizza hawaïenne,pizza+pineapple
+FD-002-B,FD,Juice boxes,Jus en boîte,beverage-box
+FD-003-A,FD,Cheeseburgers,Hamburgers au fromage,hamburger
+FD-003-B,FD,Herbal tea,Tisane,teacup-without-handle+herb
+FD-004-A,FD,Plant-based burgers,Hamburgers végétaux,hamburger+seedling
+FD-004-B,FD,A cup of tea,Une tasse de thé,teapot
+FD-005-A,FD,Hot dogs,Hot-dogs,hot-dog
+FD-005-B,FD,Gummy bears,Oursons en gélatine,x-gummy-bears
+FD-006-A,FD,French fries,Frites,french-fries
+FD-006-B,FD,Pumpkin pie,Tarte à la citrouille,pie+jack-o-lantern
+FD-007-A,FD,Poutine,Poutine,french-fries+cheese-wedge
+FD-007-B,FD,Eggnog,Lait de poule,x-glass-cream+snowflake
+FD-008-A,FD,Tacos,Tacos,taco
+FD-008-B,FD,Craft beer,Bière de microbrasserie,clinking-beer-mugs
+FD-009-A,FD,Burritos,Burritos,burrito
+FD-009-B,FD,Chocolate-hazelnut spread,Tartinade choco-noisettes,jar+chocolate-bar+chestnut
+FD-010-A,FD,Nachos,Nachos,x-nachos
+FD-010-B,FD,Blueberries,Bleuets,blueberries
+FD-011-A,FD,Guacamole,Guacamole,avocado+lime
+FD-011-B,FD,Oat milk,Lait d’avoine,glass-of-milk+sheaf-of-rice
+FD-012-A,FD,Sushi,Sushis,sushi
+FD-012-B,FD,Iced coffee,Café glacé,x-iced-coffee
+FD-013-A,FD,Ramen,Soupe ramen,steaming-bowl
+FD-013-B,FD,Energy drinks,Boissons énergisantes,x-can-green+high-voltage
+FD-014-A,FD,Instant noodles,Nouilles instantanées,steaming-bowl+timer-clock
+FD-014-B,FD,Apple pie,Tarte aux pommes,pie+red-apple
+FD-015-A,FD,Chinese takeout,Mets chinois pour emporter,takeout-box+fortune-cookie
+FD-015-B,FD,Red wine,Vin rouge,wine-glass
+FD-016-A,FD,Dumplings,Dumplings,dumpling
+FD-016-B,FD,Fruitcake,Gâteau aux fruits,x-fruitcake
+FD-017-A,FD,Fried rice,Riz frit,cooked-rice+chopsticks
+FD-017-B,FD,Watermelon,Melon d’eau,watermelon
+FD-018-A,FD,Curry,Cari,curry-rice
+FD-018-B,FD,Tap water,Eau du robinet,potable-water
+FD-019-A,FD,Falafel,Falafels,falafel
+FD-019-B,FD,Decaf coffee,Café décaféiné,hot-beverage+zzz
+FD-020-A,FD,Shawarma,Shawarma,stuffed-flatbread
+FD-020-B,FD,Honey,Miel,honey-pot
+FD-021-A,FD,Spaghetti and meatballs,Spaghettis aux boulettes,spaghetti
+FD-021-B,FD,Easter chocolate,Chocolats de Pâques,rabbit-face+chocolate-bar
+FD-022-A,FD,Macaroni and cheese,Macaroni au fromage,x-mac-cheese
+FD-022-B,FD,Mint chocolate,Chocolat à la menthe,chocolate-bar+herb
+FD-023-A,FD,Paella,Paella,shallow-pan-of-food
+FD-023-B,FD,Maple syrup,Sirop d’érable,x-maple-syrup
+FD-024-A,FD,Beef stew,Ragoût de bœuf,pot-of-food
+FD-024-B,FD,Kombucha,Kombucha,jar+bubbles
+FD-025-A,FD,Chili,Chili con carne,pot-of-food+hot-pepper
+FD-025-B,FD,Sparkling water,Eau pétillante,x-glass-clear+bubbles
+FD-026-A,FD,Tomato soup,Soupe aux tomates,bowl-with-spoon+tomato
+FD-026-B,FD,Mangoes,Mangues,mango
+FD-027-A,FD,Cheese fondue,Fondue au fromage,fondue
+FD-027-B,FD,Halloween candy,Bonbons d’Halloween,jack-o-lantern+candy
+FD-028-A,FD,Rare steak,Bifteck saignant,cut-of-meat
+FD-028-B,FD,Root beer,Racinette,x-root-beer
+FD-029-A,FD,Barbecue ribs,Côtes levées,meat-on-bone+fire
+FD-029-B,FD,Doughnuts,Beignes,doughnut
+FD-030-A,FD,Fried chicken,Poulet frit,poultry-leg
+FD-030-B,FD,Champagne,Champagne,bottle-with-popping-cork
+FD-031-A,FD,Spicy chicken wings,Ailes de poulet épicées,poultry-leg+hot-face
+FD-031-B,FD,A tall glass of milk,Un grand verre de lait,glass-of-milk
+FD-032-A,FD,Chicken nuggets,Croquettes de poulet,x-nuggets
+FD-032-B,FD,Slushies,Barbotines,shaved-ice
+FD-033-A,FD,Bacon,Bacon,bacon
+FD-033-B,FD,Lemons,Citrons,lemon
+FD-034-A,FD,Fried eggs,Œufs au miroir,cooking
+FD-034-B,FD,Peaches,Pêches,peach
+FD-035-A,FD,Ketchup on eggs,Du ketchup sur les œufs,egg+x-ketchup
+FD-035-B,FD,Crème brûlée,Crème brûlée,custard
+FD-036-A,FD,Meatloaf,Pain de viande,bread+cut-of-meat
+FD-036-B,FD,Orange juice,Jus d’orange,x-glass-orange+tangerine
+FD-037-A,FD,Liver and onions,Foie aux oignons,onion+fork-and-knife-with-plate
+FD-037-B,FD,Sake,Saké,sake
+FD-038-A,FD,Lobster,Homard,lobster
+FD-038-B,FD,Bubble tea,Thé aux perles,bubble-tea
+FD-039-A,FD,Shrimp,Crevettes,shrimp
+FD-039-B,FD,Christmas cookies,Biscuits de Noël,cookie+christmas-tree
+FD-040-A,FD,Crab legs,Pattes de crabe,crab
+FD-040-B,FD,Candy canes,Cannes de bonbon,x-candy-cane
+FD-041-A,FD,Oysters,Huîtres,oyster
+FD-041-B,FD,Grapefruit,Pamplemousse,x-grapefruit
+FD-042-A,FD,Calamari,Calmars frits,squid
+FD-042-B,FD,Salted peanuts,Arachides salées,peanuts+salt
+FD-043-A,FD,Fish and chips,Poisson et frites,fish+french-fries
+FD-043-B,FD,Iced tea,Thé glacé,x-glass-amber+ice
+FD-044-A,FD,Canned tuna,Thon en conserve,canned-food+fish
+FD-044-B,FD,Yogurt,Yogourt,x-yogurt
+FD-045-A,FD,Anchovies,Anchois,fish+olive
+FD-045-B,FD,Birthday cake,Gâteau d’anniversaire,birthday-cake
+FD-046-A,FD,Escargots,Escargots,snail
+FD-046-B,FD,Espresso,Espresso,hot-beverage+eyes
+FD-047-A,FD,Frog legs,Cuisses de grenouille,frog+fork-and-knife
+FD-047-B,FD,Carrot cake,Gâteau aux carottes,x-cake-carrot+carrot
+FD-048-A,FD,Bento boxes,Boîtes bento,bento-box
+FD-048-B,FD,Popsicles,Sucettes glacées,x-popsicle
+FD-049-A,FD,Bagel with cream cheese,Bagel au fromage à la crème,bagel
+FD-049-B,FD,Strawberry shortcake,Shortcake aux fraises,shortcake
+FD-050-A,FD,Croissants,Croissants,croissant
+FD-050-B,FD,Chocolate chip cookies,Biscuits aux brisures de chocolat,cookie
+FD-051-A,FD,Avocado toast,Rôtie à l’avocat,avocado+bread
+FD-051-B,FD,Piña coladas,Piña coladas,tropical-drink
+FD-052-A,FD,Grilled cheese sandwich,Sandwich au fromage fondant,sandwich+cheese-wedge
+FD-052-B,FD,Macarons,Macarons,x-macarons
+FD-053-A,FD,Pastrami sandwich,Sandwich au pastrami,sandwich
+FD-053-B,FD,Hot chocolate,Chocolat chaud,x-hot-chocolate
+FD-054-A,FD,Peanut butter sandwich,Sandwich au beurre d’arachide,bread+peanuts
+FD-054-B,FD,Fruit salad,Salade de fruits,eq:grapes+melon+strawberry
+FD-055-A,FD,Shepherd’s pie,Pâté chinois,pie+potato
+FD-055-B,FD,Kiwis,Kiwis,kiwi-fruit
+FD-056-A,FD,Quiche,Quiche,pie+egg
+FD-056-B,FD,Clementines,Clémentines,tangerine
+FD-057-A,FD,Baked beans,Fèves au lard,beans
+FD-057-B,FD,Mochi,Mochis,dango
+FD-058-A,FD,Garlic bread,Pain à l’ail,baguette-bread+garlic
+FD-058-B,FD,Pumpkin spice latte,Latte à la citrouille épicée,hot-beverage+fallen-leaf
+FD-059-A,FD,Fresh-baked bread,Pain frais sorti du four,bread
+FD-059-B,FD,Mocktails,Cocktails sans alcool,x-glass-pink+sparkles
+FD-060-A,FD,Pretzels,Bretzels,pretzel
+FD-060-B,FD,Midnight snacks,Collations de minuit,sandwich+crescent-moon
+FD-061-A,FD,Popcorn,Maïs soufflé,popcorn
+FD-061-B,FD,Fortune cookies,Biscuits chinois,fortune-cookie
+FD-062-A,FD,Potato chips,Croustilles,x-chips
+FD-062-B,FD,Lemonade,Limonade,x-glass-yellow+lemon
+FD-063-A,FD,Salt and vinegar chips,Croustilles sel et vinaigre,x-chips-blue+salt
+FD-063-B,FD,Brownies,Brownies,x-brownies
+FD-064-A,FD,Onion rings,Rondelles d’oignon,x-onion-rings
+FD-064-B,FD,Cherries,Cerises,cherries
+FD-065-A,FD,Pickles,Cornichons,pickle+jar
+FD-065-B,FD,Cupcakes,Petits gâteaux,cupcake
+FD-066-A,FD,Olives,Olives,olive
+FD-066-B,FD,Protein shakes,Boissons protéinées,cup-with-straw+flexed-biceps
+FD-067-A,FD,Mushrooms,Champignons,brown-mushroom
+FD-067-B,FD,Cinnamon rolls,Brioches à la cannelle,x-cinnamon-roll
+FD-068-A,FD,Broccoli,Brocoli,broccoli
+FD-068-B,FD,Banana bread,Pain aux bananes,bread+banana
+FD-069-A,FD,Brussels sprouts,Choux de Bruxelles,x-sprouts
+FD-069-B,FD,Milkshakes,Laits frappés,x-milkshake
+FD-070-A,FD,Beets,Betteraves,root-vegetable
+FD-070-B,FD,Bananas,Bananes,banana
+FD-071-A,FD,Carrots,Carottes,carrot
+FD-071-B,FD,Chocolate milk,Lait au chocolat,x-glass-brown+chocolate-bar
+FD-072-A,FD,Eggplant,Aubergines,eggplant
+FD-072-B,FD,Whiskey,Whisky,tumbler-glass
+FD-073-A,FD,Raw onions,Oignons crus,onion
+FD-073-B,FD,Strawberries,Fraises,strawberry
+FD-074-A,FD,Hot peppers,Piments forts,hot-pepper
+FD-074-B,FD,Grapes,Raisins,grapes
+FD-075-A,FD,Cilantro,Coriandre,herb
+FD-075-B,FD,Ice cream,Crème glacée,ice-cream
+FD-076-A,FD,Corn on the cob,Maïs en épi,ear-of-corn
+FD-076-B,FD,Sour candy,Bonbons surs,candy+face-with-diagonal-mouth
+FD-077-A,FD,Mashed potatoes,Purée de pommes de terre,potato+butter
+FD-077-B,FD,Black licorice,Réglisse noire,x-licorice
+FD-078-A,FD,Sweet potato fries,Frites de patates douces,roasted-sweet-potato
+FD-078-B,FD,Dark chocolate,Chocolat noir,chocolate-bar
+FD-079-A,FD,Caesar salad,Salade César,green-salad
+FD-079-B,FD,Lots of ice in your drink,Beaucoup de glace dans son verre,cup-with-straw+ice
+FD-080-A,FD,Kale salad,Salade de chou frisé,leafy-green
+FD-080-B,FD,Martinis,Martinis,cocktail-glass
+FD-081-A,FD,Tofu,Tofu,x-tofu
+FD-081-B,FD,Tomato juice,Jus de tomate,x-glass-red+tomato
+FD-082-A,FD,Hummus,Houmous,flatbread+beans
+FD-082-B,FD,Soft-serve cones,Cornets de crème glacée molle,soft-ice-cream
+FD-083-A,FD,Kimchi,Kimchi,jar+leafy-green+hot-pepper
+FD-083-B,FD,S’mores,S’mores,x-smores+fire
+FD-084-A,FD,Strong cheeses,Fromages forts,cheese-wedge+nose
+FD-084-B,FD,Gingerbread houses,Maisons en pain d’épices,house+lollipop+candy
+FD-085-A,FD,Charcuterie boards,Planches de charcuteries,cheese-wedge+cut-of-meat+grapes
+FD-085-B,FD,Smoothies,Smoothies aux fruits,x-smoothie+blueberries
+FD-086-A,FD,Hot sauce,Sauce piquante,x-hot-sauce+fire
+FD-086-B,FD,Lollipops,Suçons,lollipop
+FD-087-A,FD,Frozen pizza,Pizza congelée,pizza+snowflake
+FD-087-B,FD,Roasted chestnuts,Marrons grillés,chestnut+fire
+FD-088-A,FD,Fast food,Restauration rapide,hamburger+french-fries+cup-with-straw
+FD-088-B,FD,Cheesecake,Gâteau au fromage,x-cake-cheese
+FD-089-A,FD,Airplane food,Repas d’avion,airplane+bento-box
+FD-089-B,FD,Coconut,Noix de coco,coconut
+FD-090-A,FD,Convenience store snacks,Collations de dépanneur,convenience-store+x-chips
+FD-090-B,FD,Cola,Cola,x-can
+FD-091-A,FD,Free samples,Échantillons gratuits,x-samples
+FD-091-B,FD,Cotton candy,Barbe à papa,x-cotton-candy
+FD-092-A,FD,Leftovers,Restes de la veille,pot-of-food+counterclockwise-arrows-button
+FD-092-B,FD,Cold beer,Bière froide,beer-mug
+FD-093-A,FD,All-you-can-eat buffets,Buffets à volonté,fork-and-knife-with-plate+infinity
+FD-093-B,FD,Jam on toast,Rôties à la confiture,bread+strawberry+jar
+FD-094-A,FD,Food trucks,Camions de cuisine de rue,delivery-truck+taco
+FD-094-B,FD,Black coffee,Café noir,hot-beverage
+FD-095-A,FD,Thanksgiving dinner,Souper de l’Action de grâce,x-roast-turkey
+FD-095-B,FD,Pears,Poires,pear
+FD-096-A,FD,Backyard barbecues,Barbecues dans la cour,x-grill
+FD-096-B,FD,Cantaloupe,Cantaloup,melon
+FD-097-A,FD,Picnics,Pique-niques,basket+sandwich+red-apple
+FD-097-B,FD,Pecan pie,Tarte aux pacanes,pie+chestnut
+FD-098-A,FD,Sunday brunch,Brunch du dimanche,cooking+croissant+hot-beverage
+FD-098-B,FD,Matcha lattes,Lattes au matcha,x-matcha
+FD-099-A,FD,Breakfast for dinner,Déjeuner pour souper,pancakes+crescent-moon
+FD-099-B,FD,Oatmeal raisin cookies,Biscuits à l’avoine et aux raisins,cookie+grapes
+FD-100-A,FD,School cafeteria lunches,Dîners de cafétéria,school+sandwich
+FD-100-B,FD,Apples,Pommes,red-apple
+PO-001-A,PO,Cats,Chats,cat
+PO-001-B,PO,Electric cars,Voitures électriques,automobile+electric-plug
+PO-002-A,PO,Dogs,Chiens,dog
+PO-002-B,PO,Gift cards,Cartes-cadeaux,credit-card+ribbon
+PO-003-A,PO,Horses,Chevaux,horse
+PO-003-B,PO,Clowns,Clowns,clown-face
+PO-004-A,PO,Snakes,Serpents,snake
+PO-004-B,PO,Teenagers,Adolescents,headphone+mobile-phone+face-with-rolling-eyes
+PO-005-A,PO,Spiders,Araignées,spider
+PO-005-B,PO,Artificial intelligence,L’intelligence artificielle,robot+sparkles
+PO-006-A,PO,Sharks,Requins,shark
+PO-006-B,PO,People who talk during movies,Personnes qui parlent au cinéma,speaking-head+clapper-board
+PO-007-A,PO,Bees,Abeilles,honeybee
+PO-007-B,PO,Hockey playoffs,Séries éliminatoires de hockey,ice-hockey+trophy
+PO-008-A,PO,Butterflies,Papillons,butterfly
+PO-008-B,PO,Figure skating,Le patinage artistique,ice-skate+sparkles
+PO-009-A,PO,Mosquitoes,Moustiques,mosquito
+PO-009-B,PO,Superstitions,Superstitions,black-cat+ladder+mirror
+PO-010-A,PO,Squirrels,Écureuils,chipmunk
+PO-010-B,PO,Disco,Le disco,mirror-ball+man-dancing
+PO-011-A,PO,Raccoons,Ratons laveurs,raccoon
+PO-011-B,PO,Sore losers,Mauvais perdants,pouting-face+game-die
+PO-012-A,PO,Skunks,Mouffettes,skunk
+PO-012-B,PO,Monday mornings,Les lundis matin,spiral-calendar+weary-face
+PO-013-A,PO,Canada geese,Bernaches du Canada,goose
+PO-013-B,PO,K-pop,La K-pop,microphone+sparkling-heart
+PO-014-A,PO,Moose,Orignaux,moose
+PO-014-B,PO,People who overshare online,Personnes qui publient tout en ligne,mobile-phone+loudspeaker
+PO-015-A,PO,Bears,Ours,bear
+PO-015-B,PO,Sarcasm,Le sarcasme,upside-down-face
+PO-016-A,PO,Dolphins,Dauphins,dolphin
+PO-016-B,PO,Country music,La musique country,guitar+womans-boot
+PO-017-A,PO,Penguins,Manchots,penguin
+PO-017-B,PO,Self-driving cars,Voitures autonomes,sport-utility-vehicle+satellite-antenna
+PO-018-A,PO,Pandas,Pandas,panda
+PO-018-B,PO,Musicals,Comédies musicales,performing-arts+musical-notes
+PO-019-A,PO,Dinosaurs,Dinosaures,t-rex+sauropod
+PO-019-B,PO,Dad jokes,Blagues de papa,necktie+grinning-squinting-face
+PO-020-A,PO,Sloths,Paresseux,sloth
+PO-020-B,PO,People who are always late,Personnes toujours en retard,alarm-clock+person-running
+PO-021-A,PO,Flamingos,Flamants roses,flamingo
+PO-021-B,PO,Cryptocurrency,Cryptomonnaies,coin+rocket
+PO-022-A,PO,Roosters crowing at dawn,Le chant du coq à l’aube,rooster+sunrise
+PO-022-B,PO,QR codes,Codes QR,x-qr
+PO-023-A,PO,Bigfoot,Le Sasquatch,hairy-creature
+PO-023-B,PO,Royal weddings,Mariages royaux,crown+bouquet
+PO-024-A,PO,Unicorns,Licornes,unicorn
+PO-024-B,PO,Autocorrect,Le correcteur automatique,keyboard+cross-mark
+PO-025-A,PO,Dragons,Dragons,dragon
+PO-025-B,PO,Smartwatches,Montres intelligentes,watch+red-heart
+PO-026-A,PO,Thunderstorms,Orages,cloud-with-lightning-and-rain
+PO-026-B,PO,Horoscopes,Horoscopes,eq:leo+aquarius+pisces
+PO-027-A,PO,Snowstorms,Tempêtes de neige,cloud-with-snow+snowflake
+PO-027-B,PO,Pack rats,Personnes qui ne jettent rien,rat+package
+PO-028-A,PO,Rainy days,Jours de pluie,umbrella-with-rain-drops
+PO-028-B,PO,Air fryers,Friteuses à air,french-fries+wind-face
+PO-029-A,PO,Heat waves,Canicules,sun+thermometer
+PO-029-B,PO,Morning people,Lève-tôt,sun-with-face+hot-beverage
+PO-030-A,PO,Rainbows,Arcs-en-ciel,rainbow
+PO-030-B,PO,Procrastinators,Procrastinateurs,hourglass-not-done+zzz
+PO-031-A,PO,Windy days,Journées venteuses,wind-face+leaf-fluttering-in-wind
+PO-031-B,PO,Hip-hop,Le hip-hop,microphone+headphone
+PO-032-A,PO,A full moon,La pleine lune,full-moon
+PO-032-B,PO,Loud chewers,Personnes qui mâchent bruyamment,mouth+ear
+PO-033-A,PO,Sunrises,Levers de soleil,sunrise-over-mountains
+PO-033-B,PO,Long weekends,Longues fins de semaine,spiral-calendar+beach-with-umbrella
+PO-034-A,PO,Shooting stars,Étoiles filantes,shooting-star
+PO-034-B,PO,Heavy metal,Le heavy métal,sign-of-the-horns+skull
+PO-035-A,PO,The northern lights,Aurores boréales,x-aurora
+PO-035-B,PO,Snoring,Ronflements,sleeping-face+speaker-high-volume
+PO-036-A,PO,Autumn leaves,Feuilles d’automne,maple-leaf+fallen-leaf
+PO-036-B,PO,Westerns,Westerns,cowboy-hat-face+cactus
+PO-037-A,PO,The first snowfall,La première neige,snowflake+evergreen-tree
+PO-037-B,PO,Grandparents,Grands-parents,eq:old-woman+old-man
+PO-038-A,PO,Tulips,Tulipes,tulip
+PO-038-B,PO,Romantic comedies,Comédies romantiques,two-hearts+popcorn
+PO-039-A,PO,Sunflowers,Tournesols,sunflower
+PO-039-B,PO,Spam email,Pourriels,e-mail+wastebasket
+PO-040-A,PO,Mountains,Montagnes,snow-capped-mountain
+PO-040-B,PO,New car smell,L’odeur d’une voiture neuve,racing-car+nose
+PO-041-A,PO,The ocean,L’océan,water-wave
+PO-041-B,PO,Drivers who never signal,Conducteurs sans clignotant,oncoming-automobile+right-arrow-curving-left
+PO-042-A,PO,Volcanoes,Volcans,volcano
+PO-042-B,PO,Jazz,Le jazz,saxophone
+PO-043-A,PO,Tropical islands,Îles tropicales,desert-island
+PO-043-B,PO,Know-it-alls,Je-sais-tout,nerd-face+index-pointing-up
+PO-044-A,PO,Tornadoes,Tornades,tornado
+PO-044-B,PO,Software updates,Mises à jour logicielles,laptop+counterclockwise-arrows-button
+PO-045-A,PO,Big cities,Grandes villes,cityscape
+PO-045-B,PO,Accordion music,La musique d’accordéon,accordion
+PO-046-A,PO,Small towns,Petits villages,church+house-with-garden
+PO-046-B,PO,The smell of fresh-cut grass,L’odeur du gazon coupé,seedling+nose
+PO-047-A,PO,The suburbs,La banlieue,houses
+PO-047-B,PO,Potholes,Nids-de-poule,hole+wheel
+PO-048-A,PO,The countryside,La campagne,tractor+sheaf-of-rice
+PO-048-B,PO,Surprises,Surprises,party-popper+exclamation-mark
+PO-049-A,PO,Cabins in the woods,Chalets dans le bois,x-cabin+evergreen-tree
+PO-049-B,PO,Pirates,Pirates,pirate-flag+crossed-swords
+PO-050-A,PO,Amusement parks,Parcs d’attractions,carousel-horse+ferris-wheel
+PO-050-B,PO,Daylight saving time,Le changement d’heure,mantelpiece-clock+clockwise-vertical-arrows
+PO-051-A,PO,Water slides,Glissades d’eau,playground-slide+sweat-droplets
+PO-051-B,PO,Homebodies,Casaniers,couch-and-lamp+socks
+PO-052-A,PO,Lighthouses,Phares,lighthouse
+PO-052-B,PO,Space travel,Voyages dans l’espace,rocket+ringed-planet
+PO-053-A,PO,Suspension bridges,Ponts suspendus,bridge-at-night
+PO-053-B,PO,Streaming services,Services de diffusion en continu,television+play-button
+PO-054-A,PO,Libraries,Bibliothèques,books+shushing-face
+PO-054-B,PO,Turbulence,Turbulences en avion,airplane+shaking-face
+PO-055-A,PO,Waiting rooms,Salles d’attente,chair+hourglass-not-done
+PO-055-B,PO,Regifted presents,Cadeaux recyclés,wrapped-gift+recycling-symbol
+PO-056-A,PO,Public restrooms,Toilettes publiques,restroom
+PO-056-B,PO,Backseat drivers,Passagers qui critiquent la conduite,taxi+right-anger-bubble
+PO-057-A,PO,Airports,Aéroports,airplane-departure+luggage
+PO-057-B,PO,Soap operas,Téléromans,television+broken-heart
+PO-058-A,PO,Pickup trucks,Camionnettes,pickup-truck
+PO-058-B,PO,Passwords,Mots de passe,locked-with-key
+PO-059-A,PO,Hot air balloons,Montgolfières,x-hot-air-balloon
+PO-059-B,PO,Small talk,Parler de la pluie et du beau temps,speech-balloon+sun-behind-rain-cloud
+PO-060-A,PO,Tree houses,Cabanes dans les arbres,deciduous-tree+house
+PO-060-B,PO,The Olympics,Les Jeux olympiques,eq:1st-place-medal+2nd-place-medal+3rd-place-medal
+PO-061-A,PO,Swimming pools,Piscines,ring-buoy+one-piece-swimsuit
+PO-061-B,PO,Good listeners,Personnes qui savent écouter,ear+red-heart
+PO-062-A,PO,Fire trucks,Camions de pompiers,fire-engine
+PO-062-B,PO,True crime stories,Histoires de crimes réels,detective+fingerprint
+PO-063-A,PO,Rotary phones,Téléphones à cadran,telephone
+PO-063-B,PO,Neighbors,Voisins,house-with-garden+waving-hand
+PO-064-A,PO,Vinyl records,Disques vinyles,x-vinyl
+PO-064-B,PO,TV commercials,Annonces publicitaires,television+megaphone
+PO-065-A,PO,Cassette tapes,Cassettes audio,x-cassette
+PO-065-B,PO,The Tooth Fairy,La fée des dents,fairy+tooth
+PO-066-A,PO,VHS tapes,Cassettes VHS,videocassette
+PO-066-B,PO,Elevator music,La musique d’ascenseur,elevator+musical-note
+PO-067-A,PO,Floppy disks,Disquettes,floppy-disk
+PO-067-B,PO,Reality TV,La téléréalité,television+rose
+PO-068-A,PO,Fax machines,Télécopieurs,fax-machine
+PO-068-B,PO,Slow walkers,Personnes qui marchent lentement,turtle+person-walking
+PO-069-A,PO,Pagers,Téléavertisseurs,pager
+PO-069-B,PO,Movie spoilers,Divulgâcheurs,zipper-mouth-face+film-frames
+PO-070-A,PO,Film cameras,Appareils photo à pellicule,camera+film-frames
+PO-070-B,PO,Christmas music,La musique de Noël,bell+musical-notes
+PO-071-A,PO,Paper maps,Cartes routières en papier,world-map
+PO-071-B,PO,Superhero movies,Films de superhéros,shield+collision+clapper-board
+PO-072-A,PO,Letters in the mail,Lettres par la poste,postbox+envelope
+PO-072-B,PO,The stock market,La Bourse,chart-increasing+chart-decreasing
+PO-073-A,PO,Payphones,Téléphones publics,telephone-receiver+coin
+PO-073-B,PO,Window seats,Sièges côté hublot,seat+window
+PO-074-A,PO,Candles,Chandelles,candle
+PO-074-B,PO,Babies,Bébés,baby
+PO-075-A,PO,Fireplaces,Foyers,x-fireplace
+PO-075-B,PO,Influencers,Influenceurs,selfie+glowing-star
+PO-076-A,PO,Waterbeds,Lits d’eau,bed+water-wave
+PO-076-B,PO,Tipping,Pourboires,money-with-wings+bellhop-bell
+PO-077-A,PO,Lava lamps,Lampes à lave,x-lava-lamp
+PO-077-B,PO,Group chats,Conversations de groupe,eq:speech-balloon+left-speech-bubble+thought-balloon
+PO-078-A,PO,Photo albums,Albums photo,framed-picture+notebook-with-decorative-cover
+PO-078-B,PO,Virtual reality,La réalité virtuelle,goggles+video-game
+PO-079-A,PO,Teddy bears,Oursons en peluche,teddy-bear
+PO-079-B,PO,Screen time limits,Limites de temps d’écran,mobile-phone+hourglass-done
+PO-080-A,PO,Building blocks,Blocs de construction,x-bricks
+PO-080-B,PO,Cartoons,Dessins animés,television+crayon
+PO-081-A,PO,Water guns,Fusils à eau,water-pistol
+PO-081-B,PO,Memes,Mèmes,framed-picture+rolling-on-the-floor-laughing
+PO-082-A,PO,Glitter,Brillants,sparkles
+PO-082-B,PO,Ghosts,Fantômes,ghost
+PO-083-A,PO,Bubble wrap,Papier bulle,package+bubbles
+PO-083-B,PO,Emojis,Émojis,eq:winking-face+face-with-tears-of-joy+smiling-face-with-heart-eyes
+PO-084-A,PO,Perfume,Parfums,x-perfume
+PO-084-B,PO,In-laws,La belle-famille,ring+people-hugging
+PO-085-A,PO,Wind chimes,Carillons éoliens,wind-chime
+PO-085-B,PO,Self-checkout machines,Caisses libre-service,shopping-cart+desktop-computer
+PO-086-A,PO,High heels,Talons hauts,high-heeled-shoe
+PO-086-B,PO,Vampires,Vampires,vampire
+PO-087-A,PO,Flip-flops,Gougounes,thong-sandal
+PO-087-B,PO,Summer vacation,Vacances d’été,sun+soft-ice-cream+shorts
+PO-088-A,PO,Socks with sandals,Des bas dans des sandales,socks+womans-sandal
+PO-088-B,PO,Zombies,Zombies,zombie
+PO-089-A,PO,Cowboy boots,Bottes de cowboy,womans-boot
+PO-089-B,PO,Robocalls,Appels automatisés,telephone-receiver+robot
+PO-090-A,PO,Baseball caps,Casquettes,billed-cap
+PO-090-B,PO,Barking dogs,Chiens qui jappent,dog-face+right-anger-bubble
+PO-091-A,PO,Sunglasses,Lunettes de soleil,sunglasses
+PO-091-B,PO,Mall Santas,Pères Noël de centre commercial,santa-claus+shopping-bags
+PO-092-A,PO,Beards,Barbes,bearded-person
+PO-092-B,PO,Middle seats,Sièges du milieu,row:seat+seat+seat
+PO-093-A,PO,Mustaches,Moustaches,disguised-face
+PO-093-B,PO,Classical music,La musique classique,violin+musical-score
+PO-094-A,PO,Lipstick,Rouge à lèvres,lipstick+kiss-mark
+PO-094-B,PO,Laugh tracks,Rires en boîte,canned-food+face-with-tears-of-joy
+PO-095-A,PO,Christmas morning,Le matin de Noël,christmas-tree+wrapped-gift
+PO-095-B,PO,Neat freaks,Maniaques de la propreté,soap+sparkles
+PO-096-A,PO,Halloween,L’Halloween,jack-o-lantern+spider-web+bat
+PO-096-B,PO,Lost luggage,Bagages perdus,luggage+question-mark
+PO-097-A,PO,Valentine’s Day,La Saint-Valentin,heart-with-arrow+love-letter
+PO-097-B,PO,Night owls,Couche-tard,owl+crescent-moon
+PO-098-A,PO,New Year’s Eve,La veille du jour de l’An,fireworks+bottle-with-popping-cork
+PO-098-B,PO,Snow days,Congés de tempête de neige,school+snowman
+PO-099-A,PO,April Fools’ Day,Le poisson d’avril,fish+joker
+PO-099-B,PO,UFOs,Ovnis,flying-saucer+alien
+PO-100-A,PO,Birthdays,Anniversaires,birthday-cake+balloon
+PO-100-B,PO,Pop quizzes,Examens surprises,memo+face-screaming-in-fear
+AC-001-A,AC,Going camping,Faire du camping,camping
+AC-001-B,AC,Assembling furniture,Assembler des meubles,chair+screwdriver+wrench
+AC-002-A,AC,Glamping,Faire du camping de luxe,tent+sparkles
+AC-002-B,AC,Giving hugs,Faire des câlins,people-hugging
+AC-003-A,AC,Hiking in the mountains,Faire de la randonnée en montagne,hiking-boot+snow-capped-mountain
+AC-003-B,AC,Painting a picture,Peindre un tableau,artist-palette
+AC-004-A,AC,Rock climbing,Faire de l’escalade,person-climbing
+AC-004-B,AC,Meal prepping,Préparer ses repas de la semaine,bento-box+spiral-calendar
+AC-005-A,AC,Canoeing,Faire du canot,canoe
+AC-005-B,AC,Playing the drums,Jouer de la batterie,drum
+AC-006-A,AC,Going fishing,Aller à la pêche,fishing-pole
+AC-006-B,AC,Posting dance videos,Publier des vidéos de danse,video-camera+man-dancing
+AC-007-A,AC,Ice fishing,Pêcher sur la glace,fish+ice+snowflake
+AC-007-B,AC,Playing video games,Jouer à des jeux vidéo,video-game
+AC-008-A,AC,Going hunting,Aller à la chasse,deer+evergreen-tree
+AC-008-B,AC,Reading the newspaper,Lire le journal,newspaper+hot-beverage
+AC-009-A,AC,Birdwatching,Observer les oiseaux,bird+eyes
+AC-009-B,AC,Taking a bubble bath,Prendre un bain moussant,person-taking-bath
+AC-010-A,AC,Stargazing,Observer les étoiles,telescope+shooting-star
+AC-010-B,AC,Playing the guitar,Jouer de la guitare,guitar
+AC-011-A,AC,Sailing,Faire de la voile,sailboat
+AC-011-B,AC,Making the bed,Faire son lit,bed+sparkles
+AC-012-A,AC,Taking a cruise,Partir en croisière,passenger-ship
+AC-012-B,AC,Learning a new language,Apprendre une nouvelle langue,speech-balloon+globe-with-meridians
+AC-013-A,AC,Surfing,Faire du surf,person-surfing
+AC-013-B,AC,Dancing in the rain,Danser sous la pluie,umbrella-with-rain-drops+woman-dancing
+AC-014-A,AC,Snorkeling,Faire de la plongée en apnée,diving-mask+tropical-fish
+AC-014-B,AC,Playing the piano,Jouer du piano,musical-keyboard
+AC-015-A,AC,Swimming in a lake,Se baigner dans un lac,person-swimming
+AC-015-B,AC,Going on a first date,Aller à un premier rendez-vous,rose+candle
+AC-016-A,AC,Downhill skiing,Faire du ski alpin,skier
+AC-016-B,AC,Taking a DNA ancestry test,Passer un test d’ADN,dna+test-tube
+AC-017-A,AC,Snowboarding,Faire de la planche à neige,snowboarder
+AC-017-B,AC,Decorating for Christmas,Décorer pour Noël,christmas-tree+glowing-star
+AC-018-A,AC,Ice skating,Patiner sur la glace,ice-skate
+AC-018-B,AC,Writing in a journal,Écrire dans son journal intime,notebook-with-decorative-cover+pen
+AC-019-A,AC,Playing hockey,Jouer au hockey,ice-hockey
+AC-019-B,AC,Doing home renovations,Faire des rénovations,toolbox+hammer
+AC-020-A,AC,Curling,Jouer au curling,curling-stone
+AC-020-B,AC,Doing the dishes,Faire la vaisselle,sponge+bubbles+spoon
+AC-021-A,AC,Sledding,Glisser en traîneau,sled
+AC-021-B,AC,Changing diapers,Changer des couches,baby+safety-pin
+AC-022-A,AC,Building a snowman,Faire un bonhomme de neige,snowman
+AC-022-B,AC,Doing crossword puzzles,Faire des mots croisés,x-crossword+pencil
+AC-023-A,AC,Having a snowball fight,Faire une bataille de boules de neige,gloves+snowflake+collision
+AC-023-B,AC,Doing homework,Faire ses devoirs,memo+school-backpack
+AC-024-A,AC,Golfing,Jouer au golf,person-golfing
+AC-024-B,AC,Singing in the shower,Chanter sous la douche,shower+musical-notes
+AC-025-A,AC,Playing tennis,Jouer au tennis,tennis
+AC-025-B,AC,Listening to podcasts,Écouter des balados,headphone+studio-microphone
+AC-026-A,AC,Playing pickleball,Jouer au pickleball,x-pickleball
+AC-026-B,AC,Singing karaoke,Chanter au karaoké,microphone+musical-notes
+AC-027-A,AC,Bowling,Jouer aux quilles,bowling
+AC-027-B,AC,Gossiping,Raconter des potins,speaking-head+ear
+AC-028-A,AC,Shooting hoops,Lancer des paniers,basketball
+AC-028-B,AC,Visiting a haunted house,Visiter une maison hantée,derelict-house+ghost
+AC-029-A,AC,Playing soccer,Jouer au soccer,soccer-ball
+AC-029-B,AC,Chatting with an AI,Clavarder avec une IA,robot+left-speech-bubble
+AC-030-A,AC,Playing baseball,Jouer au baseball,baseball
+AC-030-B,AC,Watching horror movies,Regarder des films d’horreur,face-screaming-in-fear+film-projector
+AC-031-A,AC,Playing beach volleyball,Jouer au volleyball de plage,volleyball+beach-with-umbrella
+AC-031-B,AC,Watching cat videos,Regarder des vidéos de chats,cat-with-tears-of-joy+play-button
+AC-032-A,AC,Playing ping-pong,Jouer au ping-pong,ping-pong
+AC-032-B,AC,Staying up late,Veiller tard,night-with-stars+owl
+AC-033-A,AC,Throwing a frisbee,Lancer le frisbee,flying-disc
+AC-033-B,AC,Getting a manicure,Se faire faire une manucure,nail-polish
+AC-034-A,AC,Playing darts,Jouer aux fléchettes,bullseye
+AC-034-B,AC,Volunteering,Faire du bénévolat,handshake+red-heart
+AC-035-A,AC,Skateboarding,Faire de la planche à roulettes,skateboard
+AC-035-B,AC,Studying for an exam,Étudier pour un examen,books+pencil
+AC-036-A,AC,Roller skating,Faire du patin à roulettes,roller-skate
+AC-036-B,AC,Doing an escape room,Faire un jeu d’évasion,locked-with-key+door
+AC-037-A,AC,Riding an electric scooter,Rouler en trottinette électrique,kick-scooter+high-voltage
+AC-037-B,AC,Counting your steps,Compter ses pas,watch+footprints
+AC-038-A,AC,Going for a bike ride,Faire une balade à vélo,person-biking
+AC-038-B,AC,Baking,Faire de la pâtisserie,cupcake+spoon+egg
+AC-039-A,AC,Mountain biking,Faire du vélo de montagne,person-mountain-biking
+AC-039-B,AC,Babysitting,Garder des enfants,teddy-bear+baby-bottle
+AC-040-A,AC,Riding a motorcycle,Faire de la moto,motorcycle
+AC-040-B,AC,Playing bingo,Jouer au bingo,x-bingo
+AC-041-A,AC,Horseback riding,Faire de l’équitation,horse-racing
+AC-041-B,AC,Getting a tattoo,Se faire tatouer,x-tattoo
+AC-042-A,AC,Running a marathon,Courir un marathon,person-running+sports-medal
+AC-042-B,AC,Binge-watching a series,Regarder une série en rafale,television+popcorn+couch-and-lamp
+AC-043-A,AC,Going for a jog,Faire du jogging,running-shoe
+AC-043-B,AC,Sewing,Coudre,sewing-needle+thread
+AC-044-A,AC,Walking the dog,Promener le chien,person-walking+dog
+AC-044-B,AC,Doing laundry,Faire la lessive,basket+t-shirt+socks
+AC-045-A,AC,Going to the gym,Aller au gym,person-lifting-weights
+AC-045-B,AC,Doing a jigsaw puzzle,Faire un casse-tête,puzzle-piece
+AC-046-A,AC,Doing yoga,Faire du yoga,person-in-lotus-position
+AC-046-B,AC,Video calling,Faire un appel vidéo,desktop-computer+waving-hand
+AC-047-A,AC,Meditating,Méditer,lotus+candle
+AC-047-B,AC,Reading a good novel,Lire un bon roman,open-book
+AC-048-A,AC,Taking a dance class,Suivre un cours de danse,eq:woman-dancing+man-dancing
+AC-048-B,AC,Spring cleaning,Faire le grand ménage,broom+bucket+sparkles
+AC-049-A,AC,Line dancing,Danser en ligne,cowboy-hat-face+womans-boot+musical-notes
+AC-049-B,AC,Taking out the garbage,Sortir les poubelles,wastebasket
+AC-050-A,AC,Doing ballet,Faire du ballet,ballet-shoes
+AC-050-B,AC,Sleeping in,Faire la grasse matinée,person-in-bed
+AC-051-A,AC,Practicing martial arts,Pratiquer les arts martiaux,martial-arts-uniform
+AC-051-B,AC,Wrapping gifts,Emballer des cadeaux,wrapped-gift+scissors+ribbon
+AC-052-A,AC,Axe throwing,Lancer la hache,axe+wood
+AC-052-B,AC,Attending a wedding,Assister à un mariage,wedding
+AC-053-A,AC,Skydiving,Sauter en parachute,parachute
+AC-053-B,AC,Trick-or-treating,Passer l’Halloween,ghost+candy
+AC-054-A,AC,Riding roller coasters,Faire des tours de montagnes russes,roller-coaster
+AC-054-B,AC,Waking up at dawn,Se lever à l’aube,alarm-clock+sunrise
+AC-055-A,AC,Going to the zoo,Aller au zoo,lion+giraffe+elephant
+AC-055-B,AC,Online dating,Faire des rencontres en ligne,mobile-phone+heart-with-arrow
+AC-056-A,AC,Visiting museums,Visiter des musées,classical-building+framed-picture
+AC-056-B,AC,Taking selfies,Prendre des égoportraits,selfie
+AC-057-A,AC,Going to the opera,Aller à l’opéra,performing-arts+musical-score
+AC-057-B,AC,Cooking dinner,Préparer le souper,cook
+AC-058-A,AC,Going to a rock concert,Aller à un concert rock,sign-of-the-horns+loudspeaker
+AC-058-B,AC,Doing your taxes,Faire ses impôts,receipt+abacus+money-with-wings
+AC-059-A,AC,Going to a music festival,Aller à un festival de musique,circus-tent+musical-notes
+AC-059-B,AC,Texting,Texter,mobile-phone-with-arrow+speech-balloon
+AC-060-A,AC,Going to the movies,Aller au cinéma,clapper-board+popcorn
+AC-060-B,AC,Joining a book club,Faire partie d’un club de lecture,books+wine-glass
+AC-061-A,AC,Going to a drive-in movie,Aller au ciné-parc,oncoming-automobile+film-projector
+AC-061-B,AC,Working from home,Travailler de la maison,house+laptop
+AC-062-A,AC,Going to a comedy show,Assister à un spectacle d’humour,microphone+face-with-tears-of-joy
+AC-062-B,AC,Talking on the phone for hours,Parler au téléphone pendant des heures,telephone-receiver+hourglass-not-done
+AC-063-A,AC,Watching a magic show,Regarder un spectacle de magie,top-hat+magic-wand+rabbit-face
+AC-063-B,AC,Going to a job interview,Passer une entrevue d’embauche,necktie+briefcase+handshake
+AC-064-A,AC,Watching fireworks,Regarder des feux d’artifice,fireworks
+AC-064-B,AC,Playing with the grandkids,Jouer avec ses petits-enfants,eq:older-person+child
+AC-065-A,AC,Watching the sunset,Regarder le coucher du soleil,sunset
+AC-065-B,AC,Voting,Aller voter,ballot-box-with-ballot
+AC-066-A,AC,Sunbathing,Se faire bronzer,beach-with-umbrella+sun
+AC-066-B,AC,Moving to a new home,Déménager,package+delivery-truck
+AC-067-A,AC,Building sandcastles,Faire des châteaux de sable,castle+bucket+spiral-shell
+AC-067-B,AC,Playing board games,Jouer à des jeux de société,game-die+trophy
+AC-068-A,AC,Picking apples,Cueillir des pommes,deciduous-tree+basket+red-apple
+AC-068-B,AC,Buying lottery tickets,Acheter des billets de loterie,ticket+money-bag+four-leaf-clover
+AC-069-A,AC,Visiting a sugar shack,Aller à la cabane à sucre,house+maple-leaf+pancakes
+AC-069-B,AC,Roasting marshmallows,Faire griller des guimauves,x-marshmallow+fire
+AC-070-A,AC,Whale watching,Observer les baleines,spouting-whale
+AC-070-B,AC,Woodworking,Travailler le bois,carpentry-saw+wood
+AC-071-A,AC,Feeding the ducks,Nourrir les canards,duck+bread
+AC-071-B,AC,Going to a family reunion,Aller à une réunion de famille,eq:old-woman+child+old-man
+AC-072-A,AC,Gardening,Jardiner,potted-plant+seedling+shovel
+AC-072-B,AC,Getting a massage,Se faire masser,person-getting-massage
+AC-073-A,AC,Mowing the lawn,Tondre le gazon,x-lawnmower
+AC-073-B,AC,Taking photographs,Faire de la photographie,camera
+AC-074-A,AC,Raking leaves,Ramasser les feuilles mortes,fallen-leaf+maple-leaf
+AC-074-B,AC,Throwing a surprise party,Organiser une fête surprise,party-popper+balloon
+AC-075-A,AC,Shoveling snow,Pelleter la neige,shovel+cloud-with-snow
+AC-075-B,AC,Dyeing your hair,Se teindre les cheveux,person-getting-haircut+rainbow
+AC-076-A,AC,Washing the car,Laver la voiture,automobile+sponge+bubbles
+AC-076-B,AC,Online shopping,Magasiner en ligne,laptop+package+credit-card
+AC-077-A,AC,Taking a road trip,Partir en voyage en voiture,sport-utility-vehicle+world-map
+AC-077-B,AC,Flirting,Flirter,winking-face+kiss-mark
+AC-078-A,AC,Flying somewhere far away,Prendre l’avion pour aller loin,airplane+globe-showing-asia-australia
+AC-078-B,AC,Telling jokes,Raconter des blagues,rolling-on-the-floor-laughing+speech-balloon
+AC-079-A,AC,Traveling by train,Voyager en train,locomotive
+AC-079-B,AC,Ordering delivery,Commander une livraison,motor-scooter+takeout-box
+AC-080-A,AC,Backpacking abroad,Voyager sac au dos,backpack+globe-showing-europe-africa
+AC-080-B,AC,Knitting,Tricoter,yarn
+AC-081-A,AC,Staying at an all-inclusive resort,Séjourner dans un tout-inclus,desert-island+tropical-drink
+AC-081-B,AC,Sitting in meetings,Assister à des réunions,bar-chart+yawning-face
+AC-082-A,AC,Spending a weekend at the lake,Passer la fin de semaine au lac,national-park+house
+AC-082-B,AC,Going to the dentist,Aller chez le dentiste,tooth
+AC-083-A,AC,Relaxing in a hot tub,Se détendre dans un spa,hot-springs
+AC-083-B,AC,Getting a flu shot,Se faire vacciner,syringe+adhesive-bandage
+AC-084-A,AC,Taking a cold plunge,Se baigner dans l’eau glacée,cold-face+ice
+AC-084-B,AC,Playing poker,Jouer au poker,joker+spade-suit+heart-suit
+AC-085-A,AC,Flying a kite,Faire voler un cerf-volant,kite
+AC-085-B,AC,Going to a trivia night,Participer à une soirée quiz,question-mark+beer-mug
+AC-086-A,AC,Flying a drone,Piloter un drone,x-drone
+AC-086-B,AC,Doing sudoku,Faire un sudoku,x-sudoku
+AC-087-A,AC,Going to a ball game,Assister à un match de baseball,stadium+hot-dog
+AC-087-B,AC,Getting a haircut,Se faire couper les cheveux,barber-pole+scissors
+AC-088-A,AC,Going out dancing,Sortir danser,mirror-ball+cocktail-glass
+AC-088-B,AC,Crying at the movies,Pleurer au cinéma,loudly-crying-face+clapper-board
+AC-089-A,AC,Wine tasting,Faire une dégustation de vin,wine-glass+grapes
+AC-089-B,AC,Public speaking,Parler en public,microphone+anxious-face-with-sweat
+AC-090-A,AC,Dining at a fancy restaurant,Manger dans un grand restaurant,fork-and-knife-with-plate+bellhop-bell
+AC-090-B,AC,Hosting a dinner party,Recevoir des amis à souper,wine-glass+candle+bouquet
+AC-091-A,AC,Shopping at the mall,Magasiner au centre commercial,shopping-bags
+AC-091-B,AC,Researching your family tree,Faire son arbre généalogique,deciduous-tree+scroll
+AC-092-A,AC,Black Friday shopping,Magasiner au Vendredi fou,shopping-cart+label+collision
+AC-092-B,AC,Writing a letter by hand,Écrire une lettre à la main,envelope+fountain-pen
+AC-093-A,AC,Thrift shopping,Fouiller dans les friperies,coat+recycling-symbol
+AC-093-B,AC,Scrolling through social media,Faire défiler les réseaux sociaux,mobile-phone+thumbs-up+red-heart
+AC-094-A,AC,Going to garage sales,Faire les ventes de garage,placard+teddy-bear+mantelpiece-clock
+AC-094-B,AC,Watching sports on TV,Regarder le sport à la télé,television+trophy
+AC-095-A,AC,Grocery shopping,Faire l’épicerie,shopping-cart
+AC-095-B,AC,Ironing,Repasser les vêtements,x-iron
+AC-096-A,AC,Visiting a farmers’ market,Aller au marché public,basket+carrot+tomato
+AC-096-B,AC,Playing chess,Jouer aux échecs,chess-pawn
+AC-097-A,AC,Waiting in line,Faire la file,row:woman-standing+person-standing+man-standing
+AC-097-B,AC,Donating blood,Donner du sang,drop-of-blood+o-button-blood-type
+AC-098-A,AC,Sitting in traffic,Être pris dans un bouchon,row:automobile+taxi+delivery-truck
+AC-098-B,AC,Taking a nap,Faire une sieste,couch-and-lamp+zzz
+AC-099-A,AC,Parallel parking,Se stationner en parallèle,automobile+p-button
+AC-099-B,AC,Carving pumpkins,Sculpter des citrouilles,jack-o-lantern+kitchen-knife
+AC-100-A,AC,Driving in a snowstorm,Conduire dans une tempête de neige,pickup-truck+cloud-with-snow
+AC-100-B,AC,Talking politics,Discuter de politique,classical-building+right-anger-bubble
+PE-001-A,PE,Marilyn Monroe,Marilyn Monroe,movie-camera+glowing-star
+PE-001-B,PE,LeBron James,LeBron James,basketball+crown
+PE-002-A,PE,Audrey Hepburn,Audrey Hepburn,clapper-board+gem-stone
+PE-002-B,PE,Drake,Drake,microphone+owl
+PE-003-A,PE,John Wayne,John Wayne,movie-camera+cowboy-hat-face
+PE-003-B,PE,Sabrina Carpenter,Sabrina Carpenter,microphone+hot-beverage
+PE-004-A,PE,Clint Eastwood,Clint Eastwood,clapper-board+cactus
+PE-004-B,PE,Post Malone,Post Malone,microphone+sunflower
+PE-005-A,PE,Paul Newman,Paul Newman,movie-camera+racing-car
+PE-005-B,PE,Mariah Carey,Mariah Carey,microphone+christmas-tree
+PE-006-A,PE,Robert Redford,Robert Redford,clapper-board+snow-capped-mountain
+PE-006-B,PE,Rihanna,Rihanna,microphone+umbrella
+PE-007-A,PE,Harrison Ford,Harrison Ford,clapper-board+compass
+PE-007-B,PE,Charli D’Amelio,Charli D’Amelio,mobile-phone+musical-notes
+PE-008-A,PE,Meryl Streep,Meryl Streep,performing-arts+trophy
+PE-008-B,PE,Scarlett Johansson,Scarlett Johansson,clapper-board+spider
+PE-009-A,PE,Tom Hanks,Tom Hanks,clapper-board+chocolate-bar
+PE-009-B,PE,Keanu Reeves,Keanu Reeves,movie-camera+motorcycle
+PE-010-A,PE,Julia Roberts,Julia Roberts,movie-camera+rose
+PE-010-B,PE,Michael Phelps,Michael Phelps,water-wave+1st-place-medal
+PE-011-A,PE,Denzel Washington,Denzel Washington,performing-arts+movie-camera
+PE-011-B,PE,Harry Styles,Harry Styles,microphone+watermelon
+PE-012-A,PE,Robin Williams,Robin Williams,performing-arts+face-with-tears-of-joy
+PE-012-B,PE,Steve Jobs,Steve Jobs,mobile-phone+laptop
+PE-013-A,PE,Morgan Freeman,Morgan Freeman,clapper-board+studio-microphone
+PE-013-B,PE,Katie Ledecky,Katie Ledecky,person-swimming+sports-medal
+PE-014-A,PE,Charlie Chaplin,Charlie Chaplin,film-projector+top-hat
+PE-014-B,PE,Bruno Mars,Bruno Mars,microphone+ringed-planet
+PE-015-A,PE,Judy Garland,Judy Garland,performing-arts+rainbow
+PE-015-B,PE,King Charles III,Le roi Charles III,crown+castle
+PE-016-A,PE,Bruce Lee,Bruce Lee,movie-camera+martial-arts-uniform
+PE-016-B,PE,Shohei Ohtani,Shohei Ohtani,baseball+unicorn
+PE-017-A,PE,Arnold Schwarzenegger,Arnold Schwarzenegger,clapper-board+flexed-biceps
+PE-017-B,PE,Ms. Rachel,Ms. Rachel,television+teddy-bear
+PE-018-A,PE,Elvis Presley,Elvis Presley,guitar+crown
+PE-018-B,PE,Simone Biles,Simone Biles,1st-place-medal+goat
+PE-019-A,PE,Frank Sinatra,Frank Sinatra,studio-microphone+cityscape
+PE-019-B,PE,Kate Middleton,Kate Middleton,crown+tulip
+PE-020-A,PE,Paul McCartney,Paul McCartney,guitar+musical-notes
+PE-020-B,PE,Beyoncé,Beyoncé,microphone+honeybee
+PE-021-A,PE,John Lennon,John Lennon,glasses+peace-symbol
+PE-021-B,PE,Sandra Bullock,Sandra Bullock,clapper-board+bus
+PE-022-A,PE,Bob Dylan,Bob Dylan,guitar+fountain-pen
+PE-022-B,PE,Leonardo DiCaprio,Leonardo DiCaprio,clapper-board+ship
+PE-023-A,PE,Johnny Cash,Johnny Cash,guitar+locomotive
+PE-023-B,PE,Stephen King,Stephen King,open-book+ghost
+PE-024-A,PE,Dolly Parton,Dolly Parton,guitar+butterfly
+PE-024-B,PE,Adam Sandler,Adam Sandler,clapper-board+flag-in-hole
+PE-025-A,PE,Willie Nelson,Willie Nelson,guitar+bus
+PE-025-B,PE,Eddie Murphy,Eddie Murphy,microphone+donkey
+PE-026-A,PE,Aretha Franklin,Aretha Franklin,microphone+crown
+PE-026-B,PE,Dwayne Johnson,Dwayne Johnson,movie-camera+rock
+PE-027-A,PE,Stevie Wonder,Stevie Wonder,musical-keyboard+sunglasses
+PE-027-B,PE,Adele,Adele,studio-microphone+broken-heart
+PE-028-A,PE,Prince,Prince,guitar+umbrella-with-rain-drops
+PE-028-B,PE,Jim Carrey,Jim Carrey,performing-arts+zany-face
+PE-029-A,PE,Madonna,Madonna,microphone+mirror-ball
+PE-029-B,PE,Chris Hemsworth,Chris Hemsworth,clapper-board+hammer
+PE-030-A,PE,Whitney Houston,Whitney Houston,microphone+sparkling-heart
+PE-030-B,PE,Greta Thunberg,Greta Thunberg,globe-showing-europe-africa+seedling
+PE-031-A,PE,Elton John,Elton John,musical-keyboard+glasses
+PE-031-B,PE,Sidney Crosby,Sidney Crosby,ice-hockey+maple-leaf
+PE-032-A,PE,Freddie Mercury,Freddie Mercury,microphone+trophy
+PE-032-B,PE,Ryan Gosling,Ryan Gosling,clapper-board+musical-keyboard
+PE-033-A,PE,David Bowie,David Bowie,microphone+rocket
+PE-033-B,PE,Jennifer Lawrence,Jennifer Lawrence,clapper-board+bow-and-arrow
+PE-034-A,PE,Bruce Springsteen,Bruce Springsteen,guitar+jeans
+PE-034-B,PE,Usain Bolt,Usain Bolt,running-shoe+high-voltage
+PE-035-A,PE,Louis Armstrong,Louis Armstrong,trumpet
+PE-035-B,PE,Elon Musk,Elon Musk,rocket+electric-plug
+PE-036-A,PE,Céline Dion,Céline Dion,microphone+red-heart
+PE-036-B,PE,Caitlin Clark,Caitlin Clark,basketball+fire
+PE-037-A,PE,Shania Twain,Shania Twain,guitar+womans-boot
+PE-037-B,PE,Miley Cyrus,Miley Cyrus,microphone+hibiscus
+PE-038-A,PE,Mozart,Mozart,violin+musical-score
+PE-038-B,PE,Stephen Curry,Stephen Curry,basketball+bullseye
+PE-039-A,PE,Beethoven,Beethoven,musical-keyboard+musical-notes
+PE-039-B,PE,Emma Watson,Emma Watson,clapper-board+books
+PE-040-A,PE,Lucille Ball,Lucille Ball,television+red-heart
+PE-040-B,PE,Mark Zuckerberg,Mark Zuckerberg,laptop+thumbs-up
+PE-041-A,PE,Johnny Carson,Johnny Carson,microphone+crescent-moon
+PE-041-B,PE,Taylor Swift,Taylor Swift,guitar+sparkles
+PE-042-A,PE,Betty White,Betty White,television+dog-face
+PE-042-B,PE,Tiger Woods,Tiger Woods,flag-in-hole+tiger
+PE-043-A,PE,Mister Rogers,Mister Rogers,houses+red-heart
+PE-043-B,PE,Chappell Roan,Chappell Roan,microphone+carousel-horse
+PE-044-A,PE,Bob Ross,Bob Ross,artist-palette+evergreen-tree
+PE-044-B,PE,Will Smith,Will Smith,clapper-board+alien
+PE-045-A,PE,Julia Child,Julia Child,pot-of-food+baguette-bread
+PE-045-B,PE,Travis Kelce,Travis Kelce,american-football+studio-microphone
+PE-046-A,PE,Oprah Winfrey,Oprah Winfrey,television+open-book
+PE-046-B,PE,Jeff Bezos,Jeff Bezos,package+shopping-cart
+PE-047-A,PE,Alex Trebek,Alex Trebek,television+question-mark
+PE-047-B,PE,Jerry Seinfeld,Jerry Seinfeld,microphone+bowl-with-spoon
+PE-048-A,PE,Bill Murray,Bill Murray,clapper-board+ghost
+PE-048-B,PE,George W. Bush,George W. Bush,classical-building+statue-of-liberty
+PE-049-A,PE,Steve Martin,Steve Martin,banjo+performing-arts
+PE-049-B,PE,Margot Robbie,Margot Robbie,movie-camera+high-heeled-shoe
+PE-050-A,PE,David Attenborough,David Attenborough,globe-showing-europe-africa+bird
+PE-050-B,PE,Joe Biden,Joe Biden,classical-building+statue-of-liberty
+PE-051-A,PE,Muhammad Ali,Muhammad Ali,boxing-glove+honeybee
+PE-051-B,PE,Kendrick Lamar,Kendrick Lamar,microphone+trophy
+PE-052-A,PE,Michael Jordan,Michael Jordan,basketball+wing
+PE-052-B,PE,Pedro Pascal,Pedro Pascal,clapper-board+brown-mushroom
+PE-053-A,PE,Wayne Gretzky,Wayne Gretzky,ice-hockey+glowing-star
+PE-053-B,PE,Tom Cruise,Tom Cruise,clapper-board+small-airplane
+PE-054-A,PE,Babe Ruth,Babe Ruth,baseball+trophy
+PE-054-B,PE,Martha Stewart,Martha Stewart,cupcake+tulip
+PE-055-A,PE,Jackie Robinson,Jackie Robinson,baseball+running-shoe
+PE-055-B,PE,Malala Yousafzai,Malala Yousafzai,books+pencil
+PE-056-A,PE,Pelé,Pelé,soccer-ball+crown
+PE-056-B,PE,Olivia Rodrigo,Olivia Rodrigo,microphone+purple-heart
+PE-057-A,PE,Arnold Palmer,Arnold Palmer,flag-in-hole+lemon
+PE-057-B,PE,Lionel Messi,Lionel Messi,soccer-ball+trophy
+PE-058-A,PE,Jack Nicklaus,Jack Nicklaus,flag-in-hole+bear
+PE-058-B,PE,Jennifer Aniston,Jennifer Aniston,television+hot-beverage
+PE-059-A,PE,Billie Jean King,Billie Jean King,tennis+trophy
+PE-059-B,PE,Pope Leo XIV,Le pape Léon XIV,church+candle
+PE-060-A,PE,Larry Bird,Larry Bird,basketball+bird
+PE-060-B,PE,MrBeast,MrBeast,video-camera+money-bag
+PE-061-A,PE,Magic Johnson,Magic Johnson,basketball+magic-wand
+PE-061-B,PE,Justin Bieber,Justin Bieber,microphone+maple-leaf
+PE-062-A,PE,Joe Montana,Joe Montana,american-football+glowing-star
+PE-062-B,PE,Ariana Grande,Ariana Grande,microphone+ribbon
+PE-063-A,PE,Jesse Owens,Jesse Owens,running-shoe+1st-place-medal
+PE-063-B,PE,Snoop Dogg,Snoop Dogg,microphone+dog
+PE-064-A,PE,Dorothy Hamill,Dorothy Hamill,ice-skate+1st-place-medal
+PE-064-B,PE,Tom Brady,Tom Brady,american-football+ring
+PE-065-A,PE,Abraham Lincoln,Abraham Lincoln,classical-building+top-hat
+PE-065-B,PE,Ryan Reynolds,Ryan Reynolds,clapper-board+soccer-ball
+PE-066-A,PE,George Washington,George Washington,classical-building+scroll
+PE-066-B,PE,Tony Hawk,Tony Hawk,skateboard+eagle
+PE-067-A,PE,John F. Kennedy,John F. Kennedy,classical-building+rocket
+PE-067-B,PE,Roger Federer,Roger Federer,tennis+sparkles
+PE-068-A,PE,Ronald Reagan,Ronald Reagan,classical-building+clapper-board
+PE-068-B,PE,Billie Eilish,Billie Eilish,headphone+microphone
+PE-069-A,PE,Franklin D. Roosevelt,Franklin D. Roosevelt,classical-building+radio
+PE-069-B,PE,Ed Sheeran,Ed Sheeran,guitar+plus
+PE-070-A,PE,Winston Churchill,Winston Churchill,classical-building+victory-hand
+PE-070-B,PE,Alex Morgan,Alex Morgan,soccer-ball+teacup-without-handle
+PE-071-A,PE,Queen Elizabeth II,La reine Élisabeth II,crown
+PE-071-B,PE,Patrick Mahomes,Patrick Mahomes,american-football+magic-wand
+PE-072-A,PE,Princess Diana,La princesse Diana,crown+rose
+PE-072-B,PE,Bill Nye,Bill Nye,test-tube+microscope
+PE-073-A,PE,Nelson Mandela,Nelson Mandela,dove+balance-scale
+PE-073-B,PE,Gordon Ramsay,Gordon Ramsay,kitchen-knife+fire
+PE-074-A,PE,Martin Luther King Jr.,Martin Luther King,dove+thought-balloon
+PE-074-B,PE,Bad Bunny,Bad Bunny,microphone+rabbit
+PE-075-A,PE,Mahatma Gandhi,Mahatma Gandhi,dove+peace-symbol
+PE-075-B,PE,Robert Downey Jr.,Robert Downey Jr.,clapper-board+mechanical-arm
+PE-076-A,PE,Mother Teresa,Mère Teresa,dove+red-heart
+PE-076-B,PE,Kim Kardashian,Kim Kardashian,camera-with-flash+high-heeled-shoe
+PE-077-A,PE,Rosa Parks,Rosa Parks,bus+balance-scale
+PE-077-B,PE,Michelle Yeoh,Michelle Yeoh,movie-camera+bagel
+PE-078-A,PE,Cleopatra,Cléopâtre,crown+snake
+PE-078-B,PE,Jimmy Fallon,Jimmy Fallon,television+musical-notes
+PE-079-A,PE,Joan of Arc,Jeanne d’Arc,shield+fleur-de-lis
+PE-079-B,PE,Stephen Colbert,Stephen Colbert,television+microphone
+PE-080-A,PE,Pope John Paul II,Le pape Jean-Paul II,church+dove
+PE-080-B,PE,Serena Williams,Serena Williams,tennis+crown
+PE-081-A,PE,Albert Einstein,Albert Einstein,atom-symbol+light-bulb
+PE-081-B,PE,Millie Bobby Brown,Millie Bobby Brown,clapper-board+waffle
+PE-082-A,PE,Marie Curie,Marie Curie,test-tube+radioactive
+PE-082-B,PE,Michael Bublé,Michael Bublé,studio-microphone+snowflake
+PE-083-A,PE,Isaac Newton,Isaac Newton,red-apple+telescope
+PE-083-B,PE,Jenna Ortega,Jenna Ortega,clapper-board+black-heart
+PE-084-A,PE,Alexander Graham Bell,Alexander Graham Bell,telephone
+PE-084-B,PE,Shakira,Shakira,microphone+soccer-ball
+PE-085-A,PE,Neil Armstrong,Neil Armstrong,rocket+full-moon
+PE-085-B,PE,Brad Pitt,Brad Pitt,movie-camera+trophy
+PE-086-A,PE,Amelia Earhart,Amelia Earhart,small-airplane+cloud
+PE-086-B,PE,Tom Holland,Tom Holland,clapper-board+spider-web
+PE-087-A,PE,Jacques Cousteau,Jacques Cousteau,diving-mask+dolphin
+PE-087-B,PE,Barack Obama,Barack Obama,classical-building+statue-of-liberty
+PE-088-A,PE,Jane Goodall,Jane Goodall,monkey+deciduous-tree
+PE-088-B,PE,Timothée Chalamet,Timothée Chalamet,movie-camera+desert
+PE-089-A,PE,William Shakespeare,William Shakespeare,feather+scroll
+PE-089-B,PE,Kevin Hart,Kevin Hart,microphone+face-with-tears-of-joy
+PE-090-A,PE,Jane Austen,Jane Austen,open-book+love-letter
+PE-090-B,PE,Bill Gates,Bill Gates,desktop-computer+window
+PE-091-A,PE,Mark Twain,Mark Twain,open-book+ship
+PE-091-B,PE,Luke Combs,Luke Combs,guitar+beer-mug
+PE-092-A,PE,Agatha Christie,Agatha Christie,open-book+magnifying-glass-tilted-left
+PE-092-B,PE,Guy Fieri,Guy Fieri,hamburger+fire
+PE-093-A,PE,Dr. Seuss,Dr Seuss,books+top-hat
+PE-093-B,PE,Alex Ovechkin,Alex Ovechkin,ice-hockey+goal-net
+PE-094-A,PE,Maya Angelou,Maya Angelou,open-book+bird
+PE-094-B,PE,Cristiano Ronaldo,Cristiano Ronaldo,soccer-ball+flexed-biceps
+PE-095-A,PE,Ernest Hemingway,Ernest Hemingway,open-book+fish
+PE-095-B,PE,Lady Gaga,Lady Gaga,musical-keyboard+sparkles
+PE-096-A,PE,Leonardo da Vinci,Léonard de Vinci,artist-palette+gear
+PE-096-B,PE,Marie Kondo,Marie Kondo,card-file-box+sparkles
+PE-097-A,PE,Vincent van Gogh,Vincent van Gogh,sunflower+artist-palette
+PE-097-B,PE,Dua Lipa,Dua Lipa,mirror-ball+microphone
+PE-098-A,PE,Pablo Picasso,Pablo Picasso,artist-palette+framed-picture
+PE-098-B,PE,Donald Trump,Donald Trump,classical-building+statue-of-liberty
+PE-099-A,PE,Frida Kahlo,Frida Kahlo,artist-palette+hibiscus
+PE-099-B,PE,Zendaya,Zendaya,clapper-board+sparkles
+PE-100-A,PE,Walt Disney,Walt Disney,castle+sparkles
+PE-100-B,PE,Neil deGrasse Tyson,Neil deGrasse Tyson,telescope+milky-way

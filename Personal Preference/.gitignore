@@ -1,0 +1,6 @@
+# Build output: about 150 MB per card size, rebuilt in a minute with build_cards.py
+/output/
+# Zipped print sets made from output/ (share them as release assets instead)
+*.zip
+__pycache__/
+*.pyc

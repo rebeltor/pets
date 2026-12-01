@@ -1,0 +1,138 @@
+# Personal Preference: a modern card set
+
+A home-made set of 400 new cards for [Personal Preference](https://en.wikipedia.org/wiki/Personal_Preference),
+the 1987 board game by Donal Carlston in which one player secretly ranks four
+cards from favourite to least favourite and everyone else guesses the order.
+This set keeps the four categories, the corner symbols and the card size of
+the 1987 game and replaces the subjects with present-day ones. It is meant to
+be played with a copy of the game you already own.
+
+Every face is labelled in French at the top and in English at the bottom.
+
+## The cards
+
+| Category | Code | Corner symbol | Cards |
+|---|---|---|---|
+| Food & Drink | FD | circle | 100 |
+| Potpourri | PO | triangle | 100 |
+| Activities | AC | diamond | 100 |
+| People | PE | half circle | 100 |
+
+Each card has a different subject on each side, so 400 cards give 800 faces.
+A face is named by category, card number and side: `FD-001-A` is the front
+of Food & Drink card 1 and `FD-001-B` is its back. A face shows one to three
+illustrations in a coloured panel, or, on the People cards, a photograph of
+the person.
+
+The illustrations are Google's Noto Emoji set plus 63 drawings made for this
+set. The 200 People faces are portraits from Wikimedia Commons, cropped to
+the card frame and credited one by one (see Photographs below).
+
+## What is in this folder
+
+| File or folder | What it is |
+|---|---|
+| `cards.csv` | The card list: one row per face, with its English and French labels and its artwork |
+| `build_cards.py` | Turns the list into print-ready images |
+| `art/` | 670 illustrations used on the cards |
+| `photos/` | The 200 People photographs, credited in `photos/PHOTO-CREDITS.md`. Add your own picture here to replace any illustration |
+| `fonts/`, `licenses/`, `CREDITS.md` | The typeface, and the licences for the typeface, the artwork and the photographs |
+| `photo-tools/` | The scripts that found, chose and cropped the People photographs, with the data they produced |
+| `output/` | Where builds land. Not kept in the repository: about 150 MB per card size, and rebuilt in a minute |
+
+## Build
+
+Needs Python 3.9 or newer and the Pillow library.
+
+```
+pip install pillow
+python build_cards.py
+```
+
+The cards are written to `output/exact_60x87mm/`, in one folder per category,
+each with a `fronts` and a `backs` folder, together with `PRINT-SPECS.txt`
+and a `proof_sheets.pdf` that shows every card. A full build takes a minute
+or two.
+
+## Card size
+
+The default is the size of the 1987 cards, 60 x 87 mm, with 3 mm of bleed.
+Print services sell fixed sizes, so the kit can re-fit the layout:
+
+| Command | Finished card | Image size |
+|---|---|---|
+| `python build_cards.py` | 60 x 87 mm (the originals) | 780 x 1098 px |
+| `python build_cards.py --preset us-game` | 55.9 x 87.1 mm | 735 x 1104 px |
+| `python build_cards.py --preset bridge` | 57.15 x 88.9 mm | 750 x 1125 px |
+| `python build_cards.py --preset poker` | 63.5 x 88.9 mm | 825 x 1125 px |
+| `python build_cards.py --size 58x89 --bleed 3` | any size, in mm | |
+
+Check the printer's own template for the size you order. If it asks for
+different pixel dimensions, set `--size` and `--bleed` to match it.
+
+Other options: `--only FD-001,PE-014` builds just those cards (add `--out` to
+keep a partial build apart from a full one, since the proof sheets are
+rewritten each time), `--pdf` also writes one print PDF per category (pages
+alternate front, back), `--paper "#F3F1E7"` tints the card background, and
+`--dpi 600` doubles the resolution.
+
+## Changing a card
+
+Each face is one row of `cards.csv`. The `id` is category, card number and
+side, as above.
+
+- **Wording.** Edit the `english` and `french` columns. Labels re-fit
+  themselves, on up to three lines.
+- **Artwork.** The `art` column names one to three files from `art/`, joined
+  with `+`, for example `pizza` or `avocado+bread`. The first one is drawn
+  largest. Prefix with `row:`, `eq:` or `stack:` to change the arrangement, and
+  add `@mint` (or sky, butter, peach, pink, lavender, aqua, lime, periwinkle,
+  sand) to choose the panel colour.
+- **Your own picture.** Save an image in `photos/` named after the face, for
+  example `photos/PE-014-A.jpg`. It fills the frame in place of the
+  illustration. Use a portrait image at least 400 x 560 px.
+- **A new card.** Add two rows, an `-A` and a `-B`, with the next free number.
+
+Open `cards.csv` in a spreadsheet if you like, and save it as CSV UTF-8 so
+the French accents survive.
+
+## Printing
+
+- Every image already includes the bleed. Upload the files as they are. All
+  type and symbols sit at least 3 mm inside the trim line.
+- The `fronts` and `backs` folders line up one to one when sorted by name,
+  and both sides read the same way up.
+- Order double-sided printing with a different image on every back.
+- Each category is 100 cards, so it can be ordered as its own deck.
+- The print-ready sets are not kept in the repository. Build the size you
+  need, and if you want to share one, zip its `output/<size>/` folder and
+  attach it to a GitHub release.
+
+## Photographs
+
+The People photographs were fetched from Wikipedia and Wikimedia Commons by
+the scripts in `photo-tools/`: look up each person's article, take its lead
+image or a larger uncropped original from Commons, detect the face and crop
+to the card panel at 900 x 1266 px. Every photo is credited with its author,
+licence and source link in `photos/PHOTO-CREDITS.md`; `photos/SOURCES.csv`
+has the same data as a table. `photo-tools/README.md` describes the scripts.
+
+The photos are a mix of public domain, CC0, Creative Commons Attribution
+(CC BY), Attribution-ShareAlike (CC BY-SA) and UK Open Government Licence
+images. All of them allow printing for private use. If you pass the files on
+or publish the cards, keep the credits with them; the CC BY-SA ones also
+require that any altered version be shared under the same licence. Pictures of
+living people carry personality rights as well, which are separate from the
+photo's copyright and matter only if the cards are sold or used in
+advertising.
+
+## Licences
+
+- Illustrations: Noto Emoji, Apache License 2.0; the 63 drawings whose names
+  start with `x-` are free to use.
+- Typeface: Fredoka, SIL Open Font License 1.1.
+- Photographs: per file, see above.
+- The licence texts and full credits are in `CREDITS.md` and `licenses/`.
+
+The game, its name and the card layout belong to the game's publisher. This
+set is a home-made add-on for a copy you own.
