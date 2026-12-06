@@ -155,7 +155,7 @@ def run(a):
             return 1
         say(f"Checked: all {len(images)} images are online and match the build.")
     else:
-        say(f"First image: {urls[next(iter(cards)) + '-A']}")
+        say(f"First image: {min(urls.values())}")
         say("Open that address in a browser to see that it shows the card, or run this again with --check.")
     say("At notmpc.com: Build your deck, choose Borderless, then Import XML with one file per deck.")
     return 0
