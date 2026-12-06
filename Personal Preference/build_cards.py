@@ -10,6 +10,8 @@ proof sheets and, on request, print PDFs.
     python build_cards.py --preset us-game       # 55.9 x 87.1 mm stock size
     python build_cards.py --preset poker         # 63.5 x 88.9 mm stock size
     python build_cards.py --size 58x89 --bleed 3 # any other size, in mm
+    python build_cards.py --preset tgc-us-game   # The Game Crafter's US Game Deck template
+    python build_cards.py --preset notmpc-poker  # NotMPC's poker card template
     python build_cards.py --only FD-001,PE-014   # just these cards
     python build_cards.py --pdf                  # also write one print PDF per category
     python build_cards.py --paper "#F3F1E7"      # tint the card stock colour
@@ -39,6 +41,7 @@ import csv
 import hashlib
 import math
 import os
+import struct
 import sys
 from functools import lru_cache
 
@@ -79,6 +82,28 @@ PRESETS = {
     "poker": (63.5, 88.9, 3.175),       # poker stock size, 2.5 x 3.5 in
     "bridge": (57.15, 88.9, 3.175),     # bridge stock size, 2.25 x 3.5 in
 }
+
+# The Game Crafter's decks. Its templates are a fixed canvas with the finished card centred
+# on it, so the bleed is whatever is left over and is not the same across as down. Sizes are
+# the ones its product list gives (https://www.thegamecrafter.com/api/tgc/products).
+TGC_DECKS = {
+    #  preset: (card width mm, card height mm, template px, deck name in its API, its own name)
+    "tgc-us-game": (56.0, 87.0, (750, 1125), "USGameDeck", "US Game Deck"),
+    "tgc-bridge": (57.15, 88.9, (750, 1125), "BridgeDeck", "Bridge Deck"),
+    "tgc-euro-poker": (63.0, 88.0, (825, 1125), "EuroPokerDeck", "Euro Poker Deck"),
+    "tgc-poker": (63.5, 88.9, (825, 1125), "PokerDeck", "Poker Deck"),
+}
+TGC_SAFE = 3.175                   # its safe zone starts 1/8 in inside the cut line
+
+# NotMPC (notmpc.com) prints one size, the poker card, and its card maker lays every image over
+# this template: 2.74 x 3.74 in, cut to 2.5 x 3.5 in.
+NOTMPC_DECKS = {
+    #  preset: (card width mm, card height mm, template px)
+    "notmpc-poker": (63.5, 88.9, (822, 1122)),
+}
+NOTMPC_SAFE = 2.54                 # its safe area starts 0.1 in inside the cut line
+
+TEMPLATE_DPI = 300                 # the resolution both printers' templates are drawn at
 
 FONT_PATH = os.path.join(HERE, "fonts", "Fredoka-Card.ttf")
 ART_DIR = os.path.join(HERE, "art")
@@ -360,9 +385,14 @@ class Sheet:
     """Drawing surface for one face. Positions scale with the card's width and height;
     sizes (type, symbols, line weights) scale by the smaller of the two."""
 
-    def __init__(self, card_w, card_h, bleed, dpi, paper, ss=2):
+    def __init__(self, card_w, card_h, bleed, dpi, paper, ss=2, canvas=None, min_edge=0.0):
         self.ppm = dpi / 25.4 * ss
-        self.out_px = (round((card_w + 2 * bleed) * dpi / 25.4), round((card_h + 2 * bleed) * dpi / 25.4))
+        self.card_w = card_w
+        self.min_edge = min_edge        # nothing is drawn nearer than this to the cut edge, in mm
+        if canvas:                      # a printer's fixed template size; the bleed is what is left over
+            self.out_px = tuple(canvas)
+        else:
+            self.out_px = (round((card_w + 2 * bleed) * dpi / 25.4), round((card_h + 2 * bleed) * dpi / 25.4))
         self.size = (self.out_px[0] * ss, self.out_px[1] * ss)
         self.kx, self.ky = card_w / BASE_W, card_h / BASE_H
         self.k = min(self.kx, self.ky)
@@ -382,10 +412,17 @@ class Sheet:
         return v * self.k * self.ppm
 
 
+def symbol_inset(card_w, min_edge=0.0):
+    """How far the corner symbols sit in from the cut edge, in mm on the finished card. It
+    scales with the card's width unless a printer's safe zone asks for more."""
+    return max(SYM_EDGE * card_w / BASE_W, min_edge)
+
+
 def draw_symbol(sh, kind, left, top):
     """One corner symbol. Shapes on the right-hand side are mirrored, as on the originals."""
     cy = sh.y(SYM_Y if top else BASE_H - SYM_Y)
-    edge = sh.x(SYM_EDGE if left else BASE_W - SYM_EDGE)
+    inset = symbol_inset(sh.card_w, sh.min_edge)
+    edge = (sh.ox + (inset if left else sh.card_w - inset)) * sh.ppm
     sign = 1 if left else -1
 
     def inward(mm):                     # a point `mm` in from the symbol's outermost point
@@ -424,10 +461,13 @@ def draw_label(sh, text, kind, top):
         sh.d.text((sh.x(BASE_W / 2), first + i * lead), line, font=font, fill=INK, anchor="ms")
 
 
-def render_face(face, card_w=BASE_W, card_h=BASE_H, bleed=3.0, dpi=300, paper=(255, 255, 255)):
-    """face: dict with id, category, english, french, art. Returns the finished RGB image."""
+def render_face(face, card_w=BASE_W, card_h=BASE_H, bleed=3.0, dpi=300, paper=(255, 255, 255), canvas=None,
+                min_edge=0.0):
+    """face: dict with id, category, english, french, art. Returns the finished RGB image.
+    canvas: output size in px when the printer's template fixes it; `bleed` is then not used.
+    min_edge: keep the corner symbols at least this far from the cut edge, in mm."""
     symbol = CATEGORIES[face["category"]][1]
-    sh = Sheet(card_w, card_h, bleed, dpi, paper)
+    sh = Sheet(card_w, card_h, bleed, dpi, paper, canvas=canvas, min_edge=min_edge)
 
     for left in (True, False):
         for top in (True, False):
@@ -469,6 +509,23 @@ def read_cards(path):
     return faces
 
 
+def printer_template(preset):
+    """For a preset that is a printer's own template: (card width mm, card height mm, template px,
+    its name, safe zone in mm inside the trim line, how to send the build). None for the others."""
+    if preset in TGC_DECKS:
+        card_w, card_h, px, _identity, deck_name = TGC_DECKS[preset]
+        return card_w, card_h, px, f"The Game Crafter {deck_name}", TGC_SAFE, "upload with tgc_upload.py"
+    if preset in NOTMPC_DECKS:
+        card_w, card_h, px = NOTMPC_DECKS[preset]
+        return card_w, card_h, px, "NotMPC poker card", NOTMPC_SAFE, "import with the files notmpc_xml.py writes"
+    return None
+
+
+def output_root(out, tag, card_w, card_h):
+    """The folder one card size is built into, e.g. output/exact_60x87mm."""
+    return os.path.join(out, f"{tag}_{card_w:g}x{card_h:g}mm")
+
+
 def face_path(root, face_id):
     """.../<category folder>/fronts/FD-001-A.png or .../backs/FD-001-B.png"""
     folder = CATEGORIES[face_id[:2]][2]
@@ -479,15 +536,19 @@ def face_path(root, face_id):
 def srgb_profile():
     try:
         from PIL import ImageCms
-        return ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes()
+        profile = bytearray(ImageCms.ImageCmsProfile(ImageCms.createProfile("sRGB")).tobytes())
     except Exception:
         return None
+    # The profile records when it was made. Pin that, so the same cards always build to the
+    # same files byte for byte and tgc_upload.py can tell which images have really changed.
+    profile[24:36] = struct.pack(">6H", 2000, 1, 1, 0, 0, 0)
+    return bytes(profile)
 
 
 def _job(args):
     face, o = args
     out = face_path(o["root"], face["id"])
-    im = render_face(face, o["w"], o["h"], o["bleed"], o["dpi"], o["paper"])
+    im = render_face(face, o["w"], o["h"], o["bleed"], o["dpi"], o["paper"], o["canvas"], o["min_edge"])
     kw = {"dpi": (o["dpi"], o["dpi"]), "optimize": True}
     if o["icc"]:
         kw["icc_profile"] = o["icc"]
@@ -496,7 +557,9 @@ def _job(args):
 
 
 def write_pdf(pages, path, card_w, card_h, bleed):
-    """pages: image paths in print order (front, back, front, back ...)."""
+    """pages: image paths in print order (front, back, front, back ...).
+    bleed: (at the sides, top and bottom) in mm."""
+    bleed_x, bleed_y = bleed
     try:
         from reportlab.lib.units import mm
         from reportlab.pdfgen import canvas
@@ -504,13 +567,13 @@ def write_pdf(pages, path, card_w, card_h, bleed):
         ims = [Image.open(p).convert("RGB") for p in pages]
         ims[0].save(path, save_all=True, append_images=ims[1:], resolution=300.0, quality=95)
         return
-    pw, ph = (card_w + 2 * bleed) * mm, (card_h + 2 * bleed) * mm
+    pw, ph = (card_w + 2 * bleed_x) * mm, (card_h + 2 * bleed_y) * mm
     c = canvas.Canvas(path, pagesize=(pw, ph), pageCompression=1)
     c.setTitle(os.path.splitext(os.path.basename(path))[0])
     for p in pages:
         c.setPageSize((pw, ph))
         try:
-            c.setTrimBox((bleed * mm, bleed * mm, pw - bleed * mm, ph - bleed * mm))
+            c.setTrimBox((bleed_x * mm, bleed_y * mm, pw - bleed_x * mm, ph - bleed_y * mm))
             c.setBleedBox((0, 0, pw, ph))
         except Exception:
             pass
@@ -550,16 +613,31 @@ def write_proofs(faces, root, path, pairs_per_row=4, rows=4):
     return sheets
 
 
-def write_specs(root, card_w, card_h, bleed, dpi, px, counts):
-    """A plain-text spec sheet to hand to the printer along with the files."""
+def write_specs(root, card_w, card_h, bleed, dpi, px, counts, template=None, min_edge=0.0):
+    """A plain-text spec sheet to hand to the printer along with the files.
+    bleed: (at the sides, top and bottom) in mm. template: (the printer's name for the size, its
+    safe zone in mm, how to send the build) when the build is on a printer's own template."""
+    bleed_x, bleed_y = bleed
+    if abs(bleed_x - bleed_y) < 0.005:
+        bleed_text = f"{bleed_x:g} mm on every side"
+    else:
+        bleed_text = f"{bleed_x:.2f} mm at the sides, {bleed_y:.2f} mm top and bottom"
+    safe = "3 mm"
+    if template:
+        safe = f"{math.floor(symbol_inset(card_w, min_edge) * 10) / 10:g} mm"
     lines = [
         "Personal Preference - modern card set: print specification",
         "",
         f"Finished card (trim) size : {card_w:g} x {card_h:g} mm  ({card_w / 25.4:.2f} x {card_h / 25.4:.2f} in), portrait, rounded corners",
-        f"Bleed                     : {bleed:g} mm on every side",
-        f"Each image                : {px[0]} x {px[1]} px at {dpi} dpi = {card_w + 2 * bleed:g} x {card_h + 2 * bleed:g} mm, sRGB PNG",
-        "Safe area                 : all type and symbols sit at least 3 mm inside the trim line",
+        f"Bleed                     : {bleed_text}",
+        f"Each image                : {px[0]} x {px[1]} px at {dpi} dpi = {px[0] / dpi * 25.4:g} x {px[1] / dpi * 25.4:g} mm, sRGB PNG",
+        f"Safe area                 : all type and symbols sit at least {safe} inside the trim line",
         "Printing                  : double-sided, full colour both sides",
+    ]
+    if template:
+        name, zone, how = template
+        lines.append(f"Template                  : {name} (safe zone {zone:g} mm inside the trim line); {how}")
+    lines += [
         "",
         "Cards",
     ]
@@ -590,11 +668,13 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Build the Personal Preference modern card set.")
     ap.add_argument("--cards", default=os.path.join(HERE, "cards.csv"))
     ap.add_argument("--out", default=os.path.join(HERE, "output"))
-    ap.add_argument("--preset", choices=sorted(PRESETS), default="exact",
-                    help="card size: exact = 60 x 87 mm (default), us-game, poker, bridge")
+    ap.add_argument("--preset", choices=sorted(PRESETS) + sorted(TGC_DECKS) + sorted(NOTMPC_DECKS), default="exact",
+                    help="card size: exact = 60 x 87 mm (default), us-game, poker, bridge; "
+                         "tgc-us-game, tgc-bridge, tgc-euro-poker, tgc-poker match The Game Crafter's templates; "
+                         "notmpc-poker matches NotMPC's")
     ap.add_argument("--size", help="finished card size in mm as WIDTHxHEIGHT; overrides --preset")
     ap.add_argument("--bleed", type=float, help="bleed on every side in mm; overrides the preset")
-    ap.add_argument("--dpi", type=int, default=300)
+    ap.add_argument("--dpi", type=int, default=None, help="resolution (default 300)")
     ap.add_argument("--paper", type=parse_colour, default=(255, 255, 255),
                     help="card background as a hex colour, e.g. #F3F1E7 (default white)")
     ap.add_argument("--only", default="", help="comma-separated card ids, e.g. FD-001,PE-014")
@@ -603,15 +683,29 @@ def main(argv=None):
     ap.add_argument("--jobs", type=int, default=0, help="worker processes (default: all cores)")
     a = ap.parse_args(argv)
 
-    card_w, card_h, bleed = PRESETS[a.preset]
+    canvas = template = None
+    min_edge = 0.0
     tag = a.preset
-    if a.size:
-        card_w, card_h = (float(v) for v in a.size.lower().split("x"))
-        tag = "custom"
-    if a.bleed is not None:
-        bleed = a.bleed
-    tag = f"{tag}_{card_w:g}x{card_h:g}mm"
-    root = os.path.join(a.out, tag)
+    fixed = printer_template(a.preset)
+    if fixed:
+        if a.size or a.bleed is not None or a.dpi not in (None, TEMPLATE_DPI):
+            ap.error("the tgc-* and notmpc-* presets are the printers' templates as they stand; "
+                     "leave out --size, --bleed and --dpi")
+        card_w, card_h, canvas = fixed[:3]
+        a.dpi = TEMPLATE_DPI
+        bleed = ((canvas[0] / a.dpi * 25.4 - card_w) / 2, (canvas[1] / a.dpi * 25.4 - card_h) / 2)
+        template = fixed[3:]
+        min_edge = SYM_EDGE             # clear of the safe-zone line the templates draw, on the narrow decks too
+    else:
+        a.dpi = a.dpi or 300
+        card_w, card_h, bleed = PRESETS[a.preset]
+        if a.size:
+            card_w, card_h = (float(v) for v in a.size.lower().split("x"))
+            tag = "custom"
+        if a.bleed is not None:
+            bleed = a.bleed
+        bleed = (bleed, bleed)
+    root = output_root(a.out, tag, card_w, card_h)
 
     faces = read_cards(a.cards)
     if a.only:
@@ -622,7 +716,8 @@ def main(argv=None):
     for f in faces:
         os.makedirs(os.path.dirname(face_path(root, f["id"])), exist_ok=True)
 
-    opts = {"root": root, "w": card_w, "h": card_h, "bleed": bleed, "dpi": a.dpi, "paper": a.paper, "icc": srgb_profile()}
+    opts = {"root": root, "w": card_w, "h": card_h, "bleed": bleed[0], "dpi": a.dpi, "paper": a.paper,
+            "canvas": canvas, "min_edge": min_edge, "icc": srgb_profile()}
     jobs = [(f, opts) for f in faces]
     done = 0
     if a.jobs == 1 or len(jobs) < 8:
@@ -636,14 +731,17 @@ def main(argv=None):
                 done += 1
                 if done % 200 == 0:
                     print(f"  {done}/{len(jobs)} faces", flush=True)
-    px = (round((card_w + 2 * bleed) * a.dpi / 25.4), round((card_h + 2 * bleed) * a.dpi / 25.4))
-    print(f"{done} faces: {card_w:g} x {card_h:g} mm + {bleed:g} mm bleed at {a.dpi} dpi = {px[0]} x {px[1]} px")
+    px = canvas or (round((card_w + 2 * bleed[0]) * a.dpi / 25.4), round((card_h + 2 * bleed[1]) * a.dpi / 25.4))
+    if template:
+        print(f"{done} faces: {card_w:g} x {card_h:g} mm, {template[0]} template = {px[0]} x {px[1]} px")
+    else:
+        print(f"{done} faces: {card_w:g} x {card_h:g} mm + {bleed[0]:g} mm bleed at {a.dpi} dpi = {px[0]} x {px[1]} px")
     print(f"Written to {root}")
     counts = {}
     for f in faces:
         if f["id"].endswith("-A"):
             counts[f["category"]] = counts.get(f["category"], 0) + 1
-    write_specs(root, card_w, card_h, bleed, a.dpi, px, counts)
+    write_specs(root, card_w, card_h, bleed, a.dpi, px, counts, template, min_edge)
 
     if a.pdf:
         for code, (name, _sym, folder) in CATEGORIES.items():

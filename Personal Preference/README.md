@@ -34,6 +34,8 @@ the card frame and credited one by one (see Photographs below).
 |---|---|
 | `cards.csv` | The card list: one row per face, with its English and French labels and its artwork |
 | `build_cards.py` | Turns the list into print-ready images |
+| `tgc_upload.py` | Uploads a build to The Game Crafter and sets up the decks there (see below) |
+| `notmpc_xml.py` | Writes the order files that NotMPC's "Import XML" button reads (see below) |
 | `art/` | 670 illustrations used on the cards |
 | `photos/` | The 200 People photographs, credited in `photos/PHOTO-CREDITS.md`. Add your own picture here to replace any illustration |
 | `fonts/`, `licenses/`, `CREDITS.md` | The typeface, and the licences for the typeface, the artwork and the photographs |
@@ -66,6 +68,9 @@ Print services sell fixed sizes, so the kit can re-fit the layout:
 | `python build_cards.py --preset bridge` | 57.15 x 88.9 mm | 750 x 1125 px |
 | `python build_cards.py --preset poker` | 63.5 x 88.9 mm | 825 x 1125 px |
 | `python build_cards.py --size 58x89 --bleed 3` | any size, in mm | |
+
+Two printers have presets drawn on their own templates: see Printing at The
+Game Crafter and Printing at NotMPC below.
 
 Check the printer's own template for the size you order. If it asks for
 different pixel dimensions, set `--size` and `--bleed` to match it.
@@ -107,6 +112,114 @@ the French accents survive.
 - The print-ready sets are not kept in the repository. Build the size you
   need, and if you want to share one, zip its `output/<size>/` folder and
   attach it to a GitHub release.
+
+## Printing at The Game Crafter
+
+[The Game Crafter](https://www.thegamecrafter.com) prints single copies of card
+decks. Its decks come in fixed sizes and none is 60 x 87 mm, so choose the
+nearest:
+
+| Command | Its deck | Finished card | Next to the 1987 card |
+|---|---|---|---|
+| `python build_cards.py --preset tgc-us-game` | US Game Deck | 56 x 87 mm | 4 mm narrower, same height |
+| `python build_cards.py --preset tgc-bridge` | Bridge Deck | 57.15 x 88.9 mm | 2.9 mm narrower, 1.9 mm taller |
+| `python build_cards.py --preset tgc-euro-poker` | Euro Poker Deck | 63 x 88 mm | 3 mm wider, 1 mm taller |
+| `python build_cards.py --preset tgc-poker` | Poker Deck | 63.5 x 88.9 mm | 3.5 mm wider, 1.9 mm taller |
+
+These builds are drawn on The Game Crafter's own templates (750 x 1125 px, or
+825 x 1125 px for the two poker sizes) with all type and symbols inside its
+safe zone. The US Game Deck is the only one that is no bigger than the 1987
+card in either direction, so it fits wherever the original cards fit.
+
+The set is 800 images on 400 cards, each card with its own back.
+`tgc_upload.py` sends them through The Game Crafter's API and sets them up in
+your account as one game with a deck per category.
+
+1. **Get an API key.** Log in at thegamecrafter.com, open your account
+   preferences, answer "Yes" to being a developer and save. Request a key on
+   the API Keys tab that appears. It is free.
+2. **Give the script your sign-in.** Either set the environment variables
+   `TGC_API_KEY_ID`, `TGC_USERNAME` and `TGC_PASSWORD`, or put those three as
+   `NAME=value` lines in a file named `tgc.env` in this folder (git ignores
+   it), or do neither and type them when the script asks.
+3. **Build, check, upload.**
+
+```
+python build_cards.py --preset tgc-us-game
+python tgc_upload.py --dry-run
+python tgc_upload.py --only FD-001
+python tgc_upload.py
+```
+
+The dry run signs in, compares the build with your account and reports what
+an upload would do, without changing anything. `--only FD-001` uploads a
+single card, so you can look at it on the site before sending the rest. The
+full upload is about 1,200 requests, paced to stay under the API's limit of
+240 a minute; allow ten to twenty minutes.
+
+- **It can be stopped and run again.** It carries on where it left off, and a
+  second run of a finished upload changes nothing. After you edit a card and
+  rebuild, the same command sends only the images that changed and points
+  their cards at them. It never deletes anything from your account.
+- **Other sizes.** Add `--preset tgc-bridge` (or another from the table) to
+  both commands. Keep each size in its own game with `--game "Another name"`.
+- **Designer.** The Game Crafter files every game under a "designer", a
+  publishing name on your account. If you have none, or several, the script
+  says so and `--designer "Name"` settles it.
+- **Proofing.** The Game Crafter asks you to mark every image as proofed
+  before a game is ordered. Check the cards in `proof_sheets.pdf` and a few
+  on the site, then run `python tgc_upload.py --mark-proofed` to tick all 800
+  at once instead of one by one.
+- **Ordering.** The script orders nothing and does not publish the game. Open
+  the game on the site (the script prints its address) and add it to your
+  cart. Leave it unpublished: the photographs and the game's name are fine
+  for a copy you print for yourself, not for one sold in the shop (see
+  Photographs and Licences below).
+
+## Printing at NotMPC
+
+[NotMPC](https://notmpc.com) prints in the United States, in one card size:
+poker, 63.5 x 88.9 mm. That is 3.5 mm wider and 1.9 mm taller than the 1987
+card, so check that the cards still fit where you keep them.
+
+```
+python build_cards.py --preset notmpc-poker
+```
+
+builds the set on NotMPC's template (822 x 1122 px), with all type and
+symbols inside its safe-area line. Its card maker, "Build your deck", takes
+the images in two ways.
+
+**By hand.** Set the deck to 100 cards and borderless. Upload the 100 files
+of a category's `fronts` folder, press "Fill empty cards from tray", then do
+the same on the back with the `backs` folder. Images are placed in the order
+they were uploaded, so check in "Review deck" that card 1 shows the first
+file on both sides.
+
+**With "Import XML".** One file fills a deck, every card with its own front
+and back in the right place. The XML holds no pictures, only the web address
+of each one, and NotMPC downloads them. So the build has to be on the web
+first.
+
+1. **Publish the build folder**, `output/notmpc-poker_63.5x88.9mm`, anywhere
+   that serves its files to everyone without a sign-in. If this repository is
+   public on GitHub, a branch that holds the four category folders will do;
+   its address is `https://raw.githubusercontent.com/<you>/<repository>/<branch>/`.
+2. **Write the order files**, giving that address:
+
+   ```
+   python notmpc_xml.py --base-url https://raw.githubusercontent.com/<you>/<repository>/<branch>/ --check
+   ```
+
+   This writes four files into the build folder, one deck of 100 cards per
+   category. `--check` downloads every image from its address and compares it
+   with the build, so a missing upload shows now and not at NotMPC.
+3. **Import.** At NotMPC, sign in, open "Build your deck", choose borderless,
+   press "Import XML" and pick one file. Look through "Review deck", then add
+   the deck to the cart. Repeat for the other three.
+
+Try it first with two cards: `--only PE-001,PE-002` writes a small order
+file. Leave the published folder online until the cards have been printed.
 
 ## Photographs
 
