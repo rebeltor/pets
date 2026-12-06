@@ -194,7 +194,7 @@ class Api:
         if not object_id:
             return None
         try:
-            return self.call("GET", f"/{kind}/{object_id}")
+            return self.call("GET", f"/{kind}/{urllib.parse.quote(str(object_id), safe='')}")
         except ApiError as err:
             if err.code in GONE:
                 return None
@@ -225,8 +225,23 @@ def read_env_file(path):
             line = line.strip()
             if line and not line.startswith("#") and "=" in line:
                 key, value = line.split("=", 1)
-                values[key.strip()] = value.strip().strip('"').strip("'")
+                value = value.strip()
+                if len(value) >= 2 and value[0] == value[-1] and value[0] in "\"'":
+                    value = value[1:-1]
+                values[key.strip()] = value
     return values
+
+
+def ask_password(label):
+    """A password from a hidden prompt. Some Windows console windows cannot paste into one:
+    Ctrl+V then arrives as a control character, not the clipboard. Say so rather than send it."""
+    for _ in range(3):
+        value = getpass.getpass(f"  {label}: ")
+        if not any(ord(ch) < 32 or ord(ch) == 127 for ch in value):
+            return value
+        say("    That did not arrive as typed text. This window cannot paste into a hidden prompt with Ctrl+V:\n"
+            "    paste with a right-click instead, type it, or put the sign-in in " + ENV_FILE + ".")
+    return ""
 
 
 def credentials():
@@ -241,7 +256,7 @@ def credentials():
         say("Sign in to The Game Crafter (nothing you type is kept):")
         for key, label in KEYS.items():
             if not found[key]:
-                found[key] = getpass.getpass(f"  {label}: ") if key == "TGC_PASSWORD" else input(f"  {label}: ").strip()
+                found[key] = ask_password(label) if key == "TGC_PASSWORD" else input(f"  {label}: ").strip()
     return tuple(found[key] for key in KEYS) if all(found.values()) else None
 
 
@@ -319,6 +334,23 @@ def check_template(api, identity, size):
         raise Stop(f"The Game Crafter lists {listed} px for its {product.get('name', identity)}, "
                    f"and this build is {size[0]}x{size[1]} px. Nothing was uploaded.")
     return product.get("name", identity)
+
+
+def why_refused(api, key_id):
+    """The API refuses a sign-in the same way whichever of the three values is wrong. A key
+    can be looked up without signing in, though, which settles that one."""
+    try:
+        key = api.fetch("apikey", key_id)
+        owner = api.fetch("user", key.get("user_id")) if key else None
+    except (ApiError, OSError, http.client.HTTPException):
+        return ""
+    if not key:
+        return ("\nThere is no API key with the id you gave. Copy the key's ID, not its private key, from "
+                f"{SITE}/account/apikeys")
+    whose = f' on the account shown as "{owner["display_name"]}"' if owner and owner.get("display_name") else ""
+    return (f'\nThe API key id is right: it is your key "{key.get("name")}"{whose}. So it was the username or the '
+            "password that was refused.\nUse that account's username, and check the password by signing in with it at "
+            f"{SITE}")
 
 
 def named(items, name):
@@ -499,7 +531,7 @@ def run(a):
     try:
         session = api.login(*login)
     except ApiError as err:
-        raise Stop(f"The Game Crafter did not accept the sign-in: {err}")
+        raise Stop(f"The Game Crafter did not accept the sign-in: {err}" + why_refused(api, login[0]))
     try:
         return upload(a, api, session["user_id"], root, cards, all_ids, images, codes, identity, deck_kind)
     finally:
