@@ -11,6 +11,7 @@ proof sheets and, on request, print PDFs.
     python build_cards.py --preset poker         # 63.5 x 88.9 mm stock size
     python build_cards.py --size 58x89 --bleed 3 # any other size, in mm
     python build_cards.py --preset tgc-us-game   # The Game Crafter's US Game Deck template
+    python build_cards.py --preset notmpc-poker  # NotMPC's poker card template
     python build_cards.py --only FD-001,PE-014   # just these cards
     python build_cards.py --pdf                  # also write one print PDF per category
     python build_cards.py --paper "#F3F1E7"      # tint the card stock colour
@@ -92,8 +93,17 @@ TGC_DECKS = {
     "tgc-euro-poker": (63.0, 88.0, (825, 1125), "EuroPokerDeck", "Euro Poker Deck"),
     "tgc-poker": (63.5, 88.9, (825, 1125), "PokerDeck", "Poker Deck"),
 }
-TGC_DPI = 300                      # the resolution its templates are drawn at
 TGC_SAFE = 3.175                   # its safe zone starts 1/8 in inside the cut line
+
+# NotMPC (notmpc.com) prints one size, the poker card, and its card maker lays every image over
+# this template: 2.74 x 3.74 in, cut to 2.5 x 3.5 in.
+NOTMPC_DECKS = {
+    #  preset: (card width mm, card height mm, template px)
+    "notmpc-poker": (63.5, 88.9, (822, 1122)),
+}
+NOTMPC_SAFE = 2.54                 # its safe area starts 0.1 in inside the cut line
+
+TEMPLATE_DPI = 300                 # the resolution both printers' templates are drawn at
 
 FONT_PATH = os.path.join(HERE, "fonts", "Fredoka-Card.ttf")
 ART_DIR = os.path.join(HERE, "art")
@@ -499,6 +509,18 @@ def read_cards(path):
     return faces
 
 
+def printer_template(preset):
+    """For a preset that is a printer's own template: (card width mm, card height mm, template px,
+    its name, safe zone in mm inside the trim line, how to send the build). None for the others."""
+    if preset in TGC_DECKS:
+        card_w, card_h, px, _identity, deck_name = TGC_DECKS[preset]
+        return card_w, card_h, px, f"The Game Crafter {deck_name}", TGC_SAFE, "upload with tgc_upload.py"
+    if preset in NOTMPC_DECKS:
+        card_w, card_h, px = NOTMPC_DECKS[preset]
+        return card_w, card_h, px, "NotMPC poker card", NOTMPC_SAFE, "import with the files notmpc_xml.py writes"
+    return None
+
+
 def output_root(out, tag, card_w, card_h):
     """The folder one card size is built into, e.g. output/exact_60x87mm."""
     return os.path.join(out, f"{tag}_{card_w:g}x{card_h:g}mm")
@@ -593,7 +615,8 @@ def write_proofs(faces, root, path, pairs_per_row=4, rows=4):
 
 def write_specs(root, card_w, card_h, bleed, dpi, px, counts, template=None, min_edge=0.0):
     """A plain-text spec sheet to hand to the printer along with the files.
-    bleed: (at the sides, top and bottom) in mm. template: the printer's name for the size."""
+    bleed: (at the sides, top and bottom) in mm. template: (the printer's name for the size, its
+    safe zone in mm, how to send the build) when the build is on a printer's own template."""
     bleed_x, bleed_y = bleed
     if abs(bleed_x - bleed_y) < 0.005:
         bleed_text = f"{bleed_x:g} mm on every side"
@@ -612,8 +635,8 @@ def write_specs(root, card_w, card_h, bleed, dpi, px, counts, template=None, min
         "Printing                  : double-sided, full colour both sides",
     ]
     if template:
-        lines.append(f"Template                  : {template} (safe zone {TGC_SAFE:g} mm inside the trim line); "
-                     "upload with tgc_upload.py")
+        name, zone, how = template
+        lines.append(f"Template                  : {name} (safe zone {zone:g} mm inside the trim line); {how}")
     lines += [
         "",
         "Cards",
@@ -645,9 +668,10 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="Build the Personal Preference modern card set.")
     ap.add_argument("--cards", default=os.path.join(HERE, "cards.csv"))
     ap.add_argument("--out", default=os.path.join(HERE, "output"))
-    ap.add_argument("--preset", choices=sorted(PRESETS) + sorted(TGC_DECKS), default="exact",
+    ap.add_argument("--preset", choices=sorted(PRESETS) + sorted(TGC_DECKS) + sorted(NOTMPC_DECKS), default="exact",
                     help="card size: exact = 60 x 87 mm (default), us-game, poker, bridge; "
-                         "tgc-us-game, tgc-bridge, tgc-euro-poker, tgc-poker match The Game Crafter's templates")
+                         "tgc-us-game, tgc-bridge, tgc-euro-poker, tgc-poker match The Game Crafter's templates; "
+                         "notmpc-poker matches NotMPC's")
     ap.add_argument("--size", help="finished card size in mm as WIDTHxHEIGHT; overrides --preset")
     ap.add_argument("--bleed", type=float, help="bleed on every side in mm; overrides the preset")
     ap.add_argument("--dpi", type=int, default=None, help="resolution (default 300)")
@@ -662,14 +686,16 @@ def main(argv=None):
     canvas = template = None
     min_edge = 0.0
     tag = a.preset
-    if a.preset in TGC_DECKS:
-        if a.size or a.bleed is not None or a.dpi not in (None, TGC_DPI):
-            ap.error("the tgc-* presets are The Game Crafter's templates as they stand; leave out --size, --bleed and --dpi")
-        card_w, card_h, canvas, _identity, deck_name = TGC_DECKS[a.preset]
-        a.dpi = TGC_DPI
+    fixed = printer_template(a.preset)
+    if fixed:
+        if a.size or a.bleed is not None or a.dpi not in (None, TEMPLATE_DPI):
+            ap.error("the tgc-* and notmpc-* presets are the printers' templates as they stand; "
+                     "leave out --size, --bleed and --dpi")
+        card_w, card_h, canvas = fixed[:3]
+        a.dpi = TEMPLATE_DPI
         bleed = ((canvas[0] / a.dpi * 25.4 - card_w) / 2, (canvas[1] / a.dpi * 25.4 - card_h) / 2)
-        template = f"The Game Crafter {deck_name}"
-        min_edge = SYM_EDGE             # clear of the safe-zone line its templates draw, on the narrow decks too
+        template = fixed[3:]
+        min_edge = SYM_EDGE             # clear of the safe-zone line the templates draw, on the narrow decks too
     else:
         a.dpi = a.dpi or 300
         card_w, card_h, bleed = PRESETS[a.preset]
@@ -707,7 +733,7 @@ def main(argv=None):
                     print(f"  {done}/{len(jobs)} faces", flush=True)
     px = canvas or (round((card_w + 2 * bleed[0]) * a.dpi / 25.4), round((card_h + 2 * bleed[1]) * a.dpi / 25.4))
     if template:
-        print(f"{done} faces: {card_w:g} x {card_h:g} mm, {template} template = {px[0]} x {px[1]} px")
+        print(f"{done} faces: {card_w:g} x {card_h:g} mm, {template[0]} template = {px[0]} x {px[1]} px")
     else:
         print(f"{done} faces: {card_w:g} x {card_h:g} mm + {bleed[0]:g} mm bleed at {a.dpi} dpi = {px[0]} x {px[1]} px")
     print(f"Written to {root}")

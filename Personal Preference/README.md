@@ -35,6 +35,7 @@ the card frame and credited one by one (see Photographs below).
 | `cards.csv` | The card list: one row per face, with its English and French labels and its artwork |
 | `build_cards.py` | Turns the list into print-ready images |
 | `tgc_upload.py` | Uploads a build to The Game Crafter and sets up the decks there (see below) |
+| `notmpc_xml.py` | Writes the order files that NotMPC's "Import XML" button reads (see below) |
 | `art/` | 670 illustrations used on the cards |
 | `photos/` | The 200 People photographs, credited in `photos/PHOTO-CREDITS.md`. Add your own picture here to replace any illustration |
 | `fonts/`, `licenses/`, `CREDITS.md` | The typeface, and the licences for the typeface, the artwork and the photographs |
@@ -67,6 +68,9 @@ Print services sell fixed sizes, so the kit can re-fit the layout:
 | `python build_cards.py --preset bridge` | 57.15 x 88.9 mm | 750 x 1125 px |
 | `python build_cards.py --preset poker` | 63.5 x 88.9 mm | 825 x 1125 px |
 | `python build_cards.py --size 58x89 --bleed 3` | any size, in mm | |
+
+Two printers have presets drawn on their own templates: see Printing at The
+Game Crafter and Printing at NotMPC below.
 
 Check the printer's own template for the size you order. If it asks for
 different pixel dimensions, set `--size` and `--bleed` to match it.
@@ -171,6 +175,51 @@ full upload is about 1,200 requests, paced to stay under the API's limit of
   cart. Leave it unpublished: the photographs and the game's name are fine
   for a copy you print for yourself, not for one sold in the shop (see
   Photographs and Licences below).
+
+## Printing at NotMPC
+
+[NotMPC](https://notmpc.com) prints in the United States, in one card size:
+poker, 63.5 x 88.9 mm. That is 3.5 mm wider and 1.9 mm taller than the 1987
+card, so check that the cards still fit where you keep them.
+
+```
+python build_cards.py --preset notmpc-poker
+```
+
+builds the set on NotMPC's template (822 x 1122 px), with all type and
+symbols inside its safe-area line. Its card maker, "Build your deck", takes
+the images in two ways.
+
+**By hand.** Set the deck to 100 cards and borderless. Upload the 100 files
+of a category's `fronts` folder, press "Fill empty cards from tray", then do
+the same on the back with the `backs` folder. Images are placed in the order
+they were uploaded, so check in "Review deck" that card 1 shows the first
+file on both sides.
+
+**With "Import XML".** One file fills a deck, every card with its own front
+and back in the right place. The XML holds no pictures, only the web address
+of each one, and NotMPC downloads them. So the build has to be on the web
+first.
+
+1. **Publish the build folder**, `output/notmpc-poker_63.5x88.9mm`, anywhere
+   that serves its files to everyone without a sign-in. If this repository is
+   public on GitHub, a branch that holds the four category folders will do;
+   its address is `https://raw.githubusercontent.com/<you>/<repository>/<branch>/`.
+2. **Write the order files**, giving that address:
+
+   ```
+   python notmpc_xml.py --base-url https://raw.githubusercontent.com/<you>/<repository>/<branch>/ --check
+   ```
+
+   This writes four files into the build folder, one deck of 100 cards per
+   category. `--check` downloads every image from its address and compares it
+   with the build, so a missing upload shows now and not at NotMPC.
+3. **Import.** At NotMPC, sign in, open "Build your deck", choose borderless,
+   press "Import XML" and pick one file. Look through "Review deck", then add
+   the deck to the cart. Repeat for the other three.
+
+Try it first with two cards: `--only PE-001,PE-002` writes a small order
+file. Leave the published folder online until the cards have been printed.
 
 ## Photographs
 
