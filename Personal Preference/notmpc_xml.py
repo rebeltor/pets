@@ -136,10 +136,10 @@ def run(a):
             raise Stop(f"The order file for {name} comes out larger than the 4 MB NotMPC accepts.")
         with open(path, "wb") as fh:
             fh.write(data)
-        written.append((name, len(ids), path))
+        written.append((name, len(ids), path, urls[ids[0] + "-A"]))
 
     say(f"{len(cards)} cards, {len(images)} images of {size[0]} x {size[1]} px, to be fetched from {base}")
-    for name, count, path in written:
+    for name, count, path, _first in written:
         say(f"  {name}: {count} card{'s' if count != 1 else ''} -> {path}")
 
     if a.check:
@@ -155,7 +155,7 @@ def run(a):
             return 1
         say(f"Checked: all {len(images)} images are online and match the build.")
     else:
-        say(f"First image: {min(urls.values())}")
+        say(f"First image: {written[0][3]}")
         say("Open that address in a browser to see that it shows the card, or run this again with --check.")
     say("At notmpc.com: Build your deck, choose Borderless, then Import XML with one file per deck.")
     return 0
