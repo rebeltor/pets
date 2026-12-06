@@ -34,6 +34,7 @@ the card frame and credited one by one (see Photographs below).
 |---|---|
 | `cards.csv` | The card list: one row per face, with its English and French labels and its artwork |
 | `build_cards.py` | Turns the list into print-ready images |
+| `tgc_upload.py` | Uploads a build to The Game Crafter and sets up the decks there (see below) |
 | `art/` | 670 illustrations used on the cards |
 | `photos/` | The 200 People photographs, credited in `photos/PHOTO-CREDITS.md`. Add your own picture here to replace any illustration |
 | `fonts/`, `licenses/`, `CREDITS.md` | The typeface, and the licences for the typeface, the artwork and the photographs |
@@ -107,6 +108,69 @@ the French accents survive.
 - The print-ready sets are not kept in the repository. Build the size you
   need, and if you want to share one, zip its `output/<size>/` folder and
   attach it to a GitHub release.
+
+## Printing at The Game Crafter
+
+[The Game Crafter](https://www.thegamecrafter.com) prints single copies of card
+decks. Its decks come in fixed sizes and none is 60 x 87 mm, so choose the
+nearest:
+
+| Command | Its deck | Finished card | Next to the 1987 card |
+|---|---|---|---|
+| `python build_cards.py --preset tgc-us-game` | US Game Deck | 56 x 87 mm | 4 mm narrower, same height |
+| `python build_cards.py --preset tgc-bridge` | Bridge Deck | 57.15 x 88.9 mm | 2.9 mm narrower, 1.9 mm taller |
+| `python build_cards.py --preset tgc-euro-poker` | Euro Poker Deck | 63 x 88 mm | 3 mm wider, 1 mm taller |
+| `python build_cards.py --preset tgc-poker` | Poker Deck | 63.5 x 88.9 mm | 3.5 mm wider, 1.9 mm taller |
+
+These builds are drawn on The Game Crafter's own templates (750 x 1125 px, or
+825 x 1125 px for the two poker sizes) with all type and symbols inside its
+safe zone. The US Game Deck is the only one that is no bigger than the 1987
+card in either direction, so it fits wherever the original cards fit.
+
+The set is 800 images on 400 cards, each card with its own back.
+`tgc_upload.py` sends them through The Game Crafter's API and sets them up in
+your account as one game with a deck per category.
+
+1. **Get an API key.** Log in at thegamecrafter.com, open your account
+   preferences, answer "Yes" to being a developer and save. Request a key on
+   the API Keys tab that appears. It is free.
+2. **Give the script your sign-in.** Either set the environment variables
+   `TGC_API_KEY_ID`, `TGC_USERNAME` and `TGC_PASSWORD`, or put those three as
+   `NAME=value` lines in a file named `tgc.env` in this folder (git ignores
+   it), or do neither and type them when the script asks.
+3. **Build, check, upload.**
+
+```
+python build_cards.py --preset tgc-us-game
+python tgc_upload.py --dry-run
+python tgc_upload.py --only FD-001
+python tgc_upload.py
+```
+
+The dry run signs in, compares the build with your account and reports what
+an upload would do, without changing anything. `--only FD-001` uploads a
+single card, so you can look at it on the site before sending the rest. The
+full upload is about 1,200 requests, paced to stay under the API's limit of
+240 a minute; allow ten to twenty minutes.
+
+- **It can be stopped and run again.** It carries on where it left off, and a
+  second run of a finished upload changes nothing. After you edit a card and
+  rebuild, the same command sends only the images that changed and points
+  their cards at them. It never deletes anything from your account.
+- **Other sizes.** Add `--preset tgc-bridge` (or another from the table) to
+  both commands. Keep each size in its own game with `--game "Another name"`.
+- **Designer.** The Game Crafter files every game under a "designer", a
+  publishing name on your account. If you have none, or several, the script
+  says so and `--designer "Name"` settles it.
+- **Proofing.** The Game Crafter asks you to mark every image as proofed
+  before a game is ordered. Check the cards in `proof_sheets.pdf` and a few
+  on the site, then run `python tgc_upload.py --mark-proofed` to tick all 800
+  at once instead of one by one.
+- **Ordering.** The script orders nothing and does not publish the game. Open
+  the game on the site (the script prints its address) and add it to your
+  cart. Leave it unpublished: the photographs and the game's name are fine
+  for a copy you print for yourself, not for one sold in the shop (see
+  Photographs and Licences below).
 
 ## Photographs
 

@@ -4,3 +4,5 @@
 *.zip
 __pycache__/
 *.pyc
+# Sign-in details for tgc_upload.py
+tgc.env
